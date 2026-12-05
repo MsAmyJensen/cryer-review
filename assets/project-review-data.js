@@ -149,13 +149,15 @@ window.townLedgerProjectReview = {
     "rail": {
       "status": "Funding agreement executed; design contract reported signed",
       "approval": "GoTriangle’s FY2021 report says the three-party funding agreement was executed in February 2021. Its FY2024 budget reports the design-team contract signed in May 2022. The May 2026 plan reports a $10,439,000 current project budget, plus $1,275,000 in FY2028.",
-      "funding": "Outside funding and design obligations exist. The Town’s December 2021 authority to negotiate up to $800,000 is a ceiling, not a verified executed contract price. Optional solar/EV infrastructure is excluded from the capital baseline.",
-      "contracts": "Signed design work is documented by the agency report; an executed construction award, amended design price and unpaid balance were not identified.",
+      "funding": "$11.7M total planned capital · about $8.2M outside funding · about $3.5M estimated Town share. State transportation funds and regional transit taxes make up the estimated outside share. The earlier $10.439M capital budget implied a $2.203M Town share. The May plan adds $1.275M; with outside funding unchanged, the Town share would be $3.478M. This is a planning estimate, not approved borrowing.",
+      "contracts": "Signed design work is documented by the agency report. The Town’s December 2021 authority to negotiate up to $800,000 was a ceiling, not a verified contract price. An executed construction award, amended design price and unpaid balance were not identified.",
       "stage": "The May plan describes completed station design in FY2023, railroad review in FY2024 and continuing design in FY2026–2027; earliest construction is spring 2028. These are dated reports, not a November progress certification.",
       "influence": "Remaining design refinements, office scope, optional features, overruns, financing, construction procurement and coordination. Platform/track and Town-building scopes must be distinguished.",
       "ask": "Provide executed agreements and extensions, design amendments, construction procurement status and remaining obligations. Reconcile the seven-year completion condition with spring 2028 earliest construction before asserting a deadline or liability.",
       "conflicts": "February 2021 plus seven years suggests February 2028 absent amendment, but no operative deadline or default is established here. The published 2020 agreement’s §14(f) requires reimbursement of NCDOT actual project costs under stated termination conditions; current terms and amount need confirmation.",
       "sources": [
+        { "label": "May 2026 budget message · estimated funding", "href": "Cryer-Future-Outlook-Source-Documents-2026-10-16/FY2027-Recommended-Budget-and-Financial-Plan.pdf#page=8" },
+        { "label": "Earlier Town capital plan · funding schedule", "href": "https://www.hillsboroughnc.gov/home/showpublisheddocument/1125/638828984075530000#page=195" },
         {
           "label": "May 11, 2026 recommended plan, printed pp. 166–167",
           "href": "Cryer-Future-Outlook-Source-Documents-2026-10-16/FY2027-Recommended-Budget-and-Financial-Plan.pdf#page=167"
