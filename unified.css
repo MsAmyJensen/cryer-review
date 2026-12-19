@@ -1,0 +1,111 @@
+html:root{--header:76px;--tl-head:var(--header);scroll-padding-top:calc(var(--header) + 10px)}
+#unav,#unav *,.tl-home *{box-sizing:border-box}
+#unav{width:100%;max-width:none;position:sticky;top:0;z-index:34;display:flex;align-items:center;justify-content:flex-start;flex-wrap:nowrap;gap:clamp(18px,2.7vw,54px);min-height:var(--header);height:var(--header);padding:0 clamp(19px,3vw,60px);margin:0;color:white;background:#19364b;border:0;border-bottom:3px solid #b18845;line-height:1.25;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif}
+#unav a{color:white;text-decoration:none}
+#unav a:focus-visible,#unav button:focus-visible,#unav input:focus-visible{outline:3px solid #ffe19f;outline-offset:-2px}
+#unav .ul-brand{display:flex;align-items:center;white-space:nowrap;flex-shrink:0;gap:10px;font:700 clamp(21px,2vw,31px)/1 Georgia,serif;letter-spacing:.02em;margin:0;padding:0}
+#unav .ul-brand svg{display:block;width:1.48em;height:1.48em;flex:none}
+#unav .ul-private{font-size:12px;color:#ebd099;font-weight:600;letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+#unav.masthead .ul-private{display:none}
+#unav .ul-tabs{display:flex;align-items:stretch;align-self:stretch;position:static;background:none;margin:0 0 0 auto;padding:0;border:0;gap:clamp(15px,2.4vw,46px);width:auto;overflow:visible;box-shadow:none}
+#unav .ul-tabs a{display:flex;align-items:center;justify-content:center;position:relative;white-space:nowrap;font-size:clamp(15px,1.14vw,18px);font-weight:600;text-transform:none;letter-spacing:normal;text-align:center;padding:0;margin:0;border:0;border-radius:0}
+#unav .ul-tabs a:hover,#unav .ul-tabs a[aria-current]{color:#ffe1a2}
+#unav .ul-tabs a[aria-current]::after{content:"";height:4px;position:absolute;bottom:0;width:100%;background:#f5ca77;left:0}
+#unav .mast-actions{display:flex;width:auto;gap:12px;margin:0;align-items:center;flex-wrap:nowrap}
+#unav .mast-actions .site-search-form{width:clamp(92px,10vw,176px);margin:0}
+#unav .mast-actions button,#unav .mast-actions a{white-space:nowrap}
+.tl-home,.tl-watch{margin:0;color:#19364b;background:#fbfaf6}
+.u-skip{position:fixed;z-index:101;top:-100px;left:12px;padding:10px;background:white}
+.u-skip:focus{top:12px}
+.tl-home main{width:min(1180px,88%);margin:0 auto}
+.u-home{display:grid;grid-template-columns:1.18fr 1fr;align-items:stretch;column-gap:clamp(38px,6vw,94px);padding:clamp(38px,4vw,69px) 0}
+.u-label{font-size:13px;color:#805818;text-transform:uppercase;font-weight:750;letter-spacing:.135em;margin:0 0 19px;line-height:1.4}
+.u-content h1{font:700 clamp(44px,5vw,74px)/1.01 Georgia,serif;letter-spacing:-.04em;margin:0}
+.u-deck{font-size:clamp(17px,1.47vw,21px);line-height:1.5;max-width:44ch;margin:20px 0 28px;color:#384f5c}
+.u-directory{border-top:2px solid #b18845}
+.u-directory a{display:block;padding:15px 0;text-decoration:none;color:#19364b;border-bottom:1px solid #c7d2d2}
+.u-directory a strong{display:block;font:700 clamp(22px,1.9vw,28px)/1.1 Georgia,serif;margin-bottom:6px}
+.u-directory a span span{display:block;color:#495c66;font-size:16px;line-height:1.4}
+.u-directory a:hover strong{text-decoration:underline;text-decoration-color:#b18845;text-underline-offset:4px}
+.u-directory a:hover{background:#f6f2e9}
+.u-home figure{position:relative;margin:0;min-height:100%;background:#e9eee7}
+.u-home img{position:absolute;display:block;width:100%;height:100%;object-fit:cover;object-position:42% 47%;inset:0}
+.u-foot{color:#4b616b;display:flex;align-items:baseline;justify-content:space-between;gap:16px;font-size:15px;line-height:1.5;border-top:1px solid #b9c5c9;padding:22px 0 32px}
+.u-foot span{font:700 20px Georgia,serif;white-space:nowrap;color:#19364b}
+body.tl-watch main{position:static;padding:0;margin:clamp(20px,3vw,45px) auto;width:min(950px,92%);max-width:unset}
+.tl-watch #refund-risk{margin:0;padding:clamp(18px,3.4vw,48px)}
+.tl-watch .risk-box h1{font:700 clamp(35px,4.2vw,56px)/1.08 Georgia,serif;letter-spacing:-.035em;margin:12px 0 20px;max-width:23ch}
+.tl-watch .risk-change strong{font-size:clamp(30px,4.2vw,48px);letter-spacing:-.02em}
+.tl-watch .risk-change span{font-size:16px}
+.tl-watch .risk-change small{font-size:15px}
+.tl-watch .risk-change div:last-child strong{color:#934425}
+.tl-watch .watch-more{margin:32px 0 64px}
+.tl-watch .watch-more p{display:flex;gap:12px 25px;flex-wrap:wrap}
+.tl-watch .watch-more a{font-weight:600}
+@media(max-width:1220px){
+#unav.masthead{gap:18px;padding-inline:20px}
+#unav.masthead .ul-tabs{gap:18px}
+#unav.masthead .mast-actions .site-search-form{width:38px}
+#unav .mast-actions .site-search-form input{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;padding:0}
+#unav .mast-actions .site-search-form:focus-within{outline:2px solid #ffe19f}
+}
+@media(max-width:1020px){
+html:root{--header:106px}
+#unav,#unav.masthead{display:grid;grid-template-columns:auto 1fr auto;grid-template-rows:56px 47px;gap:0 18px;padding:0 20px}
+#unav .ul-brand{grid-area:1/1;font-size:22px}
+#unav .ul-private{grid-area:1/2;justify-self:end;font-size:11px}
+#unav .ul-tabs,#unav.masthead .ul-tabs{align-self:stretch;grid-area:2/1/3/-1;margin:0;border-top:1px solid #ffffff38;display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+#unav .mast-actions,#unav .tl-toggle{grid-area:1/3;justify-self:end;margin:0}
+#unav.masthead .mast-actions .site-search-form input{position:static;clip-path:none;width:100%;height:auto;padding:9px 0 9px 11px}
+#unav.masthead .mast-actions .site-search-form{width:150px}
+.u-home{grid-template-columns:1.45fr 1fr;gap:30px}
+.u-home figure img{object-position:35% center}
+}
+@media(max-width:790px){
+.tl-home main{width:min(590px,90%)}
+.u-home{display:flex;flex-direction:column;padding:30px 0;gap:28px}
+.u-home figure{min-height:unset;width:100%;aspect-ratio:1.28}
+.u-home img{position:static;object-position:40% 57%}
+.u-content h1{font-size:clamp(37px,9vw,55px)}
+.u-deck{margin:15px 0 21px}
+.u-label{font-size:12px;margin-bottom:12px}
+.u-directory a span span{font-size:15px}
+.u-foot{display:block}
+.u-foot span{display:block;margin-bottom:6px}
+#unav .ul-private{display:none}
+#unav .mast-actions .subscribe-link{display:none}
+}
+@media(max-width:600px){
+#unav,#unav.masthead{padding-inline:10px;gap:0 6px}
+#unav .ul-brand{font-size:clamp(15px,4.5vw,21px);gap:6px}
+#unav.masthead .mast-actions .site-search-form{width:36px}
+#unav.masthead .mast-actions .site-search-form input{display:none}
+#unav .mast-actions{gap:6px}
+#unav .mast-actions #menu-toggle,#unav .tl-toggle{min-height:38px;padding-inline:8px;font-size:12px}
+#unav .ul-tabs a{white-space:normal;line-height:1.18;font-size:clamp(13px,3.65vw,15px)}
+#unav .ul-tabs,#unav.masthead .ul-tabs{grid-template-columns:1.13fr .95fr 1fr .95fr}
+.tl-watch .risk-change{grid-template-columns:1fr;gap:0;padding:0}
+.tl-watch .risk-change>div{padding:12px 0;display:grid;grid-template-columns:42% 1fr;align-items:center;gap:0 8px}
+.tl-watch .risk-change>div+div{border-top:1px solid #e6d5ad}
+.tl-watch .risk-change strong{font-size:clamp(24px,7vw,32px);grid-area:1/1/3/2}
+.tl-watch .risk-change span{font-size:14px}
+.tl-watch .risk-change small{font-size:13px}
+}
+@media(max-width:360px){
+#unav #menu-toggle span{display:none}
+#unav .mast-actions #menu-toggle{padding-inline:4px}
+}
+@media print{#unav{display:none!important}.u-home{display:block}.u-home figure{display:none}}
+#unav .ul-private{font-size:12px}
+.u-directory a span span{font-size:16px}
+.u-directory a strong{color:#1d5069}
+@media(max-width:360px){#unav .ul-tabs a{font-size:12px}}
+body select:not([multiple]){appearance:none;background-image:url("data:image/svg+xml,%3Csvg width='14' height='9' viewBox='0 0 14 9' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath d='M1 1L7 7L13 1' fill='none' stroke='%2319364b' stroke-width='2'/%3E%3C/svg%3E");background-size:12px auto;background-repeat:no-repeat;background-position:right 12px center;padding-right:32px}
+.tl-watch .risk-box h1{text-wrap:balance}
+#unav.masthead .mast-actions .site-search-form input:focus{clip-path:none}
+@media(min-width:1021px) and (max-width:1220px){
+#unav.masthead .mast-actions .site-search-form input{display:none}
+}
+@media(min-width:601px) and (max-width:1020px){
+#unav.masthead .mast-actions .site-search-form{width:132px}
+}

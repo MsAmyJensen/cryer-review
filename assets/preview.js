@@ -11,7 +11,7 @@
  const secondary={priorities:'index.html#priorities','budget-process':'index.html#reference-budget-process',records:'index.html#records',reference:'index.html#reference',summary:'index.html#cryer-summary',changes:'index.html#what-changed','shared-costs':'index.html#flows','who-sources':'who-pays/References_v7_2026-10-19.html','loan-projects':loan,'loan-rail':loan+'#loan-a','loan-fire':loan+'#loan-b','loan-north':loan+'#loan-c','loan-ladder':loan+'#loan-d','loan-south':loan+'#loan-e'};
  const participationAliases={engage:'engage',priorities:'engage',participate:'engage','detail=priorities':'engage',impact:'impact','cryer-summary':'impact','what-changed':'impact','detail=summary':'impact','detail=changes':'impact'};
  const files=new Set(['index.html','welcome.html',gf,ws,loan,'Cryer-Water-Sewer-Loan-Projects-Source-Links-2026-10-16.html','source-notes.html','who-pays/Who_Pays_Preview_v7_2026-10-19.html','who-pays/References_v7_2026-10-19.html']);
- const evidence=new URL('evidence/',location.href),frame=$('detail-frame');
+ const evidence=new URL('/evidence/',location.href),frame=$('detail-frame');
  let lastView='',readyView=null,pendingView=null,loadTimer=null,handledHash=location.hash,routeFromHash=null,example=true;
  const selection={taxCase:'constant_receipts_share',gfCase:'historical_seven_year_mapped_utility',utilityCase:'historical_rate_growth',year:2039};
  const money=n=>new Intl.NumberFormat('en-US',{style:'currency',currency:'USD',maximumFractionDigits:0}).format(n);
@@ -73,7 +73,10 @@
   frame.contentWindow.postMessage({channel:'town-ledger-local-preview',type:'back-context',view:lastView,label:'Return to '+label},'*');
  }
  function sameDocumentAndAnchor(a,b){const x=new URL(a,evidence),y=new URL(b,evidence);return x.pathname===y.pathname&&x.hash===y.hash;}
- function frameIsAt(view){try{return frame.contentWindow.location.href===new URL(view,evidence).href;}catch{return false;}}
+ function frameIsAt(view){try{const u=new URL(frame.contentWindow.location.href);
+  if(u.pathname===evidence.pathname)u.pathname+='index.html';
+  else if(!/\.[^/]+$/.test(u.pathname)&&!u.pathname.endsWith('/'))u.pathname+='.html';
+  return u.href===new URL(view,evidence).href;}catch{return false;}}
  function classify(view){
   const u=new URL(view,evidence),file=decodeURIComponent(u.pathname.slice(evidence.pathname.length)),route=decodeURIComponent(u.hash.slice(1));
   if(file==='welcome.html'||file==='index.html'&&route==='welcome')return 'welcome';
@@ -132,7 +135,7 @@
  }
  function route(){
   routeFromHash=handledHash;handledHash=location.hash;
-  const hash=location.hash.slice(1)||'welcome';
+  const hash=location.hash.slice(1)||'brief';
   if(participationAliases[hash]){const section=participationAliases[hash];if(hash!==section)history.replaceState(null,'','#'+section);handledHash=location.hash;return showParticipation(section);}
   if(chapters[hash])return displayDetail(chapters[hash][1]);
   if(hash==='overview')return displayDetail(gf);

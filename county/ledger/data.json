@@ -1,0 +1,1465 @@
+{
+  "enterprise": [
+    {
+      "appropriation": 13311291,
+      "capital": 544636,
+      "capitalSource": "https://www.orangecountync.gov/DocumentCenter/View/39306/Budget-Ordinance-FY2026-27#page=10",
+      "funding": [
+        [
+          "Sales and fees",
+          10970659
+        ],
+        [
+          "Intergovernmental",
+          459640
+        ],
+        [
+          "Miscellaneous",
+          63600
+        ],
+        [
+          "Interest",
+          135000
+        ],
+        [
+          "Appropriated fund balance",
+          1682392
+        ]
+      ],
+      "note": "The operating budget includes $1,682,392 in planned use of fund balance. Renewal and replacement capital is separately authorized.",
+      "source": "https://www.orangecountync.gov/DocumentCenter/View/39306/Budget-Ordinance-FY2026-27#page=4",
+      "title": "Solid Waste Operations Enterprise Fund"
+    },
+    {
+      "appropriation": 5952738,
+      "capital": 1940000,
+      "capitalSource": "https://www.orangecountync.gov/DocumentCenter/View/39306/Budget-Ordinance-FY2026-27#page=10",
+      "funding": [
+        [
+          "Charges for services",
+          5952738
+        ]
+      ],
+      "note": "The $1.94 million renewal budget uses $1.74 million debt financing and the same $200,000 Sportsplex transfer shown in operations. It is not a second $200,000 cost.",
+      "source": "https://www.orangecountync.gov/DocumentCenter/View/39306/Budget-Ordinance-FY2026-27#page=4",
+      "title": "Sportsplex Operations Enterprise Fund",
+      "uses": [
+        [
+          "Direct community services",
+          5752738
+        ],
+        [
+          "Transfer to another fund",
+          200000
+        ]
+      ]
+    }
+  ],
+  "finance": {
+    "asOf": "2026-11-24",
+    "currency": "USD",
+    "fy25Audited": {
+      "changeInFundBalance": 640327,
+      "directExpenditures": 252382707,
+      "fundBalance": {
+        "asOf": "2025-06-30",
+        "auditReportedUnassignedPct": 16.9,
+        "healthBenefitsCommitted": 8293841,
+        "minimumPolicyPct": 16,
+        "nonspendable": 76103,
+        "note": "Statutory available balance is not unrestricted cash, not the same as unassigned balance, and includes already committed/assigned amounts. Audit reports 16.9%; exact unassigned divided by audited expenditures is approximately 16.98%.",
+        "policyBasis": "Audited General Fund expenditures (not transfers out, current revenues, or combined appropriations).",
+        "priorYearRestatement": -4610217,
+        "priorYearTotalAsRestated": 77717863,
+        "priorYearTotalPreviouslyReported": 82328080,
+        "statutoryAvailableForAppropriation": 58199456,
+        "statutoryStabilizationRestricted": 20082631,
+        "subsequentYearAssigned": 7056130,
+        "total": 78358190,
+        "unassigned": 42849485
+      },
+      "issuanceOfLeases": 396881,
+      "issuanceOfSubscriptions": 395481,
+      "propertyTaxDetail": {
+        "grossReceiptsTax": 98157,
+        "note": "Use the audit headline classification for comparison; do not confuse it with pure property tax collections or with countywide+district collections.",
+        "propertyTaxes": 205656793,
+        "taxPenaltiesAndInterest": 733699
+      },
+      "revenue": [
+        {
+          "amount": 206488649,
+          "key": "property_tax",
+          "label": "Property tax (audit classification)",
+          "shareOfCurrentRevenuePct": 71.20893376181925
+        },
+        {
+          "amount": 43717384,
+          "key": "sales_tax",
+          "label": "Sales tax",
+          "shareOfCurrentRevenuePct": 15.076220008083917
+        },
+        {
+          "amount": 20140939,
+          "components": {
+            "restricted": 12453919,
+            "unrestricted": 7687020
+          },
+          "key": "intergovernmental",
+          "label": "Intergovernmental",
+          "shareOfCurrentRevenuePct": 6.945731874839485
+        },
+        {
+          "amount": 14173742,
+          "key": "service_charges",
+          "label": "Charges for services",
+          "shareOfCurrentRevenuePct": 4.887905752316272
+        },
+        {
+          "amount": 208906,
+          "key": "licenses_and_permits",
+          "label": "Licenses and permits",
+          "shareOfCurrentRevenuePct": 0.0720425727442607
+        },
+        {
+          "amount": 2408722,
+          "key": "investment_earnings",
+          "label": "Investment earnings",
+          "shareOfCurrentRevenuePct": 0.830663216497856
+        },
+        {
+          "amount": 2837421,
+          "key": "miscellaneous",
+          "label": "Miscellaneous",
+          "shareOfCurrentRevenuePct": 0.9785028136989504
+        }
+      ],
+      "saleOfCapitalAssets": 125436,
+      "totalRevenue": 289975763,
+      "transfersIn": 1149818,
+      "transfersOut": 39020345
+    },
+    "fy27Adopted": {
+      "appropriatedFundBalance": 7068892,
+      "appropriations": {
+        "communityServices": 17345343,
+        "education": 121654739,
+        "generalGovernment": 13810456,
+        "humanServices": 56026589,
+        "publicSafety": 45161826,
+        "supportServices": 19846264,
+        "transfersOut": 53220866
+      },
+      "fundingNote": "For an apples-to-apples revenue mix against FY25, denominator is $319,754,250 current revenue. To show what balances the entire budget, denominator is $327,066,083 and separately show $242,941 transfers and $7,068,892 fund balance. Those are funding sources, not current external revenue; budgeted use is not actual drawdown.",
+      "revenue": [
+        {
+          "amount": 231885287,
+          "key": "property_tax",
+          "label": "Property tax",
+          "shareOfCurrentRevenuePct": 72.51984516233952,
+          "shareOfTotalFundingPct": 70.89860399862984
+        },
+        {
+          "amount": 45346787,
+          "key": "sales_tax",
+          "label": "Sales tax",
+          "shareOfCurrentRevenuePct": 14.181762087603214,
+          "shareOfTotalFundingPct": 13.864717057806327
+        },
+        {
+          "amount": 23145082,
+          "key": "intergovernmental",
+          "label": "Intergovernmental",
+          "shareOfCurrentRevenuePct": 7.238396987686637,
+          "shareOfTotalFundingPct": 7.076576631762824
+        },
+        {
+          "amount": 15971934,
+          "key": "service_charges",
+          "label": "Charges for services",
+          "shareOfCurrentRevenuePct": 4.9950654291537955,
+          "shareOfTotalFundingPct": 4.883396607039807
+        },
+        {
+          "amount": 212000,
+          "key": "licenses_and_permits",
+          "label": "Licenses and permits",
+          "shareOfCurrentRevenuePct": 0.06630091703237721,
+          "shareOfTotalFundingPct": 0.06481870515445651
+        },
+        {
+          "amount": 1800000,
+          "key": "investment_earnings",
+          "label": "Investment earnings",
+          "shareOfCurrentRevenuePct": 0.5629323144258442,
+          "shareOfTotalFundingPct": 0.550347496594442
+        },
+        {
+          "amount": 1393160,
+          "key": "miscellaneous",
+          "label": "Miscellaneous",
+          "shareOfCurrentRevenuePct": 0.4356971017586162,
+          "shareOfTotalFundingPct": 0.42595673241972937
+        }
+      ],
+      "separateFunds": {
+        "debtServiceAppropriation": 40891141,
+        "generalFundTransferToDebtService": 40494842,
+        "specialDistrictCHCCSTax": 30149797
+      },
+      "separateSchoolMeasures": {
+        "additionalCountyFunding": 10968174,
+        "generalFundCurrentExpense": 116314680,
+        "note": "These itemized budget measures and separate district tax are not additional to every education figure. Do not add debt-service fund to General Fund transfers or add Section V amounts to Section II education without mapping overlaps.",
+        "perPupil": 6290,
+        "schoolRelatedDebtService": 23297056
+      },
+      "totalCurrentRevenue": 319754250,
+      "totalFundingAndAppropriation": 327066083,
+      "transfersIn": 242941
+    },
+    "gaps": [
+      "FY26 audited year-end General Fund revenue and fund balance not verified in County ACFR index at time of check; keep any interim reports separate from audited actuals.",
+      "FY27 final actuals, final reserve draw, and remaining policy cushion are not yet established. Do not subtract $7,068,892 from the June 2025 fund balance to forecast current unassigned reserves.",
+      "No County FY28–FY33 General Fund operating-gap forecast verified here; do not extrapolate from FY27 or treat the adopted reserve appropriation as a recurring gap."
+    ],
+    "jurisdiction": "Orange County, North Carolina",
+    "scope": "General Fund only unless stated. FY25 audited actuals are modified-accrual fund results; FY27 adopted amounts are the original approved spending plan, not actuals or a forecast.",
+    "sources": {
+      "auditIndex": {
+        "title": "County financial statements index",
+        "url": "https://orangecountync.gov/732/Financial-Statements"
+      },
+      "fy25Audit": {
+        "locators": {
+          "reserves": "printed p. 19 balance sheet; pp. 5, 10–11 management discussion; p. 49 Note 1.T policy; p. 67 Note 8 statutory availability",
+          "restatement": "printed p. 25 and Note 15",
+          "revenue": "printed pp. 22 and 25; detailed property-tax composition p. 124 (General Fund detailed schedule)"
+        },
+        "title": "Orange County FY25 Annual Comprehensive Financial Report",
+        "url": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final"
+      },
+      "fy27News": {
+        "title": "June 16, 2026 adoption announcement",
+        "url": "https://orangecountync.gov/m/newsflash/home/detail/1412"
+      },
+      "fy27Ordinance": {
+        "locators": {
+          "revenue": "pp. 3–4 Section III",
+          "schools": "p. 6 Section V",
+          "summary": "p. 1 Section I; p. 2 Section II",
+          "tax": "pp. 5–6 Section IV"
+        },
+        "title": "Adopted FY2026-27 Budget Ordinance (ORD-2026-014)",
+        "url": "https://orangecountync.gov/DocumentCenter/View/39306/Budget-Ordinance-FY2026-27"
+      },
+      "taxCodes": {
+        "title": "2026 Orange County tax rate code sheet",
+        "url": "https://www.orangecountync.gov/DocumentCenter/View/39492/tax-rate-codes-for-2026"
+      }
+    },
+    "taxpayerExamples": {
+      "assessedValue": 500000,
+      "cases": [
+        {
+          "description": "Inside Town of Hillsborough",
+          "lines": [
+            {
+              "amount": 3402.5,
+              "label": "Orange County",
+              "ratePer100": 0.6805
+            },
+            {
+              "amount": 2565,
+              "label": "Hillsborough",
+              "ratePer100": 0.513
+            }
+          ],
+          "rateCode": "23",
+          "totalBeforeFees": 5967.5
+        },
+        {
+          "description": "Unincorporated example in Orange Rural Fire District only",
+          "lines": [
+            {
+              "amount": 3402.5,
+              "label": "Orange County",
+              "ratePer100": 0.6805
+            },
+            {
+              "amount": 460.5,
+              "label": "Orange Rural Fire District",
+              "ratePer100": 0.0921
+            }
+          ],
+          "rateCode": "00",
+          "totalBeforeFees": 3863
+        },
+        {
+          "description": "Inside Chapel Hill in the Chapel Hill–Carrboro City Schools district, outside the downtown service district",
+          "lines": [
+            {
+              "amount": 3402.5,
+              "label": "Orange County",
+              "ratePer100": 0.6805
+            },
+            {
+              "amount": 2500,
+              "label": "Chapel Hill",
+              "ratePer100": 0.5
+            },
+            {
+              "amount": 739.5,
+              "label": "Chapel Hill–Carrboro school district",
+              "ratePer100": 0.1479
+            }
+          ],
+          "rateCode": "22",
+          "totalBeforeFees": 6642
+        }
+      ],
+      "countywideIncreaseAtFixedAssessment": 211,
+      "countywideRatePer100": 0.6805,
+      "note": "Fictional fixed assessment, not an actual household’s total bill. Bill depends on assessed value, location/rate code, fees or relief; examples exclude fees. Countywide tax flows to General Fund and is pooled with other receipts, not mechanically attributable to individual programs.",
+      "priorCountywideRatePer100": 0.6383,
+      "taxYear": 2026
+    }
+  },
+  "functionHistory": {
+    "periods": [
+      {
+        "fiscalYear": 2018,
+        "groups": {
+          "community-services": 11967488,
+          "education": 89975647,
+          "general-government": 9515280,
+          "human-services": 36449383,
+          "public-safety": 24065971,
+          "support-services": 12974342
+        },
+        "source": "https://www.orangecountync.gov/Archive.aspx?ADID=410#page=40",
+        "status": "Audited actual",
+        "total": 184948111
+      },
+      {
+        "fiscalYear": 2019,
+        "groups": {
+          "community-services": 12391965,
+          "education": 90688339,
+          "general-government": 9690362,
+          "human-services": 37412281,
+          "public-safety": 24029259,
+          "support-services": 12626572
+        },
+        "source": "https://www.orangecountync.gov/Archive.aspx?ADID=552#page=40",
+        "status": "Audited actual",
+        "total": 186838778
+      },
+      {
+        "fiscalYear": 2020,
+        "groups": {
+          "community-services": 12983059,
+          "education": 93136287,
+          "general-government": 9896723,
+          "human-services": 38881489,
+          "public-safety": 26088189,
+          "support-services": 15178951
+        },
+        "source": "https://www.orangecountync.gov/DocumentCenter/View/14315#page=40",
+        "status": "Audited actual",
+        "total": 196164698
+      },
+      {
+        "fiscalYear": 2021,
+        "groups": {
+          "community-services": 9962876,
+          "education": 92671015,
+          "general-government": 13549081,
+          "human-services": 41797621,
+          "public-safety": 27428024,
+          "support-services": 11970772
+        },
+        "source": "https://www.orangecountync.gov/DocumentCenter/View/19139#page=36",
+        "status": "Audited actual",
+        "total": 197379389
+      },
+      {
+        "fiscalYear": 2022,
+        "groups": {
+          "community-services": 13205403,
+          "education": 94916033,
+          "general-government": 10770606,
+          "human-services": 39736328,
+          "public-safety": 27822848,
+          "support-services": 12461128
+        },
+        "source": "https://www.orangecountync.gov/DocumentCenter/View/23668#page=35",
+        "status": "Audited actual",
+        "total": 198912346
+      },
+      {
+        "fiscalYear": 2023,
+        "groups": {
+          "community-services": 14595312,
+          "education": 97969758,
+          "general-government": 13103299,
+          "human-services": 38758538,
+          "public-safety": 33434999,
+          "support-services": 11805338
+        },
+        "source": "https://www.orangecountync.gov/DocumentCenter/View/26108/Annual-Comprehensive-Financial-Report-for-Fiscal-Year-Ending-June-30-2023#page=38",
+        "status": "Audited actual",
+        "total": 209667244
+      },
+      {
+        "fiscalYear": 2024,
+        "groups": {
+          "community-services": 14704939,
+          "education": 107594753,
+          "general-government": 12367020,
+          "human-services": 46426806,
+          "public-safety": 38083670,
+          "support-services": 22427279
+        },
+        "source": "https://www.orangecountync.gov/DocumentCenter/View/30477/Annual-Comprehensive-Financial-Report-for-Fiscal-Year-Ending-June-30-2024#page=37",
+        "status": "Audited actual",
+        "total": 241604467
+      },
+      {
+        "fiscalYear": 2025,
+        "groups": {
+          "community-services": 15845035,
+          "education": 113122510,
+          "general-government": 13152231,
+          "human-services": 47987431,
+          "public-safety": 40129493,
+          "support-services": 20031716
+        },
+        "source": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final#page=35",
+        "status": "Audited actual",
+        "total": 250268416
+      }
+    ],
+    "scope": "As reported in each original-year General Fund audited financial statement. Six current functions exclude separately reported debt service and outgoing transfers. Department groupings and accounting may change; figures can include one-time costs and lease accounting, notably FY24. No enterprise, school district or all-County spending totals are implied.",
+    "title": "Audited General Fund spending by function",
+    "unit": "USD"
+  },
+  "personnel": {
+    "base": {
+      "centralAdjustments": {
+        "hiringDelayAttrition": -4915931,
+        "livingWage": 500000,
+        "merit": 455000,
+        "wage": 1860000
+      },
+      "centralSourceRef": "personnelCentral",
+      "definition": "Approved direct County General Fund personnel services including wages and fringe, net of central budget adjustments; excludes school-district payroll, separate funds and internal health funding transfers.",
+      "departmentPersonnel": 115022188,
+      "sourceRef": "personnelAdopted",
+      "value": 112921257
+    },
+    "sources": [
+      {
+        "locator": "Adopted General Fund department Personnel Services, PDF pp. 81–222.",
+        "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=81"
+      },
+      {
+        "locator": "Central recurring personnel budgets and hiring-delay attrition in Non-departmental Special Appropriations, PDF pp. 240–242; personnel definition p. 636.",
+        "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=240"
+      }
+    ]
+  },
+  "projects": null,
+  "spending": {
+    "periods": [
+      {
+        "currentFunctionTotal": 273845217,
+        "directDebtService": null,
+        "fiscalYear": 2027,
+        "groups": [
+          {
+            "departments": [
+              {
+                "id": "board-of-elections",
+                "label": "Board of Elections",
+                "value": 1247661
+              },
+              {
+                "id": "county-attorney-s-office",
+                "label": "County Attorney’s Office",
+                "value": 989130
+              },
+              {
+                "id": "county-commissioners",
+                "label": "County Commissioners",
+                "value": 960521
+              },
+              {
+                "id": "county-manager",
+                "label": "County Manager",
+                "value": 2319411
+              },
+              {
+                "id": "outside-agencies",
+                "label": "Outside Agencies",
+                "value": 693953
+              },
+              {
+                "id": "register-of-deeds",
+                "label": "Register of Deeds",
+                "value": 1432679
+              },
+              {
+                "id": "tax-administration",
+                "label": "Tax Administration",
+                "value": 5892101
+              },
+              {
+                "id": "non-departmental",
+                "label": "Non-departmental",
+                "value": 275000
+              }
+            ],
+            "id": "general-government",
+            "label": "General Government",
+            "value": 13810456
+          },
+          {
+            "departments": [
+              {
+                "id": "asset-management-services",
+                "label": "Asset Management Services",
+                "value": 7456163
+              },
+              {
+                "id": "community-relations",
+                "label": "Community Relations",
+                "value": 654270
+              },
+              {
+                "id": "finance-and-administrative-services",
+                "label": "Finance and Administrative Services",
+                "value": 2744613
+              },
+              {
+                "id": "human-resources",
+                "label": "Human Resources",
+                "value": 3935585
+              },
+              {
+                "id": "information-technologies",
+                "label": "Information Technologies",
+                "value": 7156564
+              },
+              {
+                "children": [
+                  {
+                    "id": "savings-from-hiring-delay",
+                    "label": "Savings from hiring delay",
+                    "value": -4915931
+                  },
+                  {
+                    "id": "merit-adjustment",
+                    "label": "Merit adjustment",
+                    "value": 455000
+                  },
+                  {
+                    "id": "salary-and-wage-increase",
+                    "label": "Salary and wage increase",
+                    "value": 1860000
+                  },
+                  {
+                    "id": "living-wage-adjustment",
+                    "label": "Living wage adjustment",
+                    "value": 500000
+                  }
+                ],
+                "id": "non-departmental",
+                "label": "Non-departmental",
+                "note": "Signed, centrally budgeted adjustments, chiefly assumed savings from hiring delays; not a negative service bill.",
+                "source": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=240",
+                "value": -2100931
+              }
+            ],
+            "id": "support-services",
+            "label": "Support Services",
+            "value": 19846264
+          },
+          {
+            "departments": [
+              {
+                "id": "courts",
+                "label": "Courts",
+                "value": 191537
+              },
+              {
+                "id": "criminal-justice-resource-department",
+                "label": "Criminal Justice Resource Department",
+                "value": 1576762
+              },
+              {
+                "id": "emergency-services",
+                "label": "Emergency Services",
+                "value": 19320407
+              },
+              {
+                "id": "sheriff-s-office",
+                "label": "Sheriff’s Office",
+                "value": 23526295
+              },
+              {
+                "id": "non-departmental",
+                "label": "Non-departmental",
+                "value": 546825
+              }
+            ],
+            "id": "public-safety",
+            "label": "Public Safety",
+            "value": 45161826
+          },
+          {
+            "departments": [
+              {
+                "id": "animal-services",
+                "label": "Animal Services",
+                "value": 3261551
+              },
+              {
+                "id": "cooperative-extension",
+                "label": "Cooperative Extension",
+                "value": 509749
+              },
+              {
+                "id": "environment-agriculture-parks-and-recreation",
+                "label": "Environment, Agriculture, Parks and Recreation",
+                "value": 5165405
+              },
+              {
+                "id": "planning-and-inspections",
+                "label": "Planning and Inspections",
+                "value": 2378916
+              },
+              {
+                "id": "transportation-services",
+                "label": "Transportation Services",
+                "value": 2891113
+              },
+              {
+                "id": "fleet-services",
+                "label": "Fleet Services",
+                "value": 3054706
+              },
+              {
+                "id": "non-departmental",
+                "label": "Non-departmental",
+                "value": 83903
+              }
+            ],
+            "id": "community-services",
+            "label": "Community Services",
+            "value": 17345343
+          },
+          {
+            "departments": [
+              {
+                "id": "aging",
+                "label": "Aging",
+                "value": 3070586
+              },
+              {
+                "id": "alliance-maintenance-of-effort",
+                "label": "Alliance Maintenance of Effort",
+                "value": 842388
+              },
+              {
+                "id": "child-support-services",
+                "label": "Child Support Services",
+                "value": 1589103
+              },
+              {
+                "id": "civil-rights-and-civic-life",
+                "label": "Civil Rights and Civic Life",
+                "value": 779249
+              },
+              {
+                "id": "social-services",
+                "label": "Social Services",
+                "value": 27868040
+              },
+              {
+                "id": "housing-and-community-development",
+                "label": "Housing and Community Development",
+                "value": 3153497
+              },
+              {
+                "id": "library-services",
+                "label": "Library Services",
+                "value": 3671477
+              },
+              {
+                "id": "public-health",
+                "label": "Public Health",
+                "value": 14148756
+              },
+              {
+                "id": "non-departmental",
+                "label": "Non-departmental",
+                "value": 903493
+              }
+            ],
+            "id": "human-services",
+            "label": "Human Services",
+            "value": 56026589
+          },
+          {
+            "departments": [
+              {
+                "children": [
+                  {
+                    "fundedPupils": 10741,
+                    "id": "chapel-hill-carrboro-city-schools",
+                    "label": "Chapel Hill-Carrboro City Schools",
+                    "value": 67560890
+                  },
+                  {
+                    "fundedPupils": 7751,
+                    "id": "orange-county-schools",
+                    "label": "Orange County Schools",
+                    "value": 48753790
+                  }
+                ],
+                "dollarsPerPupil": 6290,
+                "fundedPupils": 18492,
+                "id": "school-district-current-expense",
+                "label": "School district current expense",
+                "source": "https://www.orangecountync.gov/DocumentCenter/View/39306/Budget-Ordinance-FY2026-27#page=6",
+                "value": 116314680
+              },
+              {
+                "id": "durham-tech-orange-campus",
+                "label": "Durham Tech (Orange Campus)",
+                "value": 1055509
+              },
+              {
+                "id": "school-health-and-safety-contracts",
+                "label": "School health and safety contracts",
+                "value": 4248550
+              },
+              {
+                "id": "enrollment-projection-contract",
+                "label": "Enrollment projection contract",
+                "value": 36000
+              }
+            ],
+            "id": "education",
+            "label": "Education",
+            "value": 121654739
+          }
+        ],
+        "notes": [
+          "Outgoing interfund transfers shown separately; do not treat downstream spending as an additional expense on this footing.",
+          "Any direct General Fund debt service embedded in appropriations has not been isolated; this is not an assertion of a debt-free total.",
+          "Budget-book amounts are appropriations, not bills paid. Non-departmental adjustments retain their reported signs."
+        ],
+        "preTransferTotal": 273845217,
+        "reportedTotal": 327066083,
+        "reportedTotalLabel": "Approved total appropriations including outgoing transfers",
+        "scope": "Orange County General Fund appropriations before outgoing transfers (not actuals; other funds excluded)",
+        "sources": [
+          {
+            "label": "Orange County FY27 approved budget, General Fund detail, pp. 76–77",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=76"
+          },
+          {
+            "label": "FY27 budget ordinance, General Fund school appropriations",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39306/Budget-Ordinance-FY2026-27#page=6"
+          },
+          {
+            "label": "FY27 approved budget, General Fund transfer destinations, PDF p. 239",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=239"
+          }
+        ],
+        "status": "Approved budget",
+        "transferDestinations": [
+          {
+            "id": "debt-service-fund",
+            "label": "Debt Service Fund",
+            "value": 40494842
+          },
+          {
+            "id": "school-capital",
+            "label": "School Capital",
+            "value": 6683624
+          },
+          {
+            "id": "health-and-dental-fund",
+            "label": "Health and Dental Fund",
+            "value": 4531640
+          },
+          {
+            "id": "county-capital-projects",
+            "label": "County Capital Projects",
+            "value": 996269
+          },
+          {
+            "id": "affordable-housing-initiatives",
+            "label": "Affordable Housing Initiatives",
+            "value": 514491
+          }
+        ],
+        "transfersOut": 53220866
+      },
+      {
+        "currentFunctionTotal": 264160896,
+        "directDebtService": null,
+        "fiscalYear": 2026,
+        "groups": [
+          {
+            "departments": [
+              {
+                "id": "board-of-elections",
+                "label": "Board of Elections",
+                "value": 1387179
+              },
+              {
+                "id": "county-attorney-s-office",
+                "label": "County Attorney’s Office",
+                "value": 948517
+              },
+              {
+                "id": "county-commissioners",
+                "label": "County Commissioners",
+                "value": 1013242
+              },
+              {
+                "id": "county-manager",
+                "label": "County Manager",
+                "value": 2122411
+              },
+              {
+                "id": "outside-agencies",
+                "label": "Outside Agencies",
+                "value": 800146
+              },
+              {
+                "id": "register-of-deeds",
+                "label": "Register of Deeds",
+                "value": 1425658
+              },
+              {
+                "id": "tax-administration",
+                "label": "Tax Administration",
+                "value": 5467930
+              },
+              {
+                "id": "non-departmental",
+                "label": "Non-departmental",
+                "value": 375000
+              }
+            ],
+            "id": "general-government",
+            "label": "General Government",
+            "value": 13540083
+          },
+          {
+            "departments": [
+              {
+                "id": "asset-management-services",
+                "label": "Asset Management Services",
+                "value": 7062593
+              },
+              {
+                "id": "community-relations",
+                "label": "Community Relations",
+                "value": 468981
+              },
+              {
+                "id": "finance-and-administrative-services",
+                "label": "Finance and Administrative Services",
+                "value": 3025683
+              },
+              {
+                "id": "human-resources",
+                "label": "Human Resources",
+                "value": 3741058
+              },
+              {
+                "id": "information-technologies",
+                "label": "Information Technologies",
+                "value": 6526180
+              },
+              {
+                "children": [
+                  {
+                    "id": "savings-from-hiring-delay",
+                    "label": "Savings from hiring delay",
+                    "value": -5069900
+                  },
+                  {
+                    "id": "merit-adjustment",
+                    "label": "Merit adjustment",
+                    "value": 451000
+                  },
+                  {
+                    "id": "salary-and-wage-increase",
+                    "label": "Salary and wage increase",
+                    "value": 1797262
+                  }
+                ],
+                "id": "non-departmental",
+                "label": "Non-departmental",
+                "note": "Signed, centrally budgeted adjustments, chiefly assumed savings from hiring delays; not a negative service bill.",
+                "source": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=240",
+                "value": -2821638
+              }
+            ],
+            "id": "support-services",
+            "label": "Support Services",
+            "value": 18002857
+          },
+          {
+            "departments": [
+              {
+                "id": "courts",
+                "label": "Courts",
+                "value": 185468
+              },
+              {
+                "id": "criminal-justice-resource-department",
+                "label": "Criminal Justice Resource Department",
+                "value": 1591817
+              },
+              {
+                "id": "emergency-services",
+                "label": "Emergency Services",
+                "value": 18651429
+              },
+              {
+                "id": "sheriff-s-office",
+                "label": "Sheriff’s Office",
+                "value": 22656664
+              },
+              {
+                "id": "non-departmental",
+                "label": "Non-departmental",
+                "value": 506825
+              }
+            ],
+            "id": "public-safety",
+            "label": "Public Safety",
+            "value": 43592203
+          },
+          {
+            "departments": [
+              {
+                "id": "animal-services",
+                "label": "Animal Services",
+                "value": 3236788
+              },
+              {
+                "id": "cooperative-extension",
+                "label": "Cooperative Extension",
+                "value": 544117
+              },
+              {
+                "id": "environment-agriculture-parks-and-recreation",
+                "label": "Environment, Agriculture, Parks and Recreation",
+                "value": 5323378
+              },
+              {
+                "id": "planning-and-inspections",
+                "label": "Planning and Inspections",
+                "value": 2440615
+              },
+              {
+                "id": "transportation-services",
+                "label": "Transportation Services",
+                "value": 2752642
+              },
+              {
+                "id": "fleet-services",
+                "label": "Fleet Services",
+                "value": 2404920
+              },
+              {
+                "id": "non-departmental",
+                "label": "Non-departmental",
+                "value": 195104
+              }
+            ],
+            "id": "community-services",
+            "label": "Community Services",
+            "value": 16897564
+          },
+          {
+            "departments": [
+              {
+                "id": "aging",
+                "label": "Aging",
+                "value": 2932443
+              },
+              {
+                "id": "alliance-maintenance-of-effort",
+                "label": "Alliance Maintenance of Effort",
+                "value": 842388
+              },
+              {
+                "id": "child-support-services",
+                "label": "Child Support Services",
+                "value": 1472689
+              },
+              {
+                "id": "civil-rights-and-civic-life",
+                "label": "Civil Rights and Civic Life",
+                "value": 751245
+              },
+              {
+                "id": "social-services",
+                "label": "Social Services",
+                "value": 27497445
+              },
+              {
+                "id": "housing-and-community-development",
+                "label": "Housing and Community Development",
+                "value": 3130708
+              },
+              {
+                "id": "library-services",
+                "label": "Library Services",
+                "value": 3692286
+              },
+              {
+                "id": "public-health",
+                "label": "Public Health",
+                "value": 14169712
+              },
+              {
+                "id": "non-departmental",
+                "label": "Non-departmental",
+                "value": 1101732
+              }
+            ],
+            "id": "human-services",
+            "label": "Human Services",
+            "value": 55590648
+          },
+          {
+            "departments": [
+              {
+                "id": "school-district-current-expense",
+                "label": "School district current expense",
+                "value": 111328011
+              },
+              {
+                "id": "durham-tech-orange-campus",
+                "label": "Durham Tech (Orange Campus)",
+                "value": 1048724
+              },
+              {
+                "id": "school-health-and-safety-contracts",
+                "label": "School health and safety contracts",
+                "value": 4124806
+              },
+              {
+                "id": "enrollment-projection-contract",
+                "label": "Enrollment projection contract",
+                "value": 36000
+              }
+            ],
+            "id": "education",
+            "label": "Education",
+            "value": 116537541
+          }
+        ],
+        "notes": [
+          "Outgoing interfund transfers shown separately; do not treat downstream spending as an additional expense on this footing.",
+          "Any direct General Fund debt service embedded in appropriations has not been isolated; this is not an assertion of a debt-free total.",
+          "Budget-book amounts are appropriations, not bills paid. Non-departmental adjustments retain their reported signs."
+        ],
+        "preTransferTotal": 264160896,
+        "reportedTotal": 306037445,
+        "reportedTotalLabel": "Original adopted appropriations including outgoing transfers",
+        "scope": "Orange County General Fund appropriations before outgoing transfers (not actuals; other funds excluded)",
+        "sources": [
+          {
+            "label": "Orange County FY27 approved budget, General Fund detail, pp. 76–77",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=76"
+          },
+          {
+            "label": "FY26 budget ordinance, General Fund school appropriations",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/32155/Budget-Ordinance-FY2025-26#page=6"
+          },
+          {
+            "label": "FY27 approved budget, General Fund transfer destinations, PDF p. 239",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=239"
+          }
+        ],
+        "status": "Original adopted budget",
+        "transferDestinations": [
+          {
+            "id": "debt-service-fund",
+            "label": "Debt Service Fund",
+            "value": 32331700
+          },
+          {
+            "id": "school-capital",
+            "label": "School Capital",
+            "value": 3621200
+          },
+          {
+            "id": "health-and-dental-fund",
+            "label": "Health and Dental Fund",
+            "value": 3674204
+          },
+          {
+            "id": "county-capital-projects",
+            "label": "County Capital Projects",
+            "value": 1400000
+          },
+          {
+            "id": "affordable-housing-initiatives",
+            "label": "Affordable Housing Initiatives",
+            "value": 513671
+          },
+          {
+            "id": "inspections",
+            "label": "Inspections",
+            "value": 335774
+          }
+        ],
+        "transfersOut": 41876549
+      },
+      {
+        "currentFunctionTotal": 250268416,
+        "directDebtBreakdown": [
+          {
+            "id": "principal",
+            "label": "Principal",
+            "value": 2017253
+          },
+          {
+            "id": "interest",
+            "label": "Interest",
+            "value": 97038
+          }
+        ],
+        "directDebtService": 2114291,
+        "fiscalYear": 2025,
+        "groups": [
+          {
+            "departments": [
+              {
+                "id": "board-of-elections",
+                "label": "Board of Elections",
+                "value": 1174909
+              },
+              {
+                "id": "county-attorney-s-office",
+                "label": "County Attorney’s Office",
+                "value": 938886
+              },
+              {
+                "id": "county-commissioners",
+                "label": "County Commissioners",
+                "value": 885124
+              },
+              {
+                "id": "county-manager",
+                "label": "County Manager",
+                "value": 2437045
+              },
+              {
+                "id": "outside-agencies",
+                "label": "Outside Agencies",
+                "value": 803769
+              },
+              {
+                "id": "register-of-deeds",
+                "label": "Register of Deeds",
+                "value": 1305397
+              },
+              {
+                "id": "tax-administration",
+                "label": "Tax Administration",
+                "value": 5372704
+              },
+              {
+                "id": "non-departmental",
+                "label": "Non-departmental",
+                "value": 234397
+              }
+            ],
+            "id": "general-government",
+            "label": "General Government",
+            "value": 13152231
+          },
+          {
+            "departments": [
+              {
+                "id": "asset-management-services",
+                "label": "Asset Management Services",
+                "value": 7043273
+              },
+              {
+                "id": "community-relations",
+                "label": "Community Relations",
+                "value": 511911
+              },
+              {
+                "id": "finance-and-administrative-services",
+                "label": "Finance and Administrative Services",
+                "value": 2977022
+              },
+              {
+                "id": "human-resources",
+                "label": "Human Resources",
+                "value": 3870132
+              },
+              {
+                "id": "information-technologies",
+                "label": "Information Technologies",
+                "value": 5193019
+              },
+              {
+                "id": "non-departmental",
+                "label": "Non-departmental",
+                "value": 436359
+              }
+            ],
+            "id": "support-services",
+            "label": "Support Services",
+            "value": 20031716
+          },
+          {
+            "departments": [
+              {
+                "id": "courts",
+                "label": "Courts",
+                "value": 80926
+              },
+              {
+                "id": "criminal-justice-resource-department",
+                "label": "Criminal Justice Resource Department",
+                "value": 1542719
+              },
+              {
+                "id": "emergency-services",
+                "label": "Emergency Services",
+                "value": 16482652
+              },
+              {
+                "id": "sheriff-s-office",
+                "label": "Sheriff’s Office",
+                "value": 21438724
+              },
+              {
+                "id": "non-departmental",
+                "label": "Non-departmental",
+                "value": 584472
+              }
+            ],
+            "id": "public-safety",
+            "label": "Public Safety",
+            "value": 40129493
+          },
+          {
+            "departments": [
+              {
+                "id": "animal-services",
+                "label": "Animal Services",
+                "value": 3126451
+              },
+              {
+                "id": "cooperative-extension",
+                "label": "Cooperative Extension",
+                "value": 457943
+              },
+              {
+                "id": "solid-waste-management-audit-classification",
+                "label": "Solid Waste Management (audit classification)",
+                "value": 1515272
+              },
+              {
+                "id": "environment-agriculture-parks-and-recreation",
+                "label": "Environment, Agriculture, Parks and Recreation",
+                "value": 5064608
+              },
+              {
+                "id": "planning-and-inspections",
+                "label": "Planning and Inspections",
+                "value": 2230207
+              },
+              {
+                "id": "orange-public-transportation",
+                "label": "Orange Public Transportation",
+                "value": 2998145
+              },
+              {
+                "id": "municipal-recreation",
+                "label": "Municipal Recreation",
+                "value": 125108
+              },
+              {
+                "id": "non-departmental",
+                "label": "Non-departmental",
+                "value": 327301
+              }
+            ],
+            "id": "community-services",
+            "label": "Community Services",
+            "value": 15845035
+          },
+          {
+            "departments": [
+              {
+                "id": "aging",
+                "label": "Aging",
+                "value": 2980208
+              },
+              {
+                "id": "opc-area-program",
+                "label": "OPC Area Program",
+                "value": 671012
+              },
+              {
+                "id": "child-support-services",
+                "label": "Child Support Services",
+                "value": 1322726
+              },
+              {
+                "id": "social-services",
+                "label": "Social Services",
+                "value": 22442000
+              },
+              {
+                "id": "housing-human-rights-and-community-development",
+                "label": "Housing, Human Rights and Community Development",
+                "value": 3487767
+              },
+              {
+                "id": "library-services",
+                "label": "Library Services",
+                "value": 3260361
+              },
+              {
+                "id": "municipal-library",
+                "label": "Municipal Library",
+                "value": 622023
+              },
+              {
+                "id": "public-health",
+                "label": "Public Health",
+                "value": 12881228
+              },
+              {
+                "id": "non-departmental",
+                "label": "Non-departmental",
+                "value": 320106
+              }
+            ],
+            "id": "human-services",
+            "label": "Human Services",
+            "value": 47987431
+          },
+          {
+            "departments": [
+              {
+                "id": "school-district-current-expense",
+                "label": "School district current expense",
+                "value": 108090282
+              },
+              {
+                "id": "fair-funding-audit-classification",
+                "label": "Fair Funding (audit classification)",
+                "value": 4011865
+              },
+              {
+                "id": "durham-tech-orange-campus",
+                "label": "Durham Tech (Orange Campus)",
+                "value": 1020363
+              }
+            ],
+            "id": "education",
+            "label": "Education",
+            "value": 113122510
+          }
+        ],
+        "notes": [
+          "The six audited current functions sum to $250,268,416; add $2,114,291 direct General Fund principal and interest to get $252,382,707 of expenditures before transfers. Gross transfers out add $39,020,345.",
+          "Use function totals for broad comparison; department reporting has changed. For example FY25 audit reports Solid Waste Management and municipal recreation separately in Community Services and uses a combined Housing, Human Rights and Community Development row. The FY27 budget book’s FY25 recast figures are not used in this audited view. The official audit lists FY25 Fair Funding; FY27 lists School Health and Safety Contracts. They are not assumed to be identical."
+        ],
+        "preTransferTotal": 252382707,
+        "reportedTotal": 291403052,
+        "reportedTotalLabel": "Audited expenditures plus gross transfers out (calculated; transfers are classified as other financing uses)",
+        "scope": "Orange County General Fund actual expenditures plus separately reported transfers out; figures from the audited budget-to-actual schedule (non-GAAP budget basis)",
+        "sources": [
+          {
+            "label": "FY25 County ACFR, audited financial statement, PDF p. 35",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final#page=35"
+          },
+          {
+            "label": "FY25 County ACFR, detailed General Fund audited budget-to-actual schedule, PDF pp. 141–142",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final#page=141"
+          },
+          {
+            "label": "FY27 approved budget, General Fund transfer destinations, PDF p. 239",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=239"
+          }
+        ],
+        "status": "Audited actual",
+        "transferDestinations": [
+          {
+            "id": "debt-service-fund",
+            "label": "Debt Service Fund",
+            "value": 29987646
+          },
+          {
+            "id": "school-capital",
+            "label": "School Capital",
+            "value": 3552063
+          },
+          {
+            "id": "health-and-dental-fund",
+            "label": "Health and Dental Fund",
+            "value": 3172894
+          },
+          {
+            "id": "county-capital-projects",
+            "label": "County Capital Projects",
+            "value": 1375484
+          },
+          {
+            "id": "affordable-housing-initiatives",
+            "label": "Affordable Housing Initiatives",
+            "value": 463381
+          },
+          {
+            "id": "inspections",
+            "label": "Inspections",
+            "value": 459377
+          },
+          {
+            "id": "grant-projects",
+            "label": "Grant Projects",
+            "value": 6895
+          },
+          {
+            "id": "spay-neuter-fund",
+            "label": "Spay/Neuter Fund",
+            "value": 2605
+          }
+        ],
+        "transfersOut": 39020345
+      }
+    ],
+    "title": "Orange County General Fund spending by function and department",
+    "unit": "USD"
+  },
+  "transfers27": {
+    "affordableHousing": 514491,
+    "countyCapital": 996269,
+    "debtServiceFund": 40494842,
+    "healthDental": 4531640,
+    "schoolCapital": 6683624
+  }
+}

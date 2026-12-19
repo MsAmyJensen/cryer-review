@@ -1,0 +1,1306 @@
+{
+  "entity": "Orange County, North Carolina",
+  "as_of": "2026-11-03",
+  "currency": "USD",
+  "units": "Nominal whole dollars",
+  "fiscal_year_convention": "Fiscal year ending June 30; FY2026 is July 1, 2025 through June 30, 2026.",
+  "fy2026": {
+    "status": "Original adopted budget, not actual expenditure",
+    "general_fund_total_usd": 306037445,
+    "current_revenue_usd": 298315586,
+    "transfers_in_usd": 665729,
+    "fund_balance_appropriated_usd": 7056130,
+    "financing": [
+      {
+        "label": "Property taxes",
+        "amount_usd": 212852374,
+        "source_url": "https://www.orangecountync.gov/DocumentCenter/View/32155/Budget-Ordinance-FY2025-26",
+        "pdf_pages": [
+          3,
+          4
+        ],
+        "printed_pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "label": "Sales taxes",
+        "amount_usd": 44145403,
+        "source_url": "https://www.orangecountync.gov/DocumentCenter/View/32155/Budget-Ordinance-FY2025-26",
+        "pdf_pages": [
+          3,
+          4
+        ],
+        "printed_pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "label": "Licenses and permits",
+        "amount_usd": 242000,
+        "source_url": "https://www.orangecountync.gov/DocumentCenter/View/32155/Budget-Ordinance-FY2025-26",
+        "pdf_pages": [
+          3,
+          4
+        ],
+        "printed_pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "label": "Intergovernmental revenue",
+        "amount_usd": 22313927,
+        "source_url": "https://www.orangecountync.gov/DocumentCenter/View/32155/Budget-Ordinance-FY2025-26",
+        "pdf_pages": [
+          3,
+          4
+        ],
+        "printed_pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "label": "Charges for services",
+        "amount_usd": 16005107,
+        "source_url": "https://www.orangecountync.gov/DocumentCenter/View/32155/Budget-Ordinance-FY2025-26",
+        "pdf_pages": [
+          3,
+          4
+        ],
+        "printed_pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "label": "Investment earnings",
+        "amount_usd": 1800000,
+        "source_url": "https://www.orangecountync.gov/DocumentCenter/View/32155/Budget-Ordinance-FY2025-26",
+        "pdf_pages": [
+          3,
+          4
+        ],
+        "printed_pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "label": "Miscellaneous",
+        "amount_usd": 956775,
+        "source_url": "https://www.orangecountync.gov/DocumentCenter/View/32155/Budget-Ordinance-FY2025-26",
+        "pdf_pages": [
+          3,
+          4
+        ],
+        "printed_pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "label": "Transfers from other funds",
+        "amount_usd": 665729,
+        "source_url": "https://www.orangecountync.gov/DocumentCenter/View/32155/Budget-Ordinance-FY2025-26",
+        "pdf_pages": [
+          3,
+          4
+        ],
+        "printed_pages": [
+          3,
+          4
+        ]
+      },
+      {
+        "label": "Appropriated fund balance",
+        "amount_usd": 7056130,
+        "source_url": "https://www.orangecountync.gov/DocumentCenter/View/32155/Budget-Ordinance-FY2025-26",
+        "pdf_pages": [
+          3,
+          4
+        ],
+        "printed_pages": [
+          3,
+          4
+        ]
+      }
+    ],
+    "functions": [
+      {
+        "label": "Community services",
+        "amount_usd": 16897564,
+        "source_url": "https://www.orangecountync.gov/DocumentCenter/View/32155/Budget-Ordinance-FY2025-26",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ],
+        "children": [
+          {
+            "amount_usd": 3236788,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Animal Services"
+          },
+          {
+            "amount_usd": 544117,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Cooperative Extension"
+          },
+          {
+            "amount_usd": 5323378,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Environment Agriculture Parks and Recreation"
+          },
+          {
+            "amount_usd": 2404920,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Fleet Services"
+          },
+          {
+            "amount_usd": 195104,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Non-departmental"
+          },
+          {
+            "amount_usd": 2752642,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Transportation Services"
+          },
+          {
+            "amount_usd": 2440615,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Planning and Inspections"
+          }
+        ]
+      },
+      {
+        "label": "General government",
+        "amount_usd": 13540083,
+        "source_url": "https://www.orangecountync.gov/DocumentCenter/View/32155/Budget-Ordinance-FY2025-26",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ],
+        "children": [
+          {
+            "amount_usd": 1013242,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Board of County Commissioners"
+          },
+          {
+            "amount_usd": 1387179,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Board of Elections"
+          },
+          {
+            "amount_usd": 948517,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "County Attorney"
+          },
+          {
+            "amount_usd": 2122411,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "County Manager"
+          },
+          {
+            "amount_usd": 800146,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Outside Agencies"
+          },
+          {
+            "amount_usd": 375000,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Non-departmental"
+          },
+          {
+            "amount_usd": 1425658,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Register of Deeds"
+          },
+          {
+            "amount_usd": 5467930,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Tax Administration"
+          }
+        ]
+      },
+      {
+        "label": "Public safety",
+        "amount_usd": 43592203,
+        "source_url": "https://www.orangecountync.gov/DocumentCenter/View/32155/Budget-Ordinance-FY2025-26",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ],
+        "children": [
+          {
+            "amount_usd": 185468,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Courts"
+          },
+          {
+            "amount_usd": 1591817,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Criminal Justice Resource Department"
+          },
+          {
+            "amount_usd": 18651429,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Emergency Services"
+          },
+          {
+            "amount_usd": 506825,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Non-departmental"
+          },
+          {
+            "amount_usd": 22656664,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Sheriff"
+          }
+        ]
+      },
+      {
+        "label": "Human services",
+        "amount_usd": 55590648,
+        "source_url": "https://www.orangecountync.gov/DocumentCenter/View/32155/Budget-Ordinance-FY2025-26",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ],
+        "children": [
+          {
+            "amount_usd": 2932443,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Aging"
+          },
+          {
+            "amount_usd": 842388,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Alliance MOE"
+          },
+          {
+            "amount_usd": 1472689,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Child Support Services"
+          },
+          {
+            "amount_usd": 751245,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Civil Rights and Civic Life"
+          },
+          {
+            "amount_usd": 14169712,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Health"
+          },
+          {
+            "amount_usd": 3130708,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Housing"
+          },
+          {
+            "amount_usd": 3692286,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Library"
+          },
+          {
+            "amount_usd": 1101732,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Non-departmental"
+          },
+          {
+            "amount_usd": 27497445,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              67
+            ],
+            "label": "Social Services"
+          }
+        ]
+      },
+      {
+        "label": "Education",
+        "amount_usd": 116537541,
+        "source_url": "https://www.orangecountync.gov/DocumentCenter/View/32155/Budget-Ordinance-FY2025-26",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ],
+        "children": [
+          {
+            "amount_usd": 111328011,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              68
+            ],
+            "label": "K-12 current expenses",
+            "children": [
+              {
+                "label": "CHCCS current expense",
+                "amount_usd": 64752786,
+                "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+                "pdf_pages": [
+                  68,
+                  219
+                ],
+                "printed_pages": [
+                  68,
+                  219
+                ]
+              },
+              {
+                "label": "OCS current expense",
+                "amount_usd": 46575225,
+                "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+                "pdf_pages": [
+                  68,
+                  219
+                ],
+                "printed_pages": [
+                  68,
+                  219
+                ]
+              }
+            ]
+          },
+          {
+            "amount_usd": 1048724,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              68
+            ],
+            "label": "Durham Tech current and recurring capital",
+            "children": [
+              {
+                "label": "Durham Tech current expense",
+                "amount_usd": 973724,
+                "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+                "pdf_pages": [
+                  68,
+                  219
+                ],
+                "printed_pages": [
+                  68,
+                  219
+                ]
+              },
+              {
+                "label": "Durham Tech recurring capital",
+                "amount_usd": 75000,
+                "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+                "pdf_pages": [
+                  68,
+                  219
+                ],
+                "printed_pages": [
+                  68,
+                  219
+                ]
+              }
+            ]
+          },
+          {
+            "amount_usd": 4124806,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              68
+            ],
+            "label": "School Health and Safety contracts"
+          },
+          {
+            "amount_usd": 36000,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              68
+            ],
+            "label": "Enrollment projection contract"
+          },
+          {
+            "amount_usd": 0,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              68
+            ],
+            "label": "School equity training"
+          }
+        ]
+      },
+      {
+        "label": "Support services",
+        "amount_usd": 18002857,
+        "source_url": "https://www.orangecountync.gov/DocumentCenter/View/32155/Budget-Ordinance-FY2025-26",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ],
+        "children": [
+          {
+            "amount_usd": 7062593,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              68
+            ],
+            "label": "Asset Management"
+          },
+          {
+            "amount_usd": 468981,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              68
+            ],
+            "label": "Community Relations"
+          },
+          {
+            "amount_usd": 3025683,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              68
+            ],
+            "label": "Finance and Administrative Services"
+          },
+          {
+            "amount_usd": 3741058,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              68
+            ],
+            "label": "Human Resources"
+          },
+          {
+            "amount_usd": 6526180,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              68
+            ],
+            "label": "Information Technologies"
+          },
+          {
+            "amount_usd": -2821638,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              68
+            ],
+            "label": "Non-departmental"
+          }
+        ]
+      },
+      {
+        "label": "Transfers to other funds",
+        "amount_usd": 41876549,
+        "source_url": "https://www.orangecountync.gov/DocumentCenter/View/32155/Budget-Ordinance-FY2025-26",
+        "pdf_pages": [
+          2
+        ],
+        "printed_pages": [
+          2
+        ],
+        "children": [
+          {
+            "amount_usd": 32331700,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              68
+            ],
+            "label": "Debt Service Fund"
+          },
+          {
+            "amount_usd": 9544849,
+            "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+            "pdf_pages": [
+              68
+            ],
+            "label": "Other funds",
+            "children": [
+              {
+                "label": "School capital",
+                "amount_usd": 3621200,
+                "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+                "pdf_pages": [
+                  228
+                ],
+                "printed_pages": [
+                  228
+                ]
+              },
+              {
+                "label": "County capital",
+                "amount_usd": 1400000,
+                "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+                "pdf_pages": [
+                  228
+                ],
+                "printed_pages": [
+                  228
+                ]
+              },
+              {
+                "label": "Health and Dental Fund",
+                "amount_usd": 3674204,
+                "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+                "pdf_pages": [
+                  228
+                ],
+                "printed_pages": [
+                  228
+                ]
+              },
+              {
+                "label": "Community Development / Affordable Housing",
+                "amount_usd": 513671,
+                "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+                "pdf_pages": [
+                  228
+                ],
+                "printed_pages": [
+                  228
+                ]
+              },
+              {
+                "label": "Inspections Fund",
+                "amount_usd": 335774,
+                "source_url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+                "pdf_pages": [
+                  228
+                ],
+                "printed_pages": [
+                  228
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "department_notes": [
+      "Non-departmental support-services allocation is negative $2,821,638 in the approved book; retain it so the function reconciles, rather than summing only positive departments.",
+      "Departments are an overlapping detail layer of General Fund appropriations, not additional spending. Education and transfer details likewise overlap and must not be added again."
+    ],
+    "latest_located_amended_general_fund": {
+      "fund": "General Fund",
+      "original_adopted_usd": 306037445,
+      "latest_located_amended_usd": 321855412,
+      "change_usd": 15817967,
+      "amendment": "12-B",
+      "adoption_date": "2026-06-16",
+      "source_url": "https://www.orangecountync.gov/AgendaCenter/ViewFile/Agenda/_06162026-2625",
+      "pdf_page": 576,
+      "adoption_evidence_url": "https://orangecountync.gov/AgendaCenter/ViewFile/Minutes/_06162026-2625",
+      "adoption_evidence_pdf_pages": [
+        48,
+        49
+      ],
+      "fiscal_year_ending": 2026,
+      "not_actual_expenditure": true,
+      "minutes_approved_date": "2026-08-25"
+    },
+    "amendment_caveat": "Latest located adopted authority, not certified final ledger or actual expenditure. General Fund amendment 12-B adopted June 16, 2026 raises authority by $15,817,967, including $10,000,000 expressly noncash GASB lease/subscription recognition. The $5,817,967 remainder is not a reconciled cash-services increase. July 9 amendment 13 is the latest located FY2026 amendment overall, but not a later General Fund total.",
+    "noncash_amendment": {
+      "amount_usd": 10000000,
+      "source_url": "https://www.orangecountync.gov/AgendaCenter/ViewFile/Agenda/_06162026-2625",
+      "pdf_page": 567,
+      "purpose": "Budget long-term obligations for new leases and subscriptions to comply with GASB reporting. County expressly calls these non-cash transactions; annual cash payments are budgeted separately.",
+      "portion_of_total_increase": 0.6321924935107021,
+      "increase_remaining_after_this_item_usd": 5817967,
+      "warning": "Remainder is not a reconciled cash-services increase; it still includes transfers, reserve authorizations and other adjustments."
+    },
+    "amendment_evidence_notes": [
+      "Standalone official June 16 and July 9 minutes explicitly marked APPROVED 8/25/26 establish the actions. June 2 minutes are marked APPROVED 7/9/26. Signed ordinance portal download was not obtained.",
+      "July 9 amendment #13 remains latest located FY2026 amendment after earlier amendment tables and September\u2013October 2026 packets were reviewed. This is not final ledger certification. Emergency Telephone and Solid Waste have unreconciled differences from interim revised budgets; Parks Reserve, 4-H and Community Giving latest amended authority was not located."
+    ],
+    "actuals_status": "No FY2026 audited or final year-end actual source located as of November 3, 2026. Official index latest listed FY2025. March 31 interim actuals are stored separately.",
+    "limitations": [
+      "Original adopted, latest located amended authority, and March 31 interim actuals are separately stored. No FY2026 final audited actuals located; final all-fund amended authority remains incomplete.",
+      "FY2026 means year ending June 30, 2026, not tax year 2026 or the FY2027 current budget.",
+      "Gross 17-fund appropriation of $435,053,872 is not consolidated county spending. Transfers, internal-service payments and fiduciary flows require elimination; additional project/special funds are appropriated later in the ordinance.",
+      "Budget book historical actual columns are not a substitute for original audited fund statements.",
+      "Budget book p221 prose says CHCCS current expense $65,752,786; adopted table p219 and ordinance p6 support $64,752,786. Use table/ordinance value.",
+      "Budget book p221 district-tax prose says 14.76 cents; ordinance p6 sets 14.79 cents. Preserve ordinance value.",
+      "Budget book p222 DTCC narrative uses debt service $183,935, whereas approved table p219 uses $191,318. Do not mix narrative and approved table totals.",
+      "Budget book p69 functional pie uses a broader education boundary and appears inconsistent with final approved school-capital amounts. Use reconciled category table rather than copying its 40.8% education share.",
+      "Budget book p228 transfer narrative references FY2024-25 CIP and FY2023-24 debt-fund setup; table header is FY2025-26. Original audit establishes Debt Service Fund in FY2023.",
+      "County debt subtotal in p217 includes principal, interest, issuance costs and personnel; do not call the entire subtotal principal plus interest.",
+      "Of the $15,817,967 General Fund amendment increase through #12-B, $10m is expressly noncash GASB lease/subscription accounting. Do not portray 5.17% gross appropriation increase as growth in cash services."
+    ],
+    "source_discrepancies": [
+      {
+        "source": "OC-Q3-26",
+        "pdf_page": 458,
+        "description": "Revised revenue total vs revised expenditure total",
+        "revenue_usd": 309630703,
+        "expenditure_usd": 309630702,
+        "difference_usd": 1,
+        "resolved": false
+      },
+      {
+        "source": "OC-Q3-26 vs OC-O26",
+        "description": "Original property tax and miscellaneous classification differs by an offsetting $45,000",
+        "memo_property_tax_usd": 212897374,
+        "ordinance_property_tax_usd": 212852374,
+        "memo_miscellaneous_usd": 911775,
+        "ordinance_miscellaneous_usd": 956775,
+        "resolved": false
+      },
+      {
+        "source": "June16 amendment12 table vs original ordinance",
+        "description": "Community Development original $513,671 labeled fund balance in amendment table, but original ordinance p12 explicitly labels Transfer from General Fund. Use ordinance financing classification.",
+        "amendment_source_pdf_page": 569,
+        "ordinance_source_pdf_page": 12,
+        "amount_usd": 513671,
+        "resolved": false
+      }
+    ]
+  },
+  "history": {
+    "status": "Original-year audited basic statements",
+    "basis": "Modified-accrual governmental funds; not cash flow or government-wide accrual expense. Revenue excludes other financing sources; expenditure excludes transfers and other financing uses.",
+    "scope": "General Fund plus Debt Service Fund, alongside GF-only comparison. Not all County funds, and not school district total spending.",
+    "fy2023_break_caveat": "A separate Debt Service Fund began in FY2023. GF-only expenditure fell $28,210,015, while GF plus DSF expenditure increased $9,356,505 (3.8629%). Audited expenditures already exclude transfers; do not subtract the GF-to-DSF transfer again. DSF zeros before FY2023 are structural, not imputed missing values.",
+    "comparability_caveat": "Nominal reported-fund amounts, not inflation-adjusted or constant-service costs. FY2026 appropriations include transfers and are a budget, so do not append them as another audited-expenditure year.",
+    "annual": [
+      {
+        "fiscal_year": 2018,
+        "gf_revenue": 212982678,
+        "gf_expenditure": 212412586,
+        "all_governmental_revenue": 234136703,
+        "all_governmental_expenditure": 250907661,
+        "source_url": "https://www.orangecountync.gov/Archive.aspx?ADID=410",
+        "printed_pages": "18",
+        "pdf_pages": "40",
+        "source_status": "Original-year audited basic statement",
+        "dsf_expenditure_adjustment": 0,
+        "dsf_revenue_adjustment": 0,
+        "two_fund_revenue": 212982678,
+        "two_fund_expenditure": 212412586,
+        "two_fund_principal_interest": 27464475,
+        "two_fund_other_functions": 184948111,
+        "gf_property_taxes": 154116874,
+        "gf_sales_taxes": 25678026,
+        "gf_lease_inception_financing": 0,
+        "gf_subscription_inception_financing": 0,
+        "dsf_adjustment_status": "Fund not established; explicit zero consolidation adjustment",
+        "gf_property_and_sales_share": 0.8441761634718482
+      },
+      {
+        "fiscal_year": 2019,
+        "gf_revenue": 220658464,
+        "gf_expenditure": 216357444,
+        "all_governmental_revenue": 243594213,
+        "all_governmental_expenditure": 285891662,
+        "source_url": "https://www.orangecountync.gov/Archive.aspx?ADID=552",
+        "printed_pages": "18",
+        "pdf_pages": "40",
+        "source_status": "Original-year audited basic statement",
+        "dsf_expenditure_adjustment": 0,
+        "dsf_revenue_adjustment": 0,
+        "two_fund_revenue": 220658464,
+        "two_fund_expenditure": 216357444,
+        "two_fund_principal_interest": 29518666,
+        "two_fund_other_functions": 186838778,
+        "gf_property_taxes": 158975376,
+        "gf_sales_taxes": 27844579,
+        "gf_lease_inception_financing": 0,
+        "gf_subscription_inception_financing": 0,
+        "dsf_adjustment_status": "Fund not established; explicit zero consolidation adjustment",
+        "two_fund_expenditure_yoy_usd": 3944858,
+        "two_fund_expenditure_yoy_ratio": 0.01857167729222975,
+        "two_fund_revenue_yoy_usd": 7675786,
+        "two_fund_revenue_yoy_ratio": 0.03603948486364694,
+        "two_fund_other_functions_yoy_usd": 1890667,
+        "two_fund_other_functions_yoy_ratio": 0.010222688892453702,
+        "gf_property_and_sales_share": 0.8466475820297562
+      },
+      {
+        "fiscal_year": 2020,
+        "gf_revenue": 228292446,
+        "gf_expenditure": 227071555,
+        "all_governmental_revenue": 250367096,
+        "all_governmental_expenditure": 328939335,
+        "source_url": "https://www.orangecountync.gov/DocumentCenter/View/14315",
+        "printed_pages": "18",
+        "pdf_pages": "40",
+        "source_status": "Original-year audited basic statement",
+        "dsf_expenditure_adjustment": 0,
+        "dsf_revenue_adjustment": 0,
+        "two_fund_revenue": 228292446,
+        "two_fund_expenditure": 227071555,
+        "two_fund_principal_interest": 30906857,
+        "two_fund_other_functions": 196164698,
+        "gf_property_taxes": 164688450,
+        "gf_sales_taxes": 28126263,
+        "gf_lease_inception_financing": 0,
+        "gf_subscription_inception_financing": 0,
+        "dsf_adjustment_status": "Fund not established; explicit zero consolidation adjustment",
+        "two_fund_expenditure_yoy_usd": 10714111,
+        "two_fund_expenditure_yoy_ratio": 0.04952041770284543,
+        "two_fund_revenue_yoy_usd": 7633982,
+        "two_fund_revenue_yoy_ratio": 0.034596370615540994,
+        "two_fund_other_functions_yoy_usd": 9325920,
+        "two_fund_other_functions_yoy_ratio": 0.049914263515467905,
+        "gf_property_and_sales_share": 0.8445952390382641
+      },
+      {
+        "fiscal_year": 2021,
+        "gf_revenue": 240162106,
+        "gf_expenditure": 231143605,
+        "all_governmental_revenue": 290689612,
+        "all_governmental_expenditure": 353764186,
+        "source_url": "https://www.orangecountync.gov/DocumentCenter/View/19139",
+        "printed_pages": "20-21",
+        "pdf_pages": "36-37",
+        "source_status": "Original-year audited basic statement",
+        "dsf_expenditure_adjustment": 0,
+        "dsf_revenue_adjustment": 0,
+        "two_fund_revenue": 240162106,
+        "two_fund_expenditure": 231143605,
+        "two_fund_principal_interest": 33764216,
+        "two_fund_other_functions": 197379389,
+        "gf_property_taxes": 169609395,
+        "gf_sales_taxes": 32101942,
+        "gf_lease_inception_financing": 0,
+        "gf_subscription_inception_financing": 0,
+        "dsf_adjustment_status": "Fund not established; explicit zero consolidation adjustment",
+        "two_fund_expenditure_yoy_usd": 4072050,
+        "two_fund_expenditure_yoy_ratio": 0.01793289344409521,
+        "two_fund_revenue_yoy_usd": 11869660,
+        "two_fund_revenue_yoy_ratio": 0.05199322276305196,
+        "two_fund_other_functions_yoy_usd": 1214691,
+        "two_fund_other_functions_yoy_ratio": 0.006192199781022811,
+        "gf_property_and_sales_share": 0.8398966030053051
+      },
+      {
+        "fiscal_year": 2022,
+        "gf_revenue": 256498678,
+        "gf_expenditure": 242217111,
+        "all_governmental_revenue": 315167631,
+        "all_governmental_expenditure": 321257784,
+        "source_url": "https://www.orangecountync.gov/DocumentCenter/View/23668",
+        "printed_pages": "19-20",
+        "pdf_pages": "35-36",
+        "source_status": "Original-year audited basic statement",
+        "dsf_expenditure_adjustment": 0,
+        "dsf_revenue_adjustment": 0,
+        "two_fund_revenue": 256498678,
+        "two_fund_expenditure": 242217111,
+        "two_fund_principal_interest": 43304765,
+        "two_fund_other_functions": 198912346,
+        "gf_property_taxes": 181453366,
+        "gf_sales_taxes": 37996379,
+        "gf_lease_inception_financing": 29415,
+        "gf_subscription_inception_financing": 0,
+        "dsf_adjustment_status": "Fund not established; explicit zero consolidation adjustment",
+        "two_fund_expenditure_yoy_usd": 11073506,
+        "two_fund_expenditure_yoy_ratio": 0.047907472932249284,
+        "two_fund_revenue_yoy_usd": 16336572,
+        "two_fund_revenue_yoy_ratio": 0.06802310436101866,
+        "two_fund_other_functions_yoy_usd": 1532957,
+        "two_fund_other_functions_yoy_ratio": 0.007766550538871098,
+        "gf_property_and_sales_share": 0.8555589709511096
+      },
+      {
+        "fiscal_year": 2023,
+        "gf_revenue": 269240284,
+        "gf_expenditure": 214007096,
+        "all_governmental_revenue": 337269741,
+        "all_governmental_expenditure": 349032680,
+        "source_url": "https://www.orangecountync.gov/DocumentCenter/View/26108",
+        "printed_pages": "22-23",
+        "pdf_pages": "38-39",
+        "source_status": "Original-year audited basic statement",
+        "dsf_expenditure_adjustment": 37566520,
+        "dsf_revenue_adjustment": 0,
+        "two_fund_revenue": 269240284,
+        "two_fund_expenditure": 251573616,
+        "two_fund_principal_interest": 41750825,
+        "two_fund_other_functions": 209822791,
+        "gf_property_taxes": 188249567,
+        "gf_sales_taxes": 43396780,
+        "gf_lease_inception_financing": 580585,
+        "gf_subscription_inception_financing": 986524,
+        "dsf_adjustment_status": "Original audited Debt Service Fund",
+        "two_fund_expenditure_yoy_usd": 9356505,
+        "two_fund_expenditure_yoy_ratio": 0.03862858805214642,
+        "two_fund_revenue_yoy_usd": 12741606,
+        "two_fund_revenue_yoy_ratio": 0.049675133218425316,
+        "two_fund_other_functions_yoy_usd": 10910445,
+        "two_fund_other_functions_yoy_ratio": 0.054850516920654124,
+        "gf_property_and_sales_share": 0.8603703114501247
+      },
+      {
+        "fiscal_year": 2024,
+        "gf_revenue": 276514344,
+        "gf_expenditure": 245383805,
+        "all_governmental_revenue": 355964443,
+        "all_governmental_expenditure": 412847972,
+        "source_url": "https://www.orangecountync.gov/DocumentCenter/View/30477/Annual-Comprehensive-Financial-Report-for-Fiscal-Year-Ending-June-30-2024",
+        "printed_pages": "21-22",
+        "pdf_pages": "37-38",
+        "source_status": "Original-year audited basic statement",
+        "dsf_expenditure_adjustment": 37972570,
+        "dsf_revenue_adjustment": 1881390,
+        "two_fund_revenue": 278395734,
+        "two_fund_expenditure": 283356375,
+        "two_fund_principal_interest": 41542388,
+        "two_fund_other_functions": 241813987,
+        "gf_property_taxes": 194357055,
+        "gf_sales_taxes": 42643725,
+        "gf_lease_inception_financing": 8454537,
+        "gf_subscription_inception_financing": 0,
+        "dsf_adjustment_status": "Original audited Debt Service Fund",
+        "two_fund_expenditure_yoy_usd": 31782759,
+        "two_fund_expenditure_yoy_ratio": 0.126335819730794,
+        "two_fund_revenue_yoy_usd": 9155450,
+        "two_fund_revenue_yoy_ratio": 0.03400475539537018,
+        "two_fund_other_functions_yoy_usd": 31991196,
+        "two_fund_other_functions_yoy_ratio": 0.15246768879363537,
+        "gf_property_and_sales_share": 0.857101214250209
+      },
+      {
+        "fiscal_year": 2025,
+        "gf_revenue": 289975763,
+        "gf_expenditure": 252382707,
+        "all_governmental_revenue": 359566779,
+        "all_governmental_expenditure": 411005721,
+        "source_url": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final",
+        "printed_pages": "22-23",
+        "pdf_pages": "35-36",
+        "source_status": "Original-year audited basic statement",
+        "dsf_expenditure_adjustment": 34988825,
+        "dsf_revenue_adjustment": 1833794,
+        "two_fund_revenue": 291809557,
+        "two_fund_expenditure": 287371532,
+        "two_fund_principal_interest": 36868612,
+        "two_fund_other_functions": 250502920,
+        "gf_property_taxes": 206488649,
+        "gf_sales_taxes": 43717384,
+        "gf_lease_inception_financing": 396881,
+        "gf_subscription_inception_financing": 395481,
+        "dsf_adjustment_status": "Original audited Debt Service Fund",
+        "two_fund_expenditure_yoy_usd": 4015157,
+        "two_fund_expenditure_yoy_ratio": 0.014169989999342603,
+        "two_fund_revenue_yoy_usd": 13413823,
+        "two_fund_revenue_yoy_ratio": 0.04818257380337587,
+        "two_fund_other_functions_yoy_usd": 8688933,
+        "two_fund_other_functions_yoy_ratio": 0.0359323011369066,
+        "gf_property_and_sales_share": 0.8628515376990318
+      }
+    ],
+    "source_precedence": "Original-year audited basic statements take precedence for audited-actual claims. FY2025 statistical-history tables have classification differences and a $105,000 FY2022 annual-total difference. Do not silently replace original years with statistical history.",
+    "statistical_discrepancies": [
+      {
+        "fiscal_year": 2022,
+        "measure": "Intergovernmental revenues",
+        "original_basic_statement": 38142018,
+        "fy2025_statistical_history": 38037018,
+        "statistical_minus_original": -105000,
+        "original_labels": "Unrestricted intergovernmental + Restricted intergovernmental",
+        "original_source_url": "https://www.orangecountync.gov/DocumentCenter/View/23668",
+        "original_printed_pages": "19-20",
+        "statistical_source_url": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final",
+        "statistical_printed_page": 162,
+        "statistical_pdf_page": 179,
+        "status": "source difference retained"
+      },
+      {
+        "fiscal_year": 2022,
+        "measure": "Total revenues",
+        "original_basic_statement": 315167631,
+        "fy2025_statistical_history": 315062631,
+        "statistical_minus_original": -105000,
+        "original_labels": "Total revenues",
+        "original_source_url": "https://www.orangecountync.gov/DocumentCenter/View/23668",
+        "original_printed_pages": "19-20",
+        "statistical_source_url": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final",
+        "statistical_printed_page": 162,
+        "statistical_pdf_page": 179,
+        "status": "source difference retained"
+      },
+      {
+        "fiscal_year": 2022,
+        "measure": "Education",
+        "original_basic_statement": 132090386,
+        "fy2025_statistical_history": 131985386,
+        "statistical_minus_original": -105000,
+        "original_labels": "Education",
+        "original_source_url": "https://www.orangecountync.gov/DocumentCenter/View/23668",
+        "original_printed_pages": "19-20",
+        "statistical_source_url": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final",
+        "statistical_printed_page": 162,
+        "statistical_pdf_page": 179,
+        "status": "source difference retained"
+      },
+      {
+        "fiscal_year": 2022,
+        "measure": "Total expenditures",
+        "original_basic_statement": 321257784,
+        "fy2025_statistical_history": 321152784,
+        "statistical_minus_original": -105000,
+        "original_labels": "Total expenditures",
+        "original_source_url": "https://www.orangecountync.gov/DocumentCenter/View/23668",
+        "original_printed_pages": "19-20",
+        "statistical_source_url": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final",
+        "statistical_printed_page": 162,
+        "statistical_pdf_page": 179,
+        "status": "source difference retained"
+      },
+      {
+        "fiscal_year": 2023,
+        "measure": "Long-term debt issued",
+        "original_basic_statement": 14298000,
+        "fy2025_statistical_history": 15865109,
+        "statistical_minus_original": 1567109,
+        "original_labels": "Long-term debt issued",
+        "original_source_url": "https://www.orangecountync.gov/DocumentCenter/View/26108",
+        "original_printed_pages": "22-23",
+        "statistical_source_url": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final",
+        "statistical_printed_page": 162,
+        "statistical_pdf_page": 179,
+        "status": "source difference retained"
+      },
+      {
+        "fiscal_year": 2022,
+        "measure": "Long-term debt issued",
+        "original_basic_statement": 56444734,
+        "fy2025_statistical_history": 56474149,
+        "statistical_minus_original": 29415,
+        "original_labels": "Long-term debt issued",
+        "original_source_url": "https://www.orangecountync.gov/DocumentCenter/View/23668",
+        "original_printed_pages": "19-20",
+        "statistical_source_url": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final",
+        "statistical_printed_page": 162,
+        "statistical_pdf_page": 179,
+        "status": "source difference retained"
+      },
+      {
+        "fiscal_year": 2023,
+        "measure": "Issuance of leases",
+        "original_basic_statement": 580585,
+        "fy2025_statistical_history": 0,
+        "statistical_minus_original": -580585,
+        "original_labels": "Issuance of leases",
+        "original_source_url": "https://www.orangecountync.gov/DocumentCenter/View/26108",
+        "original_printed_pages": "22-23",
+        "statistical_source_url": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final",
+        "statistical_printed_page": 162,
+        "statistical_pdf_page": 179,
+        "status": "source difference retained"
+      },
+      {
+        "fiscal_year": 2022,
+        "measure": "Issuance of leases",
+        "original_basic_statement": 29415,
+        "fy2025_statistical_history": 0,
+        "statistical_minus_original": -29415,
+        "original_labels": "Inception of lease",
+        "original_source_url": "https://www.orangecountync.gov/DocumentCenter/View/23668",
+        "original_printed_pages": "19-20",
+        "statistical_source_url": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final",
+        "statistical_printed_page": 162,
+        "statistical_pdf_page": 179,
+        "status": "source difference retained"
+      },
+      {
+        "fiscal_year": 2023,
+        "measure": "Issuance of subscriptions",
+        "original_basic_statement": 986524,
+        "fy2025_statistical_history": 0,
+        "statistical_minus_original": -986524,
+        "original_labels": "Issuance of subscriptions",
+        "original_source_url": "https://www.orangecountync.gov/DocumentCenter/View/26108",
+        "original_printed_pages": "22-23",
+        "statistical_source_url": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final",
+        "statistical_printed_page": 162,
+        "statistical_pdf_page": 179,
+        "status": "source difference retained"
+      },
+      {
+        "fiscal_year": 2022,
+        "measure": "Transfers from other funds",
+        "original_basic_statement": 8903229,
+        "fy2025_statistical_history": 8882396,
+        "statistical_minus_original": -20833,
+        "original_labels": "Transfers from other funds",
+        "original_source_url": "https://www.orangecountync.gov/DocumentCenter/View/23668",
+        "original_printed_pages": "19-20",
+        "statistical_source_url": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final",
+        "statistical_printed_page": 162,
+        "statistical_pdf_page": 179,
+        "status": "source difference retained"
+      },
+      {
+        "fiscal_year": 2022,
+        "measure": "Transfers to other funds",
+        "original_basic_statement": -9693229,
+        "fy2025_statistical_history": -9672396,
+        "statistical_minus_original": 20833,
+        "original_labels": "Transfers to other funds",
+        "original_source_url": "https://www.orangecountync.gov/DocumentCenter/View/23668",
+        "original_printed_pages": "19-20",
+        "statistical_source_url": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final",
+        "statistical_printed_page": 162,
+        "statistical_pdf_page": 179,
+        "status": "source difference retained"
+      },
+      {
+        "fiscal_year": 2021,
+        "measure": "Investment earnings",
+        "original_basic_statement": 40085,
+        "fy2025_statistical_history": 292024,
+        "statistical_minus_original": 251939,
+        "original_labels": "Investment earnings",
+        "original_source_url": "https://www.orangecountync.gov/DocumentCenter/View/19139",
+        "original_printed_pages": "20-21",
+        "statistical_source_url": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final",
+        "statistical_printed_page": 163,
+        "statistical_pdf_page": 180,
+        "status": "source difference retained"
+      },
+      {
+        "fiscal_year": 2021,
+        "measure": "Other revenues",
+        "original_basic_statement": 2937491,
+        "fy2025_statistical_history": 2685552,
+        "statistical_minus_original": -251939,
+        "original_labels": "License and permits + Miscellaneous",
+        "original_source_url": "https://www.orangecountync.gov/DocumentCenter/View/19139",
+        "original_printed_pages": "20-21",
+        "statistical_source_url": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final",
+        "statistical_printed_page": 163,
+        "statistical_pdf_page": 180,
+        "status": "source difference retained"
+      }
+    ]
+  },
+  "sources": [
+    {
+      "source_id": "OC-O26",
+      "title": "FY2025-26 Budget Ordinance ORD-2025-022",
+      "url": "https://www.orangecountync.gov/DocumentCenter/View/32155/Budget-Ordinance-FY2025-26",
+      "status": "adopted",
+      "period": "2025-07-01 to 2026-06-30"
+    },
+    {
+      "source_id": "OC-B26",
+      "title": "FY2025-26 Commissioner Approved Annual Operating Budget",
+      "url": "https://www.orangecountync.gov/DocumentCenter/View/34557/FY25-26-Commissioner-Approved-Budget-Web-Version",
+      "status": "adopted book; narratives contain inconsistencies",
+      "period": "2025-07-01 to 2026-06-30"
+    },
+    {
+      "source_id": "OC-ADOPT26",
+      "title": "June 17, 2025 County budget approval announcement",
+      "url": "https://orangecountync.gov/m/newsflash/Home/Detail/1278",
+      "status": "official confirmation of adoption June 17, 2025"
+    },
+    {
+      "source_id": "OC-AUDIT-INDEX",
+      "title": "County financial statements index",
+      "url": "https://orangecountync.gov/732/Financial-Statements",
+      "status": "checked November 3, 2026; latest listed audit FY2025, not FY2026"
+    },
+    {
+      "source_id": "OC-ACTUAL-DASHBOARD",
+      "title": "Financial Reporting - Budget vs. Actual",
+      "url": "https://orangecountync.gov/2718/Financial-Reporting",
+      "status": "described as current fiscal year and prior-business-day update; not established as FY2026 year-end actual"
+    },
+    {
+      "source_id": "OC-Q3-26",
+      "title": "May 19, 2026 CFO Third Quarter Financial Report",
+      "url": "https://orangecountync.gov/AgendaCenter/ViewFile/Agenda/_05192026-2607",
+      "pdf_pages": [
+        458,
+        459,
+        460,
+        461,
+        462
+      ],
+      "status": "unaudited interim through March 31, 2026"
+    },
+    {
+      "source_id": "OC-AMEND12-26",
+      "title": "June 16, 2026 Board agenda with FY2026 amendments #12, #12-A, #12-B, #12-C",
+      "url": "https://www.orangecountync.gov/AgendaCenter/ViewFile/Agenda/_06162026-2625",
+      "pdf_pages": [
+        204,
+        569,
+        576,
+        590
+      ],
+      "status": "proposal text with adoption separately evidenced in official minutes"
+    },
+    {
+      "source_id": "OC-AMEND13-26",
+      "title": "July 9, 2026 Board agenda with FY2026 amendment #13",
+      "url": "https://www.orangecountync.gov/AgendaCenter/ViewFile/Agenda/_07092026-2641",
+      "pdf_pages": [
+        327,
+        329
+      ],
+      "status": "proposal text with adoption separately evidenced in official minutes"
+    },
+    {
+      "source_id": "OC-MINUTES-26",
+      "title": "August 25, 2026 Board agenda containing June 16 and July 9 minutes",
+      "url": "https://www.orangecountync.gov/AgendaCenter/ViewFile/Agenda/_08252026-2654",
+      "pdf_pages": [
+        136,
+        137,
+        173
+      ],
+      "status": "superseded as adoption evidence by standalone approved minutes retained in this source register"
+    },
+    {
+      "source_id": "OC-MINUTES-06022026-2620",
+      "title": "Official approved Board minutes 06022026",
+      "url": "https://orangecountync.gov/AgendaCenter/ViewFile/Minutes/_06022026-2620",
+      "pdf_pages": [
+        1,
+        29
+      ],
+      "minutes_approved_date": "2026-07-09",
+      "status": "approved minutes"
+    },
+    {
+      "source_id": "OC-MINUTES-06162026-2625",
+      "title": "Official approved Board minutes 06162026",
+      "url": "https://orangecountync.gov/AgendaCenter/ViewFile/Minutes/_06162026-2625",
+      "pdf_pages": [
+        1,
+        29,
+        48,
+        49
+      ],
+      "minutes_approved_date": "2026-08-25",
+      "status": "approved minutes"
+    },
+    {
+      "source_id": "OC-MINUTES-07092026-2641",
+      "title": "Official approved Board minutes 07092026",
+      "url": "https://orangecountync.gov/AgendaCenter/ViewFile/Minutes/_07092026-2641",
+      "pdf_pages": [
+        1,
+        33
+      ],
+      "minutes_approved_date": "2026-08-25",
+      "status": "approved minutes"
+    },
+    {
+      "source_id": "OC-MINUTES-03172026",
+      "title": "March17 2026 official approved Board minutes",
+      "url": "https://orangecountync.gov/AgendaCenter/ViewFile/Minutes/_03172026-2553",
+      "pdf_pages": [
+        1,
+        29
+      ],
+      "minutes_approved_date": "2026-04-07",
+      "status": "approved minutes"
+    }
+  ],
+  "validation": {
+    "financing_sum_usd": 306037445,
+    "function_sum_usd": 306037445,
+    "all_function_children_reconcile": true,
+    "retained_negative_support_allocation_usd": -2821638,
+    "retained_zero_school_equity_training_usd": 0
+  }
+}

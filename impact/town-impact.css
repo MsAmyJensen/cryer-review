@@ -1,0 +1,16 @@
+/* Hillsborough IMPACT follows the same masthead and type as the Town's big picture. */
+.tl-impact .intro { padding:clamp(2rem,4vw,3.2rem) 0 1.8rem }
+.tl-impact .intro h1 { max-width:23ch }
+.tl-impact .intro nav a { color:var(--navy); text-decoration-color:var(--gold); text-decoration-thickness:2px }
+.tl-impact .wrap h2 { font-weight:500; letter-spacing:-.035em }
+.tl-impact .timeline article { border-color:var(--gold) }
+.tl-impact .focus { background:var(--rail); border-left-color:var(--navy) }
+.tl-impact .rail-funding { background:#f0f5f2; color:var(--ink); border-color:var(--line); border-left-color:var(--green); font-family:var(--tl-font); scroll-margin-top:0 }
+.tl-impact .rail-funding h4 { color:var(--ink) }
+.tl-impact .rail-funding :is(.rf-lead strong,.rf-lines div:last-child dt,.rf-lines div:last-child dd,summary) { color:var(--green) }
+.tl-impact .rail-funding a { color:var(--link) }
+.tl-impact main>.question { background:var(--deep); border-top:3px solid var(--gold) }
+.tl-impact .question .eyebrow { color:#f5d494 }
+.tl-impact .question h2 { color:#fff }
+.tl-impact .question a { color:#fff }
+.tl-impact .question :focus-visible { outline-color:#f5d494 }

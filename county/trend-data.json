@@ -1,0 +1,796 @@
+{
+  "version": "1.0",
+  "prepared_at": "2026-11-04",
+  "title": "Revenue, spending and transfers",
+  "units": "USD nominal",
+  "default_scope": "General Fund plus Debt Service Fund",
+  "historical_rows": [
+    {
+      "fiscal_year": 2018,
+      "period_start": "2017-07-01",
+      "period_end": "2018-06-30",
+      "status": "audited_actual_original_vintage",
+      "scope": "General Fund plus Debt Service Fund",
+      "basis": "Modified-accrual governmental fund statements; nominal USD",
+      "reported_revenue": 212982678,
+      "reported_expenditure": 212412586,
+      "transfers_in": 3564097,
+      "transfers_out": 4281784,
+      "net_transfers_out": 717687,
+      "expenditure_plus_net_transfers_out": 213130273,
+      "non_transfer_other_financing_net": 955888,
+      "pre_financing_balance": -147595,
+      "audited_fund_balance_change": 808293,
+      "equation_residual": 0,
+      "gf_fund_balance_change": 808293,
+      "dsf_fund_balance_change": 0,
+      "lease_inception_financing": 0,
+      "subscription_inception_financing": 0,
+      "financing_components": [
+        {
+          "fund": "General Fund",
+          "source_label": "Proceeds from sale of capital assets",
+          "amount": 190910
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Bonds issued",
+          "amount": 0
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Premium on financing arrangements",
+          "amount": 4995148
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Transfers in",
+          "amount": 3564097
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Transfers out",
+          "amount": -4281784
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Installment notes issued",
+          "amount": 25860898
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Payment to refunded bond escrow agent",
+          "amount": -30091068
+        }
+      ],
+      "source": {
+        "url": "https://www.orangecountync.gov/Archive.aspx?ADID=410",
+        "printed_pages": [
+          18
+        ],
+        "pdf_pages": [
+          40
+        ],
+        "source_title": "FY2018 original Annual Comprehensive Financial Report, Statement of Revenues Expenditures and Changes in Fund Balances"
+      },
+      "notes": [
+        "The separate Debt Service Fund did not yet exist. Debt service in the General Fund remains included. Zero is a structural fund-scope adjustment, not evidence of no debt payments."
+      ]
+    },
+    {
+      "fiscal_year": 2019,
+      "period_start": "2018-07-01",
+      "period_end": "2019-06-30",
+      "status": "audited_actual_original_vintage",
+      "scope": "General Fund plus Debt Service Fund",
+      "basis": "Modified-accrual governmental fund statements; nominal USD",
+      "reported_revenue": 220658464,
+      "reported_expenditure": 216357444,
+      "transfers_in": 3487600,
+      "transfers_out": 5154456,
+      "net_transfers_out": 1666856,
+      "expenditure_plus_net_transfers_out": 218024300,
+      "non_transfer_other_financing_net": 38763,
+      "pre_financing_balance": 2634164,
+      "audited_fund_balance_change": 2672927,
+      "equation_residual": 0,
+      "gf_fund_balance_change": 2672927,
+      "dsf_fund_balance_change": 0,
+      "lease_inception_financing": 0,
+      "subscription_inception_financing": 0,
+      "financing_components": [
+        {
+          "fund": "General Fund",
+          "source_label": "Proceeds from sale of capital assets",
+          "amount": 12963
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Bonds issued",
+          "amount": 0
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Premium on financing arrangements",
+          "amount": 0
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Transfers in",
+          "amount": 3487600
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Transfers out",
+          "amount": -5154456
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Installment notes issued",
+          "amount": 25800
+        }
+      ],
+      "source": {
+        "url": "https://www.orangecountync.gov/Archive.aspx?ADID=552",
+        "printed_pages": [
+          18
+        ],
+        "pdf_pages": [
+          40
+        ],
+        "source_title": "FY2019 original Annual Comprehensive Financial Report, Statement of Revenues Expenditures and Changes in Fund Balances"
+      },
+      "notes": [
+        "The separate Debt Service Fund did not yet exist. Debt service in the General Fund remains included. Zero is a structural fund-scope adjustment, not evidence of no debt payments."
+      ]
+    },
+    {
+      "fiscal_year": 2020,
+      "period_start": "2019-07-01",
+      "period_end": "2020-06-30",
+      "status": "audited_actual_original_vintage",
+      "scope": "General Fund plus Debt Service Fund",
+      "basis": "Modified-accrual governmental fund statements; nominal USD",
+      "reported_revenue": 228292446,
+      "reported_expenditure": 227071555,
+      "transfers_in": 6519002,
+      "transfers_out": 6610186,
+      "net_transfers_out": 91184,
+      "expenditure_plus_net_transfers_out": 227162739,
+      "non_transfer_other_financing_net": 605458,
+      "pre_financing_balance": 1129707,
+      "audited_fund_balance_change": 1735165,
+      "equation_residual": 0,
+      "gf_fund_balance_change": 1735165,
+      "dsf_fund_balance_change": 0,
+      "lease_inception_financing": 0,
+      "subscription_inception_financing": 0,
+      "financing_components": [
+        {
+          "fund": "General Fund",
+          "source_label": "Proceeds from sale of capital assets",
+          "amount": 27004
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Issuance of general obligation bonds",
+          "amount": 0
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Issuance of installment notes",
+          "amount": 13459675
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Premium on financing arrangements",
+          "amount": 1668143
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Refunding deposit with bond escrow agent",
+          "amount": -14549364
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Transfers in",
+          "amount": 6519002
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Transfers out",
+          "amount": -6610186
+        }
+      ],
+      "source": {
+        "url": "https://www.orangecountync.gov/DocumentCenter/View/14315",
+        "printed_pages": [
+          18
+        ],
+        "pdf_pages": [
+          40
+        ],
+        "source_title": "FY2020 original Annual Comprehensive Financial Report, Statement of Revenues Expenditures and Changes in Fund Balances"
+      },
+      "notes": [
+        "The separate Debt Service Fund did not yet exist. Debt service in the General Fund remains included. Zero is a structural fund-scope adjustment, not evidence of no debt payments."
+      ]
+    },
+    {
+      "fiscal_year": 2021,
+      "period_start": "2020-07-01",
+      "period_end": "2021-06-30",
+      "status": "audited_actual_original_vintage",
+      "scope": "General Fund plus Debt Service Fund",
+      "basis": "Modified-accrual governmental fund statements; nominal USD",
+      "reported_revenue": 240162106,
+      "reported_expenditure": 231143605,
+      "transfers_in": 7566105,
+      "transfers_out": 8826409,
+      "net_transfers_out": 1260304,
+      "expenditure_plus_net_transfers_out": 232403909,
+      "non_transfer_other_financing_net": 415478,
+      "pre_financing_balance": 7758197,
+      "audited_fund_balance_change": 8173675,
+      "equation_residual": 0,
+      "gf_fund_balance_change": 8173675,
+      "dsf_fund_balance_change": 0,
+      "lease_inception_financing": 0,
+      "subscription_inception_financing": 0,
+      "financing_components": [
+        {
+          "fund": "General Fund",
+          "source_label": "Long-term debt issued",
+          "amount": 414056
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Premium on long-term debt issued",
+          "amount": 0
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Payment to bond escrow agent",
+          "amount": 0
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Transfers from other funds",
+          "amount": 7566105
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Transfers to other funds",
+          "amount": -8826409
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Sale of capital assets",
+          "amount": 1422
+        }
+      ],
+      "source": {
+        "url": "https://www.orangecountync.gov/DocumentCenter/View/19139",
+        "printed_pages": [
+          20
+        ],
+        "pdf_pages": [
+          36
+        ],
+        "source_title": "FY2021 original Annual Comprehensive Financial Report, Statement of Revenues Expenditures and Changes in Fund Balances"
+      },
+      "notes": [
+        "The separate Debt Service Fund did not yet exist. Debt service in the General Fund remains included. Zero is a structural fund-scope adjustment, not evidence of no debt payments."
+      ]
+    },
+    {
+      "fiscal_year": 2022,
+      "period_start": "2021-07-01",
+      "period_end": "2022-06-30",
+      "status": "audited_actual_original_vintage",
+      "scope": "General Fund plus Debt Service Fund",
+      "basis": "Modified-accrual governmental fund statements; nominal USD",
+      "reported_revenue": 256498678,
+      "reported_expenditure": 242217111,
+      "transfers_in": 95337,
+      "transfers_out": 9272892,
+      "net_transfers_out": 9177555,
+      "expenditure_plus_net_transfers_out": 251394666,
+      "non_transfer_other_financing_net": 125354,
+      "pre_financing_balance": 5104012,
+      "audited_fund_balance_change": 5229366,
+      "equation_residual": 0,
+      "gf_fund_balance_change": 5229366,
+      "dsf_fund_balance_change": 0,
+      "lease_inception_financing": 29415,
+      "subscription_inception_financing": 0,
+      "financing_components": [
+        {
+          "fund": "General Fund",
+          "source_label": "Long-term debt issued",
+          "amount": 0
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Inception of lease",
+          "amount": 29415
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Premium on long-term debt issued",
+          "amount": 0
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Transfers from other funds",
+          "amount": 95337
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Transfers to other funds",
+          "amount": -9272892
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Sale of capital assets",
+          "amount": 95939
+        }
+      ],
+      "source": {
+        "url": "https://www.orangecountync.gov/DocumentCenter/View/23668",
+        "printed_pages": [
+          19
+        ],
+        "pdf_pages": [
+          35
+        ],
+        "source_title": "FY2022 original Annual Comprehensive Financial Report, Statement of Revenues Expenditures and Changes in Fund Balances"
+      },
+      "notes": [
+        "The separate Debt Service Fund did not yet exist. Debt service in the General Fund remains included. Zero is a structural fund-scope adjustment, not evidence of no debt payments.",
+        "Non-transfer financing includes lease inception 29,415 and subscription inception 0. Reported expenditure includes noncash lease/subscription recognition; this is not a recurring-cash operating gap. Financing alone is not used to subtract unverified expenditure entries.",
+        "A $105,000 original-versus-statistical discrepancy affects all-governmental totals, not a demonstrated error in these narrower two-fund totals."
+      ]
+    },
+    {
+      "fiscal_year": 2023,
+      "period_start": "2022-07-01",
+      "period_end": "2023-06-30",
+      "status": "audited_actual_original_vintage",
+      "scope": "General Fund plus Debt Service Fund",
+      "basis": "Modified-accrual governmental fund statements; nominal USD",
+      "reported_revenue": 269240284,
+      "reported_expenditure": 251573616,
+      "transfers_in": 44154425,
+      "transfers_out": 57975537,
+      "net_transfers_out": 13821112,
+      "expenditure_plus_net_transfers_out": 265394728,
+      "non_transfer_other_financing_net": 1962378,
+      "pre_financing_balance": 3845556,
+      "audited_fund_balance_change": 5807934,
+      "equation_residual": 0,
+      "gf_fund_balance_change": -938127,
+      "dsf_fund_balance_change": 6746061,
+      "lease_inception_financing": 580585,
+      "subscription_inception_financing": 986524,
+      "financing_components": [
+        {
+          "fund": "General Fund",
+          "source_label": "Long-term debt issued",
+          "amount": 0
+        },
+        {
+          "fund": "Debt Service Fund",
+          "source_label": "Long-term debt issued",
+          "amount": 235411
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Issuance of leases",
+          "amount": 580585
+        },
+        {
+          "fund": "Debt Service Fund",
+          "source_label": "Issuance of leases",
+          "amount": 0
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Issuance of subscriptions",
+          "amount": 986524
+        },
+        {
+          "fund": "Debt Service Fund",
+          "source_label": "Issuance of subscriptions",
+          "amount": 0
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Transfers from other funds",
+          "amount": 77255
+        },
+        {
+          "fund": "Debt Service Fund",
+          "source_label": "Transfers from other funds",
+          "amount": 44077170
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Transfers to other funds",
+          "amount": -57975537
+        },
+        {
+          "fund": "Debt Service Fund",
+          "source_label": "Transfers to other funds",
+          "amount": 0
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Sale of capital assets",
+          "amount": 159858
+        },
+        {
+          "fund": "Debt Service Fund",
+          "source_label": "Sale of capital assets",
+          "amount": 0
+        }
+      ],
+      "source": {
+        "url": "https://www.orangecountync.gov/DocumentCenter/View/26108",
+        "printed_pages": [
+          22
+        ],
+        "pdf_pages": [
+          38
+        ],
+        "source_title": "FY2023 original Annual Comprehensive Financial Report, Statement of Revenues Expenditures and Changes in Fund Balances"
+      },
+      "notes": [
+        "The separate Debt Service Fund begins. Both funds are included to avoid an artificial spending drop.",
+        "Non-transfer financing includes lease inception 580,585 and subscription inception 986,524. Reported expenditure includes noncash lease/subscription recognition; this is not a recurring-cash operating gap. Financing alone is not used to subtract unverified expenditure entries."
+      ]
+    },
+    {
+      "fiscal_year": 2024,
+      "period_start": "2023-07-01",
+      "period_end": "2024-06-30",
+      "status": "audited_actual_original_vintage",
+      "scope": "General Fund plus Debt Service Fund",
+      "basis": "Modified-accrual governmental fund statements; nominal USD",
+      "reported_revenue": 278395734,
+      "reported_expenditure": 283356375,
+      "transfers_in": 33785378,
+      "transfers_out": 39235893,
+      "net_transfers_out": 5450515,
+      "expenditure_plus_net_transfers_out": 288806890,
+      "non_transfer_other_financing_net": 8848345,
+      "pre_financing_balance": -10411156,
+      "audited_fund_balance_change": -1562811,
+      "equation_residual": 0,
+      "gf_fund_balance_change": 1919815,
+      "dsf_fund_balance_change": -3482626,
+      "lease_inception_financing": 8454537,
+      "subscription_inception_financing": 0,
+      "financing_components": [
+        {
+          "fund": "General Fund",
+          "source_label": "Long-term debt issued",
+          "amount": 0
+        },
+        {
+          "fund": "Debt Service Fund",
+          "source_label": "Long-term debt issued",
+          "amount": 360908
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Issuance of leases",
+          "amount": 8454537
+        },
+        {
+          "fund": "Debt Service Fund",
+          "source_label": "Issuance of leases",
+          "amount": 0
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Premium on long-term debt issued",
+          "amount": 0
+        },
+        {
+          "fund": "Debt Service Fund",
+          "source_label": "Premium on long-term debt issued",
+          "amount": 0
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Transfers from other funds",
+          "amount": 1537732
+        },
+        {
+          "fund": "Debt Service Fund",
+          "source_label": "Transfers from other funds",
+          "amount": 32247646
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Transfers to other funds",
+          "amount": -39235893
+        },
+        {
+          "fund": "Debt Service Fund",
+          "source_label": "Transfers to other funds",
+          "amount": 0
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Sale of capital assets",
+          "amount": 32900
+        },
+        {
+          "fund": "Debt Service Fund",
+          "source_label": "Sale of capital assets",
+          "amount": 0
+        }
+      ],
+      "source": {
+        "url": "https://www.orangecountync.gov/DocumentCenter/View/30477/Annual-Comprehensive-Financial-Report-for-Fiscal-Year-Ending-June-30-2024",
+        "printed_pages": [
+          21
+        ],
+        "pdf_pages": [
+          37
+        ],
+        "source_title": "FY2024 original Annual Comprehensive Financial Report, Statement of Revenues Expenditures and Changes in Fund Balances"
+      },
+      "notes": [
+        "Non-transfer financing includes lease inception 8,454,537 and subscription inception 0. Reported expenditure includes noncash lease/subscription recognition; this is not a recurring-cash operating gap. Financing alone is not used to subtract unverified expenditure entries."
+      ]
+    },
+    {
+      "fiscal_year": 2025,
+      "period_start": "2024-07-01",
+      "period_end": "2025-06-30",
+      "status": "audited_actual_original_vintage",
+      "scope": "General Fund plus Debt Service Fund",
+      "basis": "Modified-accrual governmental fund statements; nominal USD",
+      "reported_revenue": 291809557,
+      "reported_expenditure": 287371532,
+      "transfers_in": 31137464,
+      "transfers_out": 39020345,
+      "net_transfers_out": 7882881,
+      "expenditure_plus_net_transfers_out": 295254413,
+      "non_transfer_other_financing_net": 1410131,
+      "pre_financing_balance": -3444856,
+      "audited_fund_balance_change": -2034725,
+      "equation_residual": 0,
+      "gf_fund_balance_change": 640327,
+      "dsf_fund_balance_change": -2675052,
+      "lease_inception_financing": 396881,
+      "subscription_inception_financing": 395481,
+      "financing_components": [
+        {
+          "fund": "General Fund",
+          "source_label": "Long-term debt issued",
+          "amount": 0
+        },
+        {
+          "fund": "Debt Service Fund",
+          "source_label": "Long-term debt issued",
+          "amount": 492333
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Issuance of leases",
+          "amount": 396881
+        },
+        {
+          "fund": "Debt Service Fund",
+          "source_label": "Issuance of leases",
+          "amount": 0
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Issuance of subscriptions",
+          "amount": 395481
+        },
+        {
+          "fund": "Debt Service Fund",
+          "source_label": "Issuance of subscriptions",
+          "amount": 0
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Premium on long-term debt issued",
+          "amount": 0
+        },
+        {
+          "fund": "Debt Service Fund",
+          "source_label": "Premium on long-term debt issued",
+          "amount": 0
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Transfers from other funds",
+          "amount": 1149818
+        },
+        {
+          "fund": "Debt Service Fund",
+          "source_label": "Transfers from other funds",
+          "amount": 29987646
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Transfers to other funds",
+          "amount": -39020345
+        },
+        {
+          "fund": "Debt Service Fund",
+          "source_label": "Transfers to other funds",
+          "amount": 0
+        },
+        {
+          "fund": "General Fund",
+          "source_label": "Sale of capital assets",
+          "amount": 125436
+        },
+        {
+          "fund": "Debt Service Fund",
+          "source_label": "Sale of capital assets",
+          "amount": 0
+        }
+      ],
+      "source": {
+        "url": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final",
+        "printed_pages": [
+          22
+        ],
+        "pdf_pages": [
+          35
+        ],
+        "source_title": "FY2025 original Annual Comprehensive Financial Report, Statement of Revenues Expenditures and Changes in Fund Balances"
+      },
+      "notes": [
+        "Non-transfer financing includes lease inception 396,881 and subscription inception 395,481. Reported expenditure includes noncash lease/subscription recognition; this is not a recurring-cash operating gap. Financing alone is not used to subtract unverified expenditure entries.",
+        "The General Fund alone increased $640,327 while Debt Service Fund decreased $2,675,052. The combined annual change excludes the $4,610,217 prior-period GF opening-balance correction. Do not subtract unadjusted year-end balances."
+      ]
+    }
+  ],
+  "adopted_budget_context": [
+    {
+      "fiscal_year": 2026,
+      "status": "original_adopted_budget_not_actual_or_forecast",
+      "scope": "General Fund plus Debt Service Fund",
+      "basis": "Budget appropriation basis; keep separate from audited historical series",
+      "current_revenue": 299069411,
+      "budgeted_expenditure_excluding_transfers": 298919253,
+      "transfers_in": 32997429,
+      "transfers_out": 41876549,
+      "net_transfers_out": 8879120,
+      "expenditure_plus_net_transfers_out": 307798373,
+      "pre_reserve_financing_balance": -8728962,
+      "appropriated_fund_balance": 8728962,
+      "budget_financing_residual": 0,
+      "actual_fund_balance_change": null,
+      "non_transfer_other_financing_net": null,
+      "fund_details": [
+        {
+          "fund": "General Fund",
+          "current_revenue": 298315586,
+          "transfers_in": 665729,
+          "appropriated_fund_balance": 7056130,
+          "appropriation": 306037445,
+          "transfers_out": 41876549
+        },
+        {
+          "fund": "Debt Service Fund",
+          "current_revenue": 753825,
+          "transfers_in": 32331700,
+          "appropriated_fund_balance": 1672832,
+          "appropriation": 34758357,
+          "transfers_out": 0
+        }
+      ],
+      "source": {
+        "url": "https://www.orangecountync.gov/DocumentCenter/View/32155/Budget-Ordinance-FY2025-26",
+        "printed_pages": [
+          1,
+          2,
+          3
+        ],
+        "pdf_pages": [
+          1,
+          2,
+          3
+        ],
+        "source_title": "FY2025-26 adopted Budget Ordinance"
+      },
+      "notes": [
+        "The plotted difference equals budgeted use of fund balance. It is planned financing, not an unfunded budget, actual loss, forecast deficit, or proof reserves will be consumed.",
+        "The combined current-revenue amount is not the same as the General Fund-only number used elsewhere.",
+        "Original-adopted comparison deliberately excludes later amendments. FY2026 later authority is available separately, but final actuals are not established.",
+        "Budget classifications differ from audited modified-accrual statements; do not connect these points to historical actuals as one continuous comparable series."
+      ]
+    },
+    {
+      "fiscal_year": 2027,
+      "status": "original_adopted_budget_not_actual_or_forecast",
+      "scope": "General Fund plus Debt Service Fund",
+      "basis": "Budget appropriation basis; keep separate from audited historical series",
+      "current_revenue": 320125341,
+      "budgeted_expenditure_excluding_transfers": 314736358,
+      "transfers_in": 40737783,
+      "transfers_out": 53220866,
+      "net_transfers_out": 12483083,
+      "expenditure_plus_net_transfers_out": 327219441,
+      "pre_reserve_financing_balance": -7094100,
+      "appropriated_fund_balance": 7094100,
+      "budget_financing_residual": 0,
+      "actual_fund_balance_change": null,
+      "non_transfer_other_financing_net": null,
+      "fund_details": [
+        {
+          "fund": "General Fund",
+          "current_revenue": 319754250,
+          "transfers_in": 242941,
+          "appropriated_fund_balance": 7068892,
+          "appropriation": 327066083,
+          "transfers_out": 53220866
+        },
+        {
+          "fund": "Debt Service Fund",
+          "current_revenue": 371091,
+          "transfers_in": 40494842,
+          "appropriated_fund_balance": 25208,
+          "appropriation": 40891141,
+          "transfers_out": 0
+        }
+      ],
+      "source": {
+        "url": "https://www.orangecountync.gov/DocumentCenter/View/39306/Budget-Ordinance-FY2026-27",
+        "printed_pages": [
+          1,
+          2,
+          3
+        ],
+        "pdf_pages": [
+          1,
+          2,
+          3
+        ],
+        "source_title": "FY2026-27 adopted Budget Ordinance"
+      },
+      "notes": [
+        "The plotted difference equals budgeted use of fund balance. It is planned financing, not an unfunded budget, actual loss, forecast deficit, or proof reserves will be consumed.",
+        "The combined current-revenue amount is not the same as the General Fund-only number used elsewhere.",
+        "Original-adopted comparison deliberately excludes later amendments. FY2026 later authority is available separately, but final actuals are not established.",
+        "Budget classifications differ from audited modified-accrual statements; do not connect these points to historical actuals as one continuous comparable series."
+      ]
+    }
+  ],
+  "methodology": {
+    "historical_revenue": "Sum reported Total revenues for GF and DSF; exclude transfers and other financing sources.",
+    "net_transfers_out": "Gross transfers out minus gross transfers in, summed across GF and DSF. Internal GF-to-DSF movement cancels in the net without needing to infer transfer counterparties.",
+    "uses": "Reported expenditures + net transfers out. This is an analytical comparison measure, not a source-published expenditure total.",
+    "pre_financing_balance": "Reported revenue - expenditures - net transfers out. Positive means revenue exceeded those uses before other financing; negative means it did not.",
+    "balance_bridge": "Pre-financing balance + net non-transfer other financing = reported annual change in GF+DSF fund balance.",
+    "budget_bridge": "Current revenue + appropriated fund balance = appropriation for both funds less incoming transfers. This is original-adopted financing authority, not actual outcomes."
+  },
+  "display_rules": [
+    "Use the two-line historical comparison with a selected-year bridge. Label use line Spending including net transfers; tooltip defines the exact formula.",
+    "Show annual audited actuals through FY2025; no FY2026 actual invented or audit wait required.",
+    "Keep FY2026 and FY2027 original adopted context in a separate panel, not connected to historical actuals.",
+    "Place noncash/lease caveat prominently beside FY2024, not only in a footnote.",
+    "No structural-deficit, recurring-cash shortfall, free-surplus or full-County-cost claim.",
+    "Do not add capital-project outlays to the transfer-inclusive line: some capital financing is already represented by transfers.",
+    "Do not add future debt service to a baseline that already includes the same debt payments.",
+    "Do not include reserves or borrowing as reported recurring revenue.",
+    "Keep projected operating balance FY2028-FY2039 unavailable. The approved future-debt chart remains a separate model, not a full operating forecast."
+  ],
+  "coverage_limits": [
+    "Does not consolidate all County funds, enterprises or school-district accounts.",
+    "Includes one-time costs, restricted revenues and noncash accounting recognition; not an inflation- or constant-service-adjusted series.",
+    "Original-year reporting vintages are preserved; later restatements are not silently backcast.",
+    "This source-derived historical comparison is not the methodology for an unsupported future County model."
+  ]
+}

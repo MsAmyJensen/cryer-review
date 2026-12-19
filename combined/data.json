@@ -1,0 +1,3266 @@
+{
+  "county": {
+    "assumptions": [
+      "FY18–FY25: audited governmental-funds General Fund expenditures less identifiable direct General Fund debt. FY26–FY27: adopted General Fund appropriations after excluding outgoing transfers; identifiable debt treatment is not necessarily equivalent.",
+      "FY27 adopted bridge: $327,066,083 less $53,220,866 in outgoing transfers. The remaining $273,845,217 includes $116,314,680 in current school funding (18,492 funded students × $6,290), $112,921,257 in direct County personnel and $44,609,280 in other appropriations.",
+      "FY28–FY39: Town Ledger assumptions, not an official County forecast. Direct County personnel grows 4% and other appropriations 3% in the base case. Other appropriations still include other education, some capital and potentially one-time spending; they are not a pure operating run rate.",
+      "School funding is modeled separately as funded-student count × allocation per funded student. Base: flat count, 3% annual unit growth. Both drivers are independent sensitivities, not predictions of enrollment or school-board appropriations.",
+      "The separate Debt Service Fund adopted FY27 debt payment and the CIP debt projections are not added to the expense sensitivity. FY37–FY39 are unavailable in the published CIP, not zero. No capital cash-outlay, revenue-gap or future tax-rate forecast is inferred."
+    ],
+    "basis": "County General Fund proxy. Audited years subtract identifiable direct debt; adopted and scenario years exclude outgoing transfers. It is not all-in County spending.",
+    "debtSources": [
+      {
+        "pdfPage": 228,
+        "title": "FY2026–27 Approved Budget, Debt Service Fund",
+        "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=228"
+      },
+      {
+        "pdfPage": 240,
+        "printedPage": 226,
+        "title": "Approved FY2026–36 Capital Investment Plan, County Debt Service and Debt Capacity (General Fund Only) – Tax Adjustment",
+        "url": "https://www.orangecountync.gov/DocumentCenter/View/39804#page=240"
+      }
+    ],
+    "rows": [
+      {
+        "note": "General Fund governmental-funds expenditure less separately identified direct General Fund debt service.",
+        "source": [
+          {
+            "pdfPage": 40,
+            "title": "Orange County FY2018 audited governmental funds statement",
+            "url": "https://www.orangecountync.gov/Archive.aspx?ADID=410#page=40"
+          }
+        ],
+        "spending": 184948111,
+        "status": "Calculated from audited actuals",
+        "taxRate": 0.8377,
+        "taxSource": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final#page=182",
+        "taxStatus": "Published rate",
+        "year": 2018
+      },
+      {
+        "note": "General Fund governmental-funds expenditure less separately identified direct General Fund debt service.",
+        "source": [
+          {
+            "pdfPage": 40,
+            "title": "Orange County FY2019 audited governmental funds statement",
+            "url": "https://www.orangecountync.gov/Archive.aspx?ADID=552#page=40"
+          }
+        ],
+        "spending": 186838778,
+        "status": "Calculated from audited actuals",
+        "taxRate": 0.8504,
+        "taxSource": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final#page=182",
+        "taxStatus": "Published rate",
+        "year": 2019
+      },
+      {
+        "note": "General Fund governmental-funds expenditure less separately identified direct General Fund debt service.",
+        "source": [
+          {
+            "pdfPage": 40,
+            "title": "Orange County FY2020 audited governmental funds statement",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/14315#page=40"
+          }
+        ],
+        "spending": 196164698,
+        "status": "Calculated from audited actuals",
+        "taxRate": 0.8679,
+        "taxSource": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final#page=182",
+        "taxStatus": "Published rate",
+        "year": 2020
+      },
+      {
+        "note": "General Fund governmental-funds expenditure less separately identified direct General Fund debt service.",
+        "source": [
+          {
+            "pdfPage": 36,
+            "title": "Orange County FY2021 audited governmental funds statement",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/19139#page=36"
+          }
+        ],
+        "spending": 197379389,
+        "status": "Calculated from audited actuals",
+        "taxRate": 0.8679,
+        "taxSource": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final#page=182",
+        "taxStatus": "Published rate",
+        "year": 2021
+      },
+      {
+        "note": "General Fund governmental-funds expenditure less separately identified direct General Fund debt service.",
+        "source": [
+          {
+            "pdfPage": 35,
+            "title": "Orange County FY2022 audited governmental funds statement",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/23668#page=35"
+          }
+        ],
+        "spending": 198912346,
+        "status": "Calculated from audited actuals",
+        "taxRate": 0.8187,
+        "taxSource": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final#page=182",
+        "taxStatus": "Published rate",
+        "year": 2022
+      },
+      {
+        "note": "General Fund governmental-funds expenditure less separately identified direct General Fund debt service. A dedicated Debt Service Fund began in FY23; debt classification changed.",
+        "source": [
+          {
+            "pdfPage": 38,
+            "title": "Orange County FY2023 audited governmental funds statement",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/26108#page=38"
+          }
+        ],
+        "spending": 209667244,
+        "status": "Calculated from audited actuals",
+        "taxRate": 0.8312,
+        "taxSource": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final#page=182",
+        "taxStatus": "Published rate",
+        "year": 2023
+      },
+      {
+        "note": "General Fund governmental-funds expenditure less separately identified direct General Fund debt service. Reported expenses include a large noncash lease-accounting entry.",
+        "source": [
+          {
+            "pdfPage": 37,
+            "title": "Orange County FY2024 audited governmental funds statement",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/30477#page=37"
+          }
+        ],
+        "spending": 241604467,
+        "status": "Calculated from audited actuals",
+        "taxRate": 0.8353,
+        "taxSource": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final#page=182",
+        "taxStatus": "Published rate",
+        "year": 2024
+      },
+      {
+        "note": "General Fund governmental-funds expenditure less separately identified direct General Fund debt service.",
+        "source": [
+          {
+            "pdfPage": 35,
+            "title": "Orange County FY2025 audited governmental funds statement",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/36506#page=35"
+          }
+        ],
+        "spending": 250268416,
+        "status": "Calculated from audited actuals",
+        "taxRate": 0.8629,
+        "taxSource": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final#page=182",
+        "taxStatus": "Published rate",
+        "year": 2025
+      },
+      {
+        "note": "Outgoing transfers are excluded. Direct debt may remain where the budget does not show it separately.",
+        "source": [
+          {
+            "title": "Orange County FY2025–26 adopted Budget Ordinance",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/32155/Budget-Ordinance-FY2025-26#page=1"
+          },
+          {
+            "pdfPage": 61,
+            "title": "FY2026–27 Approved Budget, General Fund appropriation by function",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=61"
+          },
+          {
+            "pdfPage": 239,
+            "title": "FY2026–27 Approved Budget, transfers to other funds",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=239"
+          }
+        ],
+        "spending": 264160896,
+        "status": "Adopted budget, after outgoing transfers",
+        "taxRate": 0.6383,
+        "taxSource": "https://www.orangecountync.gov/DocumentCenter/View/24526/2025-Rate-Codes-PDF?bidId=",
+        "taxStatus": "Published rate",
+        "year": 2026
+      },
+      {
+        "debt": {
+          "cipAdditional": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_new_or_authorized_but_unissued",
+            "value": 1872249
+          },
+          "cipExisting": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_existing_debt_only",
+            "value": 38535677
+          },
+          "cipPlannedInclusive": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_including_new_or_authorized_but_unissued",
+            "value": 40407927
+          },
+          "dedicatedFundBudget": {
+            "sourceRefs": [
+              "approved_budget_debt"
+            ],
+            "status": "adopted_budget",
+            "value": 40663814
+          }
+        },
+        "note": "Outgoing transfers are excluded. Direct debt may remain where the budget does not show it separately.",
+        "source": [
+          {
+            "title": "Orange County FY2026–27 adopted Budget Ordinance",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39306/Budget-Ordinance-FY2026-27#page=1"
+          },
+          {
+            "pdfPage": 61,
+            "title": "FY2026–27 Approved Budget, General Fund appropriation by function",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=61"
+          },
+          {
+            "pdfPage": 239,
+            "title": "FY2026–27 Approved Budget, transfers to other funds",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=239"
+          }
+        ],
+        "spending": 273845217,
+        "status": "Adopted budget, after outgoing transfers",
+        "taxRate": 0.6805,
+        "taxSource": "https://www.orangecountync.gov/897/Tax-Rates-and-Fees-Information",
+        "taxStatus": "Published rate",
+        "year": 2027
+      },
+      {
+        "blanketBenchmark": {
+          "0.02": 279322121,
+          "0.03": 282060574,
+          "0.04": 284799026
+        },
+        "debt": {
+          "cipAdditional": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_new_or_authorized_but_unissued",
+            "value": 12052188
+          },
+          "cipExisting": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_existing_debt_only",
+            "value": 32694762
+          },
+          "cipPlannedInclusive": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_including_new_or_authorized_but_unissued",
+            "value": 44746950
+          },
+          "dedicatedFundBudget": null
+        },
+        "note": "Town Ledger spending scenario, not an official County forecast. Excludes outgoing transfers; may include capital or one-time items embedded in other appropriations.",
+        "source": [
+          {
+            "locator": "Adopted General Fund appropriation p. 2; separate current school allocation §V pp. 5–6.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39306/Budget-Ordinance-FY2026-27#page=2"
+          },
+          {
+            "locator": "Adopted General Fund department Personnel Services, PDF pp. 81–222.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=81"
+          },
+          {
+            "locator": "Central recurring personnel budgets and hiring-delay attrition in Non-departmental Special Appropriations, PDF pp. 240–242; personnel definition p. 636.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=240"
+          }
+        ],
+        "spending": 283189786,
+        "spendingCases": {
+          "central": {
+            "-0.01/0.02": {
+              "other": 45947558,
+              "personnel": 117438107,
+              "school": 117454564,
+              "total": 280840230
+            },
+            "-0.01/0.03": {
+              "other": 45947558,
+              "personnel": 117438107,
+              "school": 118606079,
+              "total": 281991745
+            },
+            "-0.01/0.04": {
+              "other": 45947558,
+              "personnel": 117438107,
+              "school": 119757595,
+              "total": 283143260
+            },
+            "0.00/0.02": {
+              "other": 45947558,
+              "personnel": 117438107,
+              "school": 118640974,
+              "total": 282026639
+            },
+            "0.00/0.03": {
+              "other": 45947558,
+              "personnel": 117438107,
+              "school": 119804120,
+              "total": 283189786
+            },
+            "0.00/0.04": {
+              "other": 45947558,
+              "personnel": 117438107,
+              "school": 120967267,
+              "total": 284352933
+            },
+            "0.01/0.02": {
+              "other": 45947558,
+              "personnel": 117438107,
+              "school": 119827383,
+              "total": 283213049
+            },
+            "0.01/0.03": {
+              "other": 45947558,
+              "personnel": 117438107,
+              "school": 121002162,
+              "total": 284387827
+            },
+            "0.01/0.04": {
+              "other": 45947558,
+              "personnel": 117438107,
+              "school": 122176940,
+              "total": 285562606
+            }
+          },
+          "high": {
+            "-0.01/0.02": {
+              "other": 46393651,
+              "personnel": 118567320,
+              "school": 117454564,
+              "total": 282415535
+            },
+            "-0.01/0.03": {
+              "other": 46393651,
+              "personnel": 118567320,
+              "school": 118606079,
+              "total": 283567050
+            },
+            "-0.01/0.04": {
+              "other": 46393651,
+              "personnel": 118567320,
+              "school": 119757595,
+              "total": 284718566
+            },
+            "0.00/0.02": {
+              "other": 46393651,
+              "personnel": 118567320,
+              "school": 118640974,
+              "total": 283601945
+            },
+            "0.00/0.03": {
+              "other": 46393651,
+              "personnel": 118567320,
+              "school": 119804120,
+              "total": 284765091
+            },
+            "0.00/0.04": {
+              "other": 46393651,
+              "personnel": 118567320,
+              "school": 120967267,
+              "total": 285928238
+            },
+            "0.01/0.02": {
+              "other": 46393651,
+              "personnel": 118567320,
+              "school": 119827383,
+              "total": 284788354
+            },
+            "0.01/0.03": {
+              "other": 46393651,
+              "personnel": 118567320,
+              "school": 121002162,
+              "total": 285963133
+            },
+            "0.01/0.04": {
+              "other": 46393651,
+              "personnel": 118567320,
+              "school": 122176940,
+              "total": 287137911
+            }
+          },
+          "low": {
+            "-0.01/0.02": {
+              "other": 45501466,
+              "personnel": 116308895,
+              "school": 117454564,
+              "total": 279264924
+            },
+            "-0.01/0.03": {
+              "other": 45501466,
+              "personnel": 116308895,
+              "school": 118606079,
+              "total": 280416440
+            },
+            "-0.01/0.04": {
+              "other": 45501466,
+              "personnel": 116308895,
+              "school": 119757595,
+              "total": 281567955
+            },
+            "0.00/0.02": {
+              "other": 45501466,
+              "personnel": 116308895,
+              "school": 118640974,
+              "total": 280451334
+            },
+            "0.00/0.03": {
+              "other": 45501466,
+              "personnel": 116308895,
+              "school": 119804120,
+              "total": 281614481
+            },
+            "0.00/0.04": {
+              "other": 45501466,
+              "personnel": 116308895,
+              "school": 120967267,
+              "total": 282777628
+            },
+            "0.01/0.02": {
+              "other": 45501466,
+              "personnel": 116308895,
+              "school": 119827383,
+              "total": 281637744
+            },
+            "0.01/0.03": {
+              "other": 45501466,
+              "personnel": 116308895,
+              "school": 121002162,
+              "total": 282812522
+            },
+            "0.01/0.04": {
+              "other": 45501466,
+              "personnel": 116308895,
+              "school": 122176940,
+              "total": 283987300
+            }
+          }
+        },
+        "status": "Town Ledger scenario",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2028
+      },
+      {
+        "blanketBenchmark": {
+          "0.02": 284908564,
+          "0.03": 290522391,
+          "0.04": 296190987
+        },
+        "debt": {
+          "cipAdditional": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_new_or_authorized_but_unissued",
+            "value": 25778851
+          },
+          "cipExisting": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_existing_debt_only",
+            "value": 31469449
+          },
+          "cipPlannedInclusive": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_including_new_or_authorized_but_unissued",
+            "value": 57248300
+          },
+          "dedicatedFundBudget": null
+        },
+        "note": "Town Ledger spending scenario, not an official County forecast. Excludes outgoing transfers; may include capital or one-time items embedded in other appropriations.",
+        "source": [
+          {
+            "locator": "Adopted General Fund appropriation p. 2; separate current school allocation §V pp. 5–6.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39306/Budget-Ordinance-FY2026-27#page=2"
+          },
+          {
+            "locator": "Adopted General Fund department Personnel Services, PDF pp. 81–222.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=81"
+          },
+          {
+            "locator": "Central recurring personnel budgets and hiring-delay attrition in Non-departmental Special Appropriations, PDF pp. 240–242; personnel definition p. 636.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=240"
+          }
+        ],
+        "spending": 292859861,
+        "spendingCases": {
+          "central": {
+            "-0.01/0.02": {
+              "other": 47325985,
+              "personnel": 122135632,
+              "school": 118605619,
+              "total": 288067235
+            },
+            "-0.01/0.03": {
+              "other": 47325985,
+              "personnel": 122135632,
+              "school": 120942619,
+              "total": 290404236
+            },
+            "-0.01/0.04": {
+              "other": 47325985,
+              "personnel": 122135632,
+              "school": 123302419,
+              "total": 292764036
+            },
+            "0.00/0.02": {
+              "other": 47325985,
+              "personnel": 122135632,
+              "school": 121013793,
+              "total": 290475410
+            },
+            "0.00/0.03": {
+              "other": 47325985,
+              "personnel": 122135632,
+              "school": 123398244,
+              "total": 292859861
+            },
+            "0.00/0.04": {
+              "other": 47325985,
+              "personnel": 122135632,
+              "school": 125805958,
+              "total": 295267575
+            },
+            "0.01/0.02": {
+              "other": 47325985,
+              "personnel": 122135632,
+              "school": 123446170,
+              "total": 292907787
+            },
+            "0.01/0.03": {
+              "other": 47325985,
+              "personnel": 122135632,
+              "school": 125878549,
+              "total": 295340165
+            },
+            "0.01/0.04": {
+              "other": 47325985,
+              "personnel": 122135632,
+              "school": 128334658,
+              "total": 297796274
+            }
+          },
+          "high": {
+            "-0.01/0.02": {
+              "other": 48249397,
+              "personnel": 124495686,
+              "school": 118605619,
+              "total": 291350702
+            },
+            "-0.01/0.03": {
+              "other": 48249397,
+              "personnel": 124495686,
+              "school": 120942619,
+              "total": 293687702
+            },
+            "-0.01/0.04": {
+              "other": 48249397,
+              "personnel": 124495686,
+              "school": 123302419,
+              "total": 296047502
+            },
+            "0.00/0.02": {
+              "other": 48249397,
+              "personnel": 124495686,
+              "school": 121013793,
+              "total": 293758876
+            },
+            "0.00/0.03": {
+              "other": 48249397,
+              "personnel": 124495686,
+              "school": 123398244,
+              "total": 296143327
+            },
+            "0.00/0.04": {
+              "other": 48249397,
+              "personnel": 124495686,
+              "school": 125805958,
+              "total": 298551041
+            },
+            "0.01/0.02": {
+              "other": 48249397,
+              "personnel": 124495686,
+              "school": 123446170,
+              "total": 296191253
+            },
+            "0.01/0.03": {
+              "other": 48249397,
+              "personnel": 124495686,
+              "school": 125878549,
+              "total": 298623632
+            },
+            "0.01/0.04": {
+              "other": 48249397,
+              "personnel": 124495686,
+              "school": 128334658,
+              "total": 301079741
+            }
+          },
+          "low": {
+            "-0.01/0.02": {
+              "other": 46411495,
+              "personnel": 119798162,
+              "school": 118605619,
+              "total": 284815275
+            },
+            "-0.01/0.03": {
+              "other": 46411495,
+              "personnel": 119798162,
+              "school": 120942619,
+              "total": 287152275
+            },
+            "-0.01/0.04": {
+              "other": 46411495,
+              "personnel": 119798162,
+              "school": 123302419,
+              "total": 289512076
+            },
+            "0.00/0.02": {
+              "other": 46411495,
+              "personnel": 119798162,
+              "school": 121013793,
+              "total": 287223450
+            },
+            "0.00/0.03": {
+              "other": 46411495,
+              "personnel": 119798162,
+              "school": 123398244,
+              "total": 289607900
+            },
+            "0.00/0.04": {
+              "other": 46411495,
+              "personnel": 119798162,
+              "school": 125805958,
+              "total": 292015614
+            },
+            "0.01/0.02": {
+              "other": 46411495,
+              "personnel": 119798162,
+              "school": 123446170,
+              "total": 289655827
+            },
+            "0.01/0.03": {
+              "other": 46411495,
+              "personnel": 119798162,
+              "school": 125878549,
+              "total": 292088205
+            },
+            "0.01/0.04": {
+              "other": 46411495,
+              "personnel": 119798162,
+              "school": 128334658,
+              "total": 294544314
+            }
+          }
+        },
+        "status": "Town Ledger scenario",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2029
+      },
+      {
+        "blanketBenchmark": {
+          "0.02": 290606735,
+          "0.03": 299238062,
+          "0.04": 308038626
+        },
+        "debt": {
+          "cipAdditional": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_new_or_authorized_but_unissued",
+            "value": 30685175
+          },
+          "cipExisting": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_existing_debt_only",
+            "value": 29323037
+          },
+          "cipPlannedInclusive": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_including_new_or_authorized_but_unissued",
+            "value": 60008212
+          },
+          "dedicatedFundBudget": null
+        },
+        "note": "Town Ledger spending scenario, not an official County forecast. Excludes outgoing transfers; may include capital or one-time items embedded in other appropriations.",
+        "source": [
+          {
+            "locator": "Adopted General Fund appropriation p. 2; separate current school allocation §V pp. 5–6.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39306/Budget-Ordinance-FY2026-27#page=2"
+          },
+          {
+            "locator": "Adopted General Fund department Personnel Services, PDF pp. 81–222.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=81"
+          },
+          {
+            "locator": "Central recurring personnel budgets and hiring-delay attrition in Non-departmental Special Appropriations, PDF pp. 240–242; personnel definition p. 636.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=240"
+          }
+        ],
+        "spending": 302867013,
+        "spendingCases": {
+          "central": {
+            "-0.01/0.02": {
+              "other": 48745765,
+              "personnel": 127021057,
+              "school": 119767954,
+              "total": 295534775
+            },
+            "-0.01/0.03": {
+              "other": 48745765,
+              "personnel": 127021057,
+              "school": 123325189,
+              "total": 299092010
+            },
+            "-0.01/0.04": {
+              "other": 48745765,
+              "personnel": 127021057,
+              "school": 126952171,
+              "total": 302718992
+            },
+            "0.00/0.02": {
+              "other": 48745765,
+              "personnel": 127021057,
+              "school": 123434069,
+              "total": 299200890
+            },
+            "0.00/0.03": {
+              "other": 48745765,
+              "personnel": 127021057,
+              "school": 127100191,
+              "total": 302867013
+            },
+            "0.00/0.04": {
+              "other": 48745765,
+              "personnel": 127021057,
+              "school": 130838196,
+              "total": 306605018
+            },
+            "0.01/0.02": {
+              "other": 48745765,
+              "personnel": 127021057,
+              "school": 127174245,
+              "total": 302941066
+            },
+            "0.01/0.03": {
+              "other": 48745765,
+              "personnel": 127021057,
+              "school": 130951454,
+              "total": 306718276
+            },
+            "0.01/0.04": {
+              "other": 48745765,
+              "personnel": 127021057,
+              "school": 134802724,
+              "total": 310569546
+            }
+          },
+          "high": {
+            "-0.01/0.02": {
+              "other": 50179373,
+              "personnel": 130720470,
+              "school": 119767954,
+              "total": 300667797
+            },
+            "-0.01/0.03": {
+              "other": 50179373,
+              "personnel": 130720470,
+              "school": 123325189,
+              "total": 304225032
+            },
+            "-0.01/0.04": {
+              "other": 50179373,
+              "personnel": 130720470,
+              "school": 126952171,
+              "total": 307852014
+            },
+            "0.00/0.02": {
+              "other": 50179373,
+              "personnel": 130720470,
+              "school": 123434069,
+              "total": 304333912
+            },
+            "0.00/0.03": {
+              "other": 50179373,
+              "personnel": 130720470,
+              "school": 127100191,
+              "total": 308000035
+            },
+            "0.00/0.04": {
+              "other": 50179373,
+              "personnel": 130720470,
+              "school": 130838196,
+              "total": 311738039
+            },
+            "0.01/0.02": {
+              "other": 50179373,
+              "personnel": 130720470,
+              "school": 127174245,
+              "total": 308074088
+            },
+            "0.01/0.03": {
+              "other": 50179373,
+              "personnel": 130720470,
+              "school": 130951454,
+              "total": 311851298
+            },
+            "0.01/0.04": {
+              "other": 50179373,
+              "personnel": 130720470,
+              "school": 134802724,
+              "total": 315702568
+            }
+          },
+          "low": {
+            "-0.01/0.02": {
+              "other": 47339725,
+              "personnel": 123392106,
+              "school": 119767954,
+              "total": 290499785
+            },
+            "-0.01/0.03": {
+              "other": 47339725,
+              "personnel": 123392106,
+              "school": 123325189,
+              "total": 294057020
+            },
+            "-0.01/0.04": {
+              "other": 47339725,
+              "personnel": 123392106,
+              "school": 126952171,
+              "total": 297684002
+            },
+            "0.00/0.02": {
+              "other": 47339725,
+              "personnel": 123392106,
+              "school": 123434069,
+              "total": 294165900
+            },
+            "0.00/0.03": {
+              "other": 47339725,
+              "personnel": 123392106,
+              "school": 127100191,
+              "total": 297832023
+            },
+            "0.00/0.04": {
+              "other": 47339725,
+              "personnel": 123392106,
+              "school": 130838196,
+              "total": 301570027
+            },
+            "0.01/0.02": {
+              "other": 47339725,
+              "personnel": 123392106,
+              "school": 127174245,
+              "total": 297906076
+            },
+            "0.01/0.03": {
+              "other": 47339725,
+              "personnel": 123392106,
+              "school": 130951454,
+              "total": 301683285
+            },
+            "0.01/0.04": {
+              "other": 47339725,
+              "personnel": 123392106,
+              "school": 134802724,
+              "total": 305534556
+            }
+          }
+        },
+        "status": "Town Ledger scenario",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2030
+      },
+      {
+        "blanketBenchmark": {
+          "0.02": 296418870,
+          "0.03": 308215204,
+          "0.04": 320360171
+        },
+        "debt": {
+          "cipAdditional": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_new_or_authorized_but_unissued",
+            "value": 38802214
+          },
+          "cipExisting": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_existing_debt_only",
+            "value": 27854891
+          },
+          "cipPlannedInclusive": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_including_new_or_authorized_but_unissued",
+            "value": 66657105
+          },
+          "dedicatedFundBudget": null
+        },
+        "note": "Town Ledger spending scenario, not an official County forecast. Excludes outgoing transfers; may include capital or one-time items embedded in other appropriations.",
+        "source": [
+          {
+            "locator": "Adopted General Fund appropriation p. 2; separate current school allocation §V pp. 5–6.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39306/Budget-Ordinance-FY2026-27#page=2"
+          },
+          {
+            "locator": "Adopted General Fund department Personnel Services, PDF pp. 81–222.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=81"
+          },
+          {
+            "locator": "Central recurring personnel budgets and hiring-delay attrition in Non-departmental Special Appropriations, PDF pp. 240–242; personnel definition p. 636.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=240"
+          }
+        ],
+        "spending": 313223234,
+        "spendingCases": {
+          "central": {
+            "-0.01/0.02": {
+              "other": 50208138,
+              "personnel": 132101899,
+              "school": 120941680,
+              "total": 303251716
+            },
+            "-0.01/0.03": {
+              "other": 50208138,
+              "personnel": 132101899,
+              "school": 125754695,
+              "total": 308064732
+            },
+            "-0.01/0.04": {
+              "other": 50208138,
+              "personnel": 132101899,
+              "school": 130709955,
+              "total": 313019992
+            },
+            "0.00/0.02": {
+              "other": 50208138,
+              "personnel": 132101899,
+              "school": 125902750,
+              "total": 308212787
+            },
+            "0.00/0.03": {
+              "other": 50208138,
+              "personnel": 132101899,
+              "school": 130913197,
+              "total": 313223234
+            },
+            "0.00/0.04": {
+              "other": 50208138,
+              "personnel": 132101899,
+              "school": 136071724,
+              "total": 318381761
+            },
+            "0.01/0.02": {
+              "other": 50208138,
+              "personnel": 132101899,
+              "school": 131014907,
+              "total": 313324944
+            },
+            "0.01/0.03": {
+              "other": 50208138,
+              "personnel": 132101899,
+              "school": 136228798,
+              "total": 318538835
+            },
+            "0.01/0.04": {
+              "other": 50208138,
+              "personnel": 132101899,
+              "school": 141596782,
+              "total": 323906818
+            }
+          },
+          "high": {
+            "-0.01/0.02": {
+              "other": 52186548,
+              "personnel": 137256494,
+              "school": 120941680,
+              "total": 310384721
+            },
+            "-0.01/0.03": {
+              "other": 52186548,
+              "personnel": 137256494,
+              "school": 125754695,
+              "total": 315197736
+            },
+            "-0.01/0.04": {
+              "other": 52186548,
+              "personnel": 137256494,
+              "school": 130709955,
+              "total": 320152997
+            },
+            "0.00/0.02": {
+              "other": 52186548,
+              "personnel": 137256494,
+              "school": 125902750,
+              "total": 315345792
+            },
+            "0.00/0.03": {
+              "other": 52186548,
+              "personnel": 137256494,
+              "school": 130913197,
+              "total": 320356239
+            },
+            "0.00/0.04": {
+              "other": 52186548,
+              "personnel": 137256494,
+              "school": 136071724,
+              "total": 325514766
+            },
+            "0.01/0.02": {
+              "other": 52186548,
+              "personnel": 137256494,
+              "school": 131014907,
+              "total": 320457949
+            },
+            "0.01/0.03": {
+              "other": 52186548,
+              "personnel": 137256494,
+              "school": 136228798,
+              "total": 325671840
+            },
+            "0.01/0.04": {
+              "other": 52186548,
+              "personnel": 137256494,
+              "school": 141596782,
+              "total": 331039823
+            }
+          },
+          "low": {
+            "-0.01/0.02": {
+              "other": 48286519,
+              "personnel": 127093870,
+              "school": 120941680,
+              "total": 296322068
+            },
+            "-0.01/0.03": {
+              "other": 48286519,
+              "personnel": 127093870,
+              "school": 125754695,
+              "total": 301135084
+            },
+            "-0.01/0.04": {
+              "other": 48286519,
+              "personnel": 127093870,
+              "school": 130709955,
+              "total": 306090344
+            },
+            "0.00/0.02": {
+              "other": 48286519,
+              "personnel": 127093870,
+              "school": 125902750,
+              "total": 301283139
+            },
+            "0.00/0.03": {
+              "other": 48286519,
+              "personnel": 127093870,
+              "school": 130913197,
+              "total": 306293586
+            },
+            "0.00/0.04": {
+              "other": 48286519,
+              "personnel": 127093870,
+              "school": 136071724,
+              "total": 311452113
+            },
+            "0.01/0.02": {
+              "other": 48286519,
+              "personnel": 127093870,
+              "school": 131014907,
+              "total": 306395296
+            },
+            "0.01/0.03": {
+              "other": 48286519,
+              "personnel": 127093870,
+              "school": 136228798,
+              "total": 311609187
+            },
+            "0.01/0.04": {
+              "other": 48286519,
+              "personnel": 127093870,
+              "school": 141596782,
+              "total": 316977171
+            }
+          }
+        },
+        "status": "Town Ledger scenario",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2031
+      },
+      {
+        "blanketBenchmark": {
+          "0.02": 302347247,
+          "0.03": 317461660,
+          "0.04": 333174578
+        },
+        "debt": {
+          "cipAdditional": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_new_or_authorized_but_unissued",
+            "value": 44634496
+          },
+          "cipExisting": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_existing_debt_only",
+            "value": 25221333
+          },
+          "cipPlannedInclusive": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_including_new_or_authorized_but_unissued",
+            "value": 69855830
+          },
+          "dedicatedFundBudget": null
+        },
+        "note": "Town Ledger spending scenario, not an official County forecast. Excludes outgoing transfers; may include capital or one-time items embedded in other appropriations.",
+        "source": [
+          {
+            "locator": "Adopted General Fund appropriation p. 2; separate current school allocation §V pp. 5–6.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39306/Budget-Ordinance-FY2026-27#page=2"
+          },
+          {
+            "locator": "Adopted General Fund department Personnel Services, PDF pp. 81–222.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=81"
+          },
+          {
+            "locator": "Central recurring personnel budgets and hiring-delay attrition in Non-departmental Special Appropriations, PDF pp. 240–242; personnel definition p. 636.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=240"
+          }
+        ],
+        "spending": 323940950,
+        "spendingCases": {
+          "central": {
+            "-0.01/0.02": {
+              "other": 51714382,
+              "personnel": 137385975,
+              "school": 122126908,
+              "total": 311227265
+            },
+            "-0.01/0.03": {
+              "other": 51714382,
+              "personnel": 137385975,
+              "school": 128232062,
+              "total": 317332419
+            },
+            "-0.01/0.04": {
+              "other": 51714382,
+              "personnel": 137385975,
+              "school": 134578970,
+              "total": 323679327
+            },
+            "0.00/0.02": {
+              "other": 51714382,
+              "personnel": 137385975,
+              "school": 128420805,
+              "total": 317521162
+            },
+            "0.00/0.03": {
+              "other": 51714382,
+              "personnel": 137385975,
+              "school": 134840593,
+              "total": 323940950
+            },
+            "0.00/0.04": {
+              "other": 51714382,
+              "personnel": 137385975,
+              "school": 141514593,
+              "total": 330614950
+            },
+            "0.01/0.02": {
+              "other": 51714382,
+              "personnel": 137385975,
+              "school": 134971557,
+              "total": 324071914
+            },
+            "0.01/0.03": {
+              "other": 51714382,
+              "personnel": 137385975,
+              "school": 141718818,
+              "total": 330819175
+            },
+            "0.01/0.04": {
+              "other": 51714382,
+              "personnel": 137385975,
+              "school": 148733259,
+              "total": 337833616
+            }
+          },
+          "high": {
+            "-0.01/0.02": {
+              "other": 54274010,
+              "personnel": 144119318,
+              "school": 122126908,
+              "total": 320520236
+            },
+            "-0.01/0.03": {
+              "other": 54274010,
+              "personnel": 144119318,
+              "school": 128232062,
+              "total": 326625391
+            },
+            "-0.01/0.04": {
+              "other": 54274010,
+              "personnel": 144119318,
+              "school": 134578970,
+              "total": 332972298
+            },
+            "0.00/0.02": {
+              "other": 54274010,
+              "personnel": 144119318,
+              "school": 128420805,
+              "total": 326814134
+            },
+            "0.00/0.03": {
+              "other": 54274010,
+              "personnel": 144119318,
+              "school": 134840593,
+              "total": 333233921
+            },
+            "0.00/0.04": {
+              "other": 54274010,
+              "personnel": 144119318,
+              "school": 141514593,
+              "total": 339907921
+            },
+            "0.01/0.02": {
+              "other": 54274010,
+              "personnel": 144119318,
+              "school": 134971557,
+              "total": 333364885
+            },
+            "0.01/0.03": {
+              "other": 54274010,
+              "personnel": 144119318,
+              "school": 141718818,
+              "total": 340112147
+            },
+            "0.01/0.04": {
+              "other": 54274010,
+              "personnel": 144119318,
+              "school": 148733259,
+              "total": 347126588
+            }
+          },
+          "low": {
+            "-0.01/0.02": {
+              "other": 49252250,
+              "personnel": 130906686,
+              "school": 122126908,
+              "total": 302285843
+            },
+            "-0.01/0.03": {
+              "other": 49252250,
+              "personnel": 130906686,
+              "school": 128232062,
+              "total": 308390998
+            },
+            "-0.01/0.04": {
+              "other": 49252250,
+              "personnel": 130906686,
+              "school": 134578970,
+              "total": 314737905
+            },
+            "0.00/0.02": {
+              "other": 49252250,
+              "personnel": 130906686,
+              "school": 128420805,
+              "total": 308579741
+            },
+            "0.00/0.03": {
+              "other": 49252250,
+              "personnel": 130906686,
+              "school": 134840593,
+              "total": 314999528
+            },
+            "0.00/0.04": {
+              "other": 49252250,
+              "personnel": 130906686,
+              "school": 141514593,
+              "total": 321673528
+            },
+            "0.01/0.02": {
+              "other": 49252250,
+              "personnel": 130906686,
+              "school": 134971557,
+              "total": 315130492
+            },
+            "0.01/0.03": {
+              "other": 49252250,
+              "personnel": 130906686,
+              "school": 141718818,
+              "total": 321877754
+            },
+            "0.01/0.04": {
+              "other": 49252250,
+              "personnel": 130906686,
+              "school": 148733259,
+              "total": 328892195
+            }
+          }
+        },
+        "status": "Town Ledger scenario",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2032
+      },
+      {
+        "blanketBenchmark": {
+          "0.02": 308394192,
+          "0.03": 326985510,
+          "0.04": 346501561
+        },
+        "debt": {
+          "cipAdditional": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_new_or_authorized_but_unissued",
+            "value": 48905934
+          },
+          "cipExisting": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_existing_debt_only",
+            "value": 24063812
+          },
+          "cipPlannedInclusive": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_including_new_or_authorized_but_unissued",
+            "value": 72969746
+          },
+          "dedicatedFundBudget": null
+        },
+        "note": "Town Ledger spending scenario, not an official County forecast. Excludes outgoing transfers; may include capital or one-time items embedded in other appropriations.",
+        "source": [
+          {
+            "locator": "Adopted General Fund appropriation p. 2; separate current school allocation §V pp. 5–6.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39306/Budget-Ordinance-FY2026-27#page=2"
+          },
+          {
+            "locator": "Adopted General Fund department Personnel Services, PDF pp. 81–222.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=81"
+          },
+          {
+            "locator": "Central recurring personnel budgets and hiring-delay attrition in Non-departmental Special Appropriations, PDF pp. 240–242; personnel definition p. 636.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=240"
+          }
+        ],
+        "spending": 335033038,
+        "spendingCases": {
+          "central": {
+            "-0.01/0.02": {
+              "other": 53265813,
+              "personnel": 142881414,
+              "school": 123323752,
+              "total": 319470979
+            },
+            "-0.01/0.03": {
+              "other": 53265813,
+              "personnel": 142881414,
+              "school": 130758234,
+              "total": 326905461
+            },
+            "-0.01/0.04": {
+              "other": 53265813,
+              "personnel": 142881414,
+              "school": 138562507,
+              "total": 334709735
+            },
+            "0.00/0.02": {
+              "other": 53265813,
+              "personnel": 142881414,
+              "school": 130989221,
+              "total": 327136449
+            },
+            "0.00/0.03": {
+              "other": 53265813,
+              "personnel": 142881414,
+              "school": 138885811,
+              "total": 335033038
+            },
+            "0.00/0.04": {
+              "other": 53265813,
+              "personnel": 142881414,
+              "school": 147175177,
+              "total": 343322404
+            },
+            "0.01/0.02": {
+              "other": 53265813,
+              "personnel": 142881414,
+              "school": 139047698,
+              "total": 335194925
+            },
+            "0.01/0.03": {
+              "other": 53265813,
+              "personnel": 142881414,
+              "school": 147430087,
+              "total": 343577314
+            },
+            "0.01/0.04": {
+              "other": 53265813,
+              "personnel": 142881414,
+              "school": 156229416,
+              "total": 352376643
+            }
+          },
+          "high": {
+            "-0.01/0.02": {
+              "other": 56444970,
+              "personnel": 151325284,
+              "school": 123323752,
+              "total": 331094006
+            },
+            "-0.01/0.03": {
+              "other": 56444970,
+              "personnel": 151325284,
+              "school": 130758234,
+              "total": 338528489
+            },
+            "-0.01/0.04": {
+              "other": 56444970,
+              "personnel": 151325284,
+              "school": 138562507,
+              "total": 346332762
+            },
+            "0.00/0.02": {
+              "other": 56444970,
+              "personnel": 151325284,
+              "school": 130989221,
+              "total": 338759476
+            },
+            "0.00/0.03": {
+              "other": 56444970,
+              "personnel": 151325284,
+              "school": 138885811,
+              "total": 346656065
+            },
+            "0.00/0.04": {
+              "other": 56444970,
+              "personnel": 151325284,
+              "school": 147175177,
+              "total": 354945431
+            },
+            "0.01/0.02": {
+              "other": 56444970,
+              "personnel": 151325284,
+              "school": 139047698,
+              "total": 346817953
+            },
+            "0.01/0.03": {
+              "other": 56444970,
+              "personnel": 151325284,
+              "school": 147430087,
+              "total": 355200341
+            },
+            "0.01/0.04": {
+              "other": 56444970,
+              "personnel": 151325284,
+              "school": 156229416,
+              "total": 363999670
+            }
+          },
+          "low": {
+            "-0.01/0.02": {
+              "other": 50237295,
+              "personnel": 134833886,
+              "school": 123323752,
+              "total": 308394933
+            },
+            "-0.01/0.03": {
+              "other": 50237295,
+              "personnel": 134833886,
+              "school": 130758234,
+              "total": 315829415
+            },
+            "-0.01/0.04": {
+              "other": 50237295,
+              "personnel": 134833886,
+              "school": 138562507,
+              "total": 323633688
+            },
+            "0.00/0.02": {
+              "other": 50237295,
+              "personnel": 134833886,
+              "school": 130989221,
+              "total": 316060402
+            },
+            "0.00/0.03": {
+              "other": 50237295,
+              "personnel": 134833886,
+              "school": 138885811,
+              "total": 323956992
+            },
+            "0.00/0.04": {
+              "other": 50237295,
+              "personnel": 134833886,
+              "school": 147175177,
+              "total": 332246358
+            },
+            "0.01/0.02": {
+              "other": 50237295,
+              "personnel": 134833886,
+              "school": 139047698,
+              "total": 324118879
+            },
+            "0.01/0.03": {
+              "other": 50237295,
+              "personnel": 134833886,
+              "school": 147430087,
+              "total": 332501268
+            },
+            "0.01/0.04": {
+              "other": 50237295,
+              "personnel": 134833886,
+              "school": 156229416,
+              "total": 341300597
+            }
+          }
+        },
+        "status": "Town Ledger scenario",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2033
+      },
+      {
+        "blanketBenchmark": {
+          "0.02": 314562076,
+          "0.03": 336795076,
+          "0.04": 360361624
+        },
+        "debt": {
+          "cipAdditional": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_new_or_authorized_but_unissued",
+            "value": 56307224
+          },
+          "cipExisting": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_existing_debt_only",
+            "value": 21806208
+          },
+          "cipPlannedInclusive": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_including_new_or_authorized_but_unissued",
+            "value": 78113432
+          },
+          "dedicatedFundBudget": null
+        },
+        "note": "Town Ledger spending scenario, not an official County forecast. Excludes outgoing transfers; may include capital or one-time items embedded in other appropriations.",
+        "source": [
+          {
+            "locator": "Adopted General Fund appropriation p. 2; separate current school allocation §V pp. 5–6.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39306/Budget-Ordinance-FY2026-27#page=2"
+          },
+          {
+            "locator": "Adopted General Fund department Personnel Services, PDF pp. 81–222.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=81"
+          },
+          {
+            "locator": "Central recurring personnel budgets and hiring-delay attrition in Non-departmental Special Appropriations, PDF pp. 240–242; personnel definition p. 636.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=240"
+          }
+        ],
+        "spending": 346512843,
+        "spendingCases": {
+          "central": {
+            "-0.01/0.02": {
+              "other": 54863788,
+              "personnel": 148596671,
+              "school": 124532325,
+              "total": 327992783
+            },
+            "-0.01/0.03": {
+              "other": 54863788,
+              "personnel": 148596671,
+              "school": 133334171,
+              "total": 336794629
+            },
+            "-0.01/0.04": {
+              "other": 54863788,
+              "personnel": 148596671,
+              "school": 142663958,
+              "total": 346124416
+            },
+            "0.00/0.02": {
+              "other": 54863788,
+              "personnel": 148596671,
+              "school": 133609006,
+              "total": 337069464
+            },
+            "0.00/0.03": {
+              "other": 54863788,
+              "personnel": 148596671,
+              "school": 143052385,
+              "total": 346512843
+            },
+            "0.00/0.04": {
+              "other": 54863788,
+              "personnel": 148596671,
+              "school": 153062184,
+              "total": 356522642
+            },
+            "0.01/0.02": {
+              "other": 54863788,
+              "personnel": 148596671,
+              "school": 143246939,
+              "total": 346707397
+            },
+            "0.01/0.03": {
+              "other": 54863788,
+              "personnel": 148596671,
+              "school": 153371519,
+              "total": 356831978
+            },
+            "0.01/0.04": {
+              "other": 54863788,
+              "personnel": 148596671,
+              "school": 164103378,
+              "total": 367563837
+            }
+          },
+          "high": {
+            "-0.01/0.02": {
+              "other": 58702769,
+              "personnel": 158891548,
+              "school": 124532325,
+              "total": 342126642
+            },
+            "-0.01/0.03": {
+              "other": 58702769,
+              "personnel": 158891548,
+              "school": 133334171,
+              "total": 350928489
+            },
+            "-0.01/0.04": {
+              "other": 58702769,
+              "personnel": 158891548,
+              "school": 142663958,
+              "total": 360258275
+            },
+            "0.00/0.02": {
+              "other": 58702769,
+              "personnel": 158891548,
+              "school": 133609006,
+              "total": 351203324
+            },
+            "0.00/0.03": {
+              "other": 58702769,
+              "personnel": 158891548,
+              "school": 143052385,
+              "total": 360646703
+            },
+            "0.00/0.04": {
+              "other": 58702769,
+              "personnel": 158891548,
+              "school": 153062184,
+              "total": 370656501
+            },
+            "0.01/0.02": {
+              "other": 58702769,
+              "personnel": 158891548,
+              "school": 143246939,
+              "total": 360841256
+            },
+            "0.01/0.03": {
+              "other": 58702769,
+              "personnel": 158891548,
+              "school": 153371519,
+              "total": 370965837
+            },
+            "0.01/0.04": {
+              "other": 58702769,
+              "personnel": 158891548,
+              "school": 164103378,
+              "total": 381697696
+            }
+          },
+          "low": {
+            "-0.01/0.02": {
+              "other": 51242041,
+              "personnel": 138878903,
+              "school": 124532325,
+              "total": 314653268
+            },
+            "-0.01/0.03": {
+              "other": 51242041,
+              "personnel": 138878903,
+              "school": 133334171,
+              "total": 323455114
+            },
+            "-0.01/0.04": {
+              "other": 51242041,
+              "personnel": 138878903,
+              "school": 142663958,
+              "total": 332784901
+            },
+            "0.00/0.02": {
+              "other": 51242041,
+              "personnel": 138878903,
+              "school": 133609006,
+              "total": 323729949
+            },
+            "0.00/0.03": {
+              "other": 51242041,
+              "personnel": 138878903,
+              "school": 143052385,
+              "total": 333173329
+            },
+            "0.00/0.04": {
+              "other": 51242041,
+              "personnel": 138878903,
+              "school": 153062184,
+              "total": 343183127
+            },
+            "0.01/0.02": {
+              "other": 51242041,
+              "personnel": 138878903,
+              "school": 143246939,
+              "total": 333367882
+            },
+            "0.01/0.03": {
+              "other": 51242041,
+              "personnel": 138878903,
+              "school": 153371519,
+              "total": 343492463
+            },
+            "0.01/0.04": {
+              "other": 51242041,
+              "personnel": 138878903,
+              "school": 164103378,
+              "total": 354224322
+            }
+          }
+        },
+        "status": "Town Ledger scenario",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2034
+      },
+      {
+        "blanketBenchmark": {
+          "0.02": 320853317,
+          "0.03": 346898928,
+          "0.04": 374776089
+        },
+        "debt": {
+          "cipAdditional": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_new_or_authorized_but_unissued",
+            "value": 61351047
+          },
+          "cipExisting": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_existing_debt_only",
+            "value": 20535829
+          },
+          "cipPlannedInclusive": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_including_new_or_authorized_but_unissued",
+            "value": 81886876
+          },
+          "dedicatedFundBudget": null
+        },
+        "note": "Town Ledger spending scenario, not an official County forecast. Excludes outgoing transfers; may include capital or one-time items embedded in other appropriations.",
+        "source": [
+          {
+            "locator": "Adopted General Fund appropriation p. 2; separate current school allocation §V pp. 5–6.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39306/Budget-Ordinance-FY2026-27#page=2"
+          },
+          {
+            "locator": "Adopted General Fund department Personnel Services, PDF pp. 81–222.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=81"
+          },
+          {
+            "locator": "Central recurring personnel budgets and hiring-delay attrition in Non-departmental Special Appropriations, PDF pp. 240–242; personnel definition p. 636.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=240"
+          }
+        ],
+        "spending": 358394195,
+        "spendingCases": {
+          "central": {
+            "-0.01/0.02": {
+              "other": 56509701,
+              "personnel": 154540537,
+              "school": 125752741,
+              "total": 336802980
+            },
+            "-0.01/0.03": {
+              "other": 56509701,
+              "personnel": 154540537,
+              "school": 135960854,
+              "total": 347011093
+            },
+            "-0.01/0.04": {
+              "other": 56509701,
+              "personnel": 154540537,
+              "school": 146886811,
+              "total": 357937049
+            },
+            "0.00/0.02": {
+              "other": 56509701,
+              "personnel": 154540537,
+              "school": 136281186,
+              "total": 347331425
+            },
+            "0.00/0.03": {
+              "other": 56509701,
+              "personnel": 154540537,
+              "school": 147343957,
+              "total": 358394195
+            },
+            "0.00/0.04": {
+              "other": 56509701,
+              "personnel": 154540537,
+              "school": 159184671,
+              "total": 370234910
+            },
+            "0.01/0.02": {
+              "other": 56509701,
+              "personnel": 154540537,
+              "school": 147572996,
+              "total": 358623235
+            },
+            "0.01/0.03": {
+              "other": 56509701,
+              "personnel": 154540537,
+              "school": 159552391,
+              "total": 370602630
+            },
+            "0.01/0.04": {
+              "other": 56509701,
+              "personnel": 154540537,
+              "school": 172374189,
+              "total": 383424427
+            }
+          },
+          "high": {
+            "-0.01/0.02": {
+              "other": 61050880,
+              "personnel": 166836126,
+              "school": 125752741,
+              "total": 353639747
+            },
+            "-0.01/0.03": {
+              "other": 61050880,
+              "personnel": 166836126,
+              "school": 135960854,
+              "total": 363847860
+            },
+            "-0.01/0.04": {
+              "other": 61050880,
+              "personnel": 166836126,
+              "school": 146886811,
+              "total": 374773817
+            },
+            "0.00/0.02": {
+              "other": 61050880,
+              "personnel": 166836126,
+              "school": 136281186,
+              "total": 364168192
+            },
+            "0.00/0.03": {
+              "other": 61050880,
+              "personnel": 166836126,
+              "school": 147343957,
+              "total": 375230962
+            },
+            "0.00/0.04": {
+              "other": 61050880,
+              "personnel": 166836126,
+              "school": 159184671,
+              "total": 387071677
+            },
+            "0.01/0.02": {
+              "other": 61050880,
+              "personnel": 166836126,
+              "school": 147572996,
+              "total": 375460002
+            },
+            "0.01/0.03": {
+              "other": 61050880,
+              "personnel": 166836126,
+              "school": 159552391,
+              "total": 387439397
+            },
+            "0.01/0.04": {
+              "other": 61050880,
+              "personnel": 166836126,
+              "school": 172374189,
+              "total": 400261194
+            }
+          },
+          "low": {
+            "-0.01/0.02": {
+              "other": 52266881,
+              "personnel": 143045270,
+              "school": 125752741,
+              "total": 321064893
+            },
+            "-0.01/0.03": {
+              "other": 52266881,
+              "personnel": 143045270,
+              "school": 135960854,
+              "total": 331273006
+            },
+            "-0.01/0.04": {
+              "other": 52266881,
+              "personnel": 143045270,
+              "school": 146886811,
+              "total": 342198962
+            },
+            "0.00/0.02": {
+              "other": 52266881,
+              "personnel": 143045270,
+              "school": 136281186,
+              "total": 331593337
+            },
+            "0.00/0.03": {
+              "other": 52266881,
+              "personnel": 143045270,
+              "school": 147343957,
+              "total": 342656108
+            },
+            "0.00/0.04": {
+              "other": 52266881,
+              "personnel": 143045270,
+              "school": 159184671,
+              "total": 354496822
+            },
+            "0.01/0.02": {
+              "other": 52266881,
+              "personnel": 143045270,
+              "school": 147572996,
+              "total": 342885147
+            },
+            "0.01/0.03": {
+              "other": 52266881,
+              "personnel": 143045270,
+              "school": 159552391,
+              "total": 354864543
+            },
+            "0.01/0.04": {
+              "other": 52266881,
+              "personnel": 143045270,
+              "school": 172374189,
+              "total": 367686340
+            }
+          }
+        },
+        "status": "Town Ledger scenario",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2035
+      },
+      {
+        "blanketBenchmark": {
+          "0.02": 327270384,
+          "0.03": 357305896,
+          "0.04": 389767132
+        },
+        "debt": {
+          "cipAdditional": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_new_or_authorized_but_unissued",
+            "value": 61651492
+          },
+          "cipExisting": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_existing_debt_only",
+            "value": 19966171
+          },
+          "cipPlannedInclusive": {
+            "sourceRefs": [
+              "approved_cip_debt"
+            ],
+            "status": "cip_model_including_new_or_authorized_but_unissued",
+            "value": 81617662
+          },
+          "dedicatedFundBudget": null
+        },
+        "note": "Town Ledger spending scenario, not an official County forecast. Excludes outgoing transfers; may include capital or one-time items embedded in other appropriations.",
+        "source": [
+          {
+            "locator": "Adopted General Fund appropriation p. 2; separate current school allocation §V pp. 5–6.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39306/Budget-Ordinance-FY2026-27#page=2"
+          },
+          {
+            "locator": "Adopted General Fund department Personnel Services, PDF pp. 81–222.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=81"
+          },
+          {
+            "locator": "Central recurring personnel budgets and hiring-delay attrition in Non-departmental Special Appropriations, PDF pp. 240–242; personnel definition p. 636.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=240"
+          }
+        ],
+        "spending": 370691427,
+        "spendingCases": {
+          "central": {
+            "-0.01/0.02": {
+              "other": 58204992,
+              "personnel": 160722159,
+              "school": 126985118,
+              "total": 345912269
+            },
+            "-0.01/0.03": {
+              "other": 58204992,
+              "personnel": 160722159,
+              "school": 138639283,
+              "total": 357566434
+            },
+            "-0.01/0.04": {
+              "other": 58204992,
+              "personnel": 160722159,
+              "school": 151234660,
+              "total": 370161812
+            },
+            "0.00/0.02": {
+              "other": 58204992,
+              "personnel": 160722159,
+              "school": 139006810,
+              "total": 357933961
+            },
+            "0.00/0.03": {
+              "other": 58204992,
+              "personnel": 160722159,
+              "school": 151764275,
+              "total": 370691427
+            },
+            "0.00/0.04": {
+              "other": 58204992,
+              "personnel": 160722159,
+              "school": 165552058,
+              "total": 384479209
+            },
+            "0.01/0.02": {
+              "other": 58204992,
+              "personnel": 160722159,
+              "school": 152029701,
+              "total": 370956852
+            },
+            "0.01/0.03": {
+              "other": 58204992,
+              "personnel": 160722159,
+              "school": 165982353,
+              "total": 384909504
+            },
+            "0.01/0.04": {
+              "other": 58204992,
+              "personnel": 160722159,
+              "school": 181061848,
+              "total": 399988999
+            }
+          },
+          "high": {
+            "-0.01/0.02": {
+              "other": 63492915,
+              "personnel": 175177932,
+              "school": 126985118,
+              "total": 365655966
+            },
+            "-0.01/0.03": {
+              "other": 63492915,
+              "personnel": 175177932,
+              "school": 138639283,
+              "total": 377310130
+            },
+            "-0.01/0.04": {
+              "other": 63492915,
+              "personnel": 175177932,
+              "school": 151234660,
+              "total": 389905508
+            },
+            "0.00/0.02": {
+              "other": 63492915,
+              "personnel": 175177932,
+              "school": 139006810,
+              "total": 377677657
+            },
+            "0.00/0.03": {
+              "other": 63492915,
+              "personnel": 175177932,
+              "school": 151764275,
+              "total": 390435123
+            },
+            "0.00/0.04": {
+              "other": 63492915,
+              "personnel": 175177932,
+              "school": 165552058,
+              "total": 404222905
+            },
+            "0.01/0.02": {
+              "other": 63492915,
+              "personnel": 175177932,
+              "school": 152029701,
+              "total": 390700548
+            },
+            "0.01/0.03": {
+              "other": 63492915,
+              "personnel": 175177932,
+              "school": 165982353,
+              "total": 404653200
+            },
+            "0.01/0.04": {
+              "other": 63492915,
+              "personnel": 175177932,
+              "school": 181061848,
+              "total": 419732695
+            }
+          },
+          "low": {
+            "-0.01/0.02": {
+              "other": 53312219,
+              "personnel": 147336628,
+              "school": 126985118,
+              "total": 327633965
+            },
+            "-0.01/0.03": {
+              "other": 53312219,
+              "personnel": 147336628,
+              "school": 138639283,
+              "total": 339288130
+            },
+            "-0.01/0.04": {
+              "other": 53312219,
+              "personnel": 147336628,
+              "school": 151234660,
+              "total": 351883507
+            },
+            "0.00/0.02": {
+              "other": 53312219,
+              "personnel": 147336628,
+              "school": 139006810,
+              "total": 339655657
+            },
+            "0.00/0.03": {
+              "other": 53312219,
+              "personnel": 147336628,
+              "school": 151764275,
+              "total": 352413122
+            },
+            "0.00/0.04": {
+              "other": 53312219,
+              "personnel": 147336628,
+              "school": 165552058,
+              "total": 366200905
+            },
+            "0.01/0.02": {
+              "other": 53312219,
+              "personnel": 147336628,
+              "school": 152029701,
+              "total": 352678548
+            },
+            "0.01/0.03": {
+              "other": 53312219,
+              "personnel": 147336628,
+              "school": 165982353,
+              "total": 366631200
+            },
+            "0.01/0.04": {
+              "other": 53312219,
+              "personnel": 147336628,
+              "school": 181061848,
+              "total": 381710695
+            }
+          }
+        },
+        "status": "Town Ledger scenario",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2036
+      },
+      {
+        "blanketBenchmark": {
+          "0.02": 333815791,
+          "0.03": 368025073,
+          "0.04": 405357817
+        },
+        "debt": {
+          "cipAdditional": null,
+          "cipExisting": null,
+          "cipPlannedInclusive": null,
+          "dedicatedFundBudget": null
+        },
+        "note": "Town Ledger spending scenario, not an official County forecast. Excludes outgoing transfers; may include capital or one-time items embedded in other appropriations.",
+        "source": [
+          {
+            "locator": "Adopted General Fund appropriation p. 2; separate current school allocation §V pp. 5–6.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39306/Budget-Ordinance-FY2026-27#page=2"
+          },
+          {
+            "locator": "Adopted General Fund department Personnel Services, PDF pp. 81–222.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=81"
+          },
+          {
+            "locator": "Central recurring personnel budgets and hiring-delay attrition in Non-departmental Special Appropriations, PDF pp. 240–242; personnel definition p. 636.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=240"
+          }
+        ],
+        "spending": 383419391,
+        "spendingCases": {
+          "central": {
+            "-0.01/0.02": {
+              "other": 59951142,
+              "personnel": 167151045,
+              "school": 128229572,
+              "total": 355331760
+            },
+            "-0.01/0.03": {
+              "other": 59951142,
+              "personnel": 167151045,
+              "school": 141370477,
+              "total": 368472664
+            },
+            "-0.01/0.04": {
+              "other": 59951142,
+              "personnel": 167151045,
+              "school": 155711206,
+              "total": 382813394
+            },
+            "0.00/0.02": {
+              "other": 59951142,
+              "personnel": 167151045,
+              "school": 141786946,
+              "total": 368889133
+            },
+            "0.00/0.03": {
+              "other": 59951142,
+              "personnel": 167151045,
+              "school": 156317204,
+              "total": 383419391
+            },
+            "0.00/0.04": {
+              "other": 59951142,
+              "personnel": 167151045,
+              "school": 172174140,
+              "total": 399276328
+            },
+            "0.01/0.02": {
+              "other": 59951142,
+              "personnel": 167151045,
+              "school": 156620998,
+              "total": 383723185
+            },
+            "0.01/0.03": {
+              "other": 59951142,
+              "personnel": 167151045,
+              "school": 172671442,
+              "total": 399773629
+            },
+            "0.01/0.04": {
+              "other": 59951142,
+              "personnel": 167151045,
+              "school": 190187365,
+              "total": 417289552
+            }
+          },
+          "high": {
+            "-0.01/0.02": {
+              "other": 66032632,
+              "personnel": 183936829,
+              "school": 128229572,
+              "total": 378199033
+            },
+            "-0.01/0.03": {
+              "other": 66032632,
+              "personnel": 183936829,
+              "school": 141370477,
+              "total": 391339938
+            },
+            "-0.01/0.04": {
+              "other": 66032632,
+              "personnel": 183936829,
+              "school": 155711206,
+              "total": 405680667
+            },
+            "0.00/0.02": {
+              "other": 66032632,
+              "personnel": 183936829,
+              "school": 141786946,
+              "total": 391756406
+            },
+            "0.00/0.03": {
+              "other": 66032632,
+              "personnel": 183936829,
+              "school": 156317204,
+              "total": 406286664
+            },
+            "0.00/0.04": {
+              "other": 66032632,
+              "personnel": 183936829,
+              "school": 172174140,
+              "total": 422143601
+            },
+            "0.01/0.02": {
+              "other": 66032632,
+              "personnel": 183936829,
+              "school": 156620998,
+              "total": 406590458
+            },
+            "0.01/0.03": {
+              "other": 66032632,
+              "personnel": 183936829,
+              "school": 172671442,
+              "total": 422640902
+            },
+            "0.01/0.04": {
+              "other": 66032632,
+              "personnel": 183936829,
+              "school": 190187365,
+              "total": 440156825
+            }
+          },
+          "low": {
+            "-0.01/0.02": {
+              "other": 54378463,
+              "personnel": 151756727,
+              "school": 128229572,
+              "total": 334364763
+            },
+            "-0.01/0.03": {
+              "other": 54378463,
+              "personnel": 151756727,
+              "school": 141370477,
+              "total": 347505667
+            },
+            "-0.01/0.04": {
+              "other": 54378463,
+              "personnel": 151756727,
+              "school": 155711206,
+              "total": 361846397
+            },
+            "0.00/0.02": {
+              "other": 54378463,
+              "personnel": 151756727,
+              "school": 141786946,
+              "total": 347922136
+            },
+            "0.00/0.03": {
+              "other": 54378463,
+              "personnel": 151756727,
+              "school": 156317204,
+              "total": 362452394
+            },
+            "0.00/0.04": {
+              "other": 54378463,
+              "personnel": 151756727,
+              "school": 172174140,
+              "total": 378309331
+            },
+            "0.01/0.02": {
+              "other": 54378463,
+              "personnel": 151756727,
+              "school": 156620998,
+              "total": 362756188
+            },
+            "0.01/0.03": {
+              "other": 54378463,
+              "personnel": 151756727,
+              "school": 172671442,
+              "total": 378806632
+            },
+            "0.01/0.04": {
+              "other": 54378463,
+              "personnel": 151756727,
+              "school": 190187365,
+              "total": 396322555
+            }
+          }
+        },
+        "status": "Town Ledger scenario",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2037
+      },
+      {
+        "blanketBenchmark": {
+          "0.02": 340492107,
+          "0.03": 379065825,
+          "0.04": 421572130
+        },
+        "debt": {
+          "cipAdditional": null,
+          "cipExisting": null,
+          "cipPlannedInclusive": null,
+          "dedicatedFundBudget": null
+        },
+        "note": "Town Ledger spending scenario, not an official County forecast. Excludes outgoing transfers; may include capital or one-time items embedded in other appropriations.",
+        "source": [
+          {
+            "locator": "Adopted General Fund appropriation p. 2; separate current school allocation §V pp. 5–6.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39306/Budget-Ordinance-FY2026-27#page=2"
+          },
+          {
+            "locator": "Adopted General Fund department Personnel Services, PDF pp. 81–222.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=81"
+          },
+          {
+            "locator": "Central recurring personnel budgets and hiring-delay attrition in Non-departmental Special Appropriations, PDF pp. 240–242; personnel definition p. 636.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=240"
+          }
+        ],
+        "spending": 396593483,
+        "spendingCases": {
+          "central": {
+            "-0.01/0.02": {
+              "other": 61749676,
+              "personnel": 173837087,
+              "school": 129486222,
+              "total": 365072986
+            },
+            "-0.01/0.03": {
+              "other": 61749676,
+              "personnel": 173837087,
+              "school": 144155475,
+              "total": 379742239
+            },
+            "-0.01/0.04": {
+              "other": 61749676,
+              "personnel": 173837087,
+              "school": 160320258,
+              "total": 395907021
+            },
+            "0.00/0.02": {
+              "other": 61749676,
+              "personnel": 173837087,
+              "school": 144622685,
+              "total": 380209448
+            },
+            "0.00/0.03": {
+              "other": 61749676,
+              "personnel": 173837087,
+              "school": 161006720,
+              "total": 396593483
+            },
+            "0.00/0.04": {
+              "other": 61749676,
+              "personnel": 173837087,
+              "school": 179061106,
+              "total": 414647869
+            },
+            "0.01/0.02": {
+              "other": 61749676,
+              "personnel": 173837087,
+              "school": 161350952,
+              "total": 396937715
+            },
+            "0.01/0.03": {
+              "other": 61749676,
+              "personnel": 173837087,
+              "school": 179630101,
+              "total": 415216864
+            },
+            "0.01/0.04": {
+              "other": 61749676,
+              "personnel": 173837087,
+              "school": 199772808,
+              "total": 435359571
+            }
+          },
+          "high": {
+            "-0.01/0.02": {
+              "other": 68673937,
+              "personnel": 193133670,
+              "school": 129486222,
+              "total": 391293829
+            },
+            "-0.01/0.03": {
+              "other": 68673937,
+              "personnel": 193133670,
+              "school": 144155475,
+              "total": 405963083
+            },
+            "-0.01/0.04": {
+              "other": 68673937,
+              "personnel": 193133670,
+              "school": 160320258,
+              "total": 422127865
+            },
+            "0.00/0.02": {
+              "other": 68673937,
+              "personnel": 193133670,
+              "school": 144622685,
+              "total": 406430292
+            },
+            "0.00/0.03": {
+              "other": 68673937,
+              "personnel": 193133670,
+              "school": 161006720,
+              "total": 422814327
+            },
+            "0.00/0.04": {
+              "other": 68673937,
+              "personnel": 193133670,
+              "school": 179061106,
+              "total": 440868713
+            },
+            "0.01/0.02": {
+              "other": 68673937,
+              "personnel": 193133670,
+              "school": 161350952,
+              "total": 423158559
+            },
+            "0.01/0.03": {
+              "other": 68673937,
+              "personnel": 193133670,
+              "school": 179630101,
+              "total": 441437708
+            },
+            "0.01/0.04": {
+              "other": 68673937,
+              "personnel": 193133670,
+              "school": 199772808,
+              "total": 461580415
+            }
+          },
+          "low": {
+            "-0.01/0.02": {
+              "other": 55466033,
+              "personnel": 156309429,
+              "school": 129486222,
+              "total": 341261683
+            },
+            "-0.01/0.03": {
+              "other": 55466033,
+              "personnel": 156309429,
+              "school": 144155475,
+              "total": 355930937
+            },
+            "-0.01/0.04": {
+              "other": 55466033,
+              "personnel": 156309429,
+              "school": 160320258,
+              "total": 372095719
+            },
+            "0.00/0.02": {
+              "other": 55466033,
+              "personnel": 156309429,
+              "school": 144622685,
+              "total": 356398146
+            },
+            "0.00/0.03": {
+              "other": 55466033,
+              "personnel": 156309429,
+              "school": 161006720,
+              "total": 372782181
+            },
+            "0.00/0.04": {
+              "other": 55466033,
+              "personnel": 156309429,
+              "school": 179061106,
+              "total": 390836567
+            },
+            "0.01/0.02": {
+              "other": 55466033,
+              "personnel": 156309429,
+              "school": 161350952,
+              "total": 373126413
+            },
+            "0.01/0.03": {
+              "other": 55466033,
+              "personnel": 156309429,
+              "school": 179630101,
+              "total": 391405562
+            },
+            "0.01/0.04": {
+              "other": 55466033,
+              "personnel": 156309429,
+              "school": 199772808,
+              "total": 411548269
+            }
+          }
+        },
+        "status": "Town Ledger scenario",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2038
+      },
+      {
+        "blanketBenchmark": {
+          "0.02": 347301949,
+          "0.03": 390437799,
+          "0.04": 438435015
+        },
+        "debt": {
+          "cipAdditional": null,
+          "cipExisting": null,
+          "cipPlannedInclusive": null,
+          "dedicatedFundBudget": null
+        },
+        "note": "Town Ledger spending scenario, not an official County forecast. Excludes outgoing transfers; may include capital or one-time items embedded in other appropriations.",
+        "source": [
+          {
+            "locator": "Adopted General Fund appropriation p. 2; separate current school allocation §V pp. 5–6.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39306/Budget-Ordinance-FY2026-27#page=2"
+          },
+          {
+            "locator": "Adopted General Fund department Personnel Services, PDF pp. 81–222.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=81"
+          },
+          {
+            "locator": "Central recurring personnel budgets and hiring-delay attrition in Non-departmental Special Appropriations, PDF pp. 240–242; personnel definition p. 636.",
+            "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=240"
+          }
+        ],
+        "spending": 410229659,
+        "spendingCases": {
+          "central": {
+            "-0.01/0.02": {
+              "other": 63602167,
+              "personnel": 180790571,
+              "school": 130755187,
+              "total": 375147924
+            },
+            "-0.01/0.03": {
+              "other": 63602167,
+              "personnel": 180790571,
+              "school": 146995338,
+              "total": 391388075
+            },
+            "-0.01/0.04": {
+              "other": 63602167,
+              "personnel": 180790571,
+              "school": 165065738,
+              "total": 409458475
+            },
+            "0.00/0.02": {
+              "other": 63602167,
+              "personnel": 180790571,
+              "school": 147515138,
+              "total": 391907876
+            },
+            "0.00/0.03": {
+              "other": 63602167,
+              "personnel": 180790571,
+              "school": 165836921,
+              "total": 410229659
+            },
+            "0.00/0.04": {
+              "other": 63602167,
+              "personnel": 180790571,
+              "school": 186223550,
+              "total": 430616287
+            },
+            "0.01/0.02": {
+              "other": 63602167,
+              "personnel": 180790571,
+              "school": 166223750,
+              "total": 410616488
+            },
+            "0.01/0.03": {
+              "other": 63602167,
+              "personnel": 180790571,
+              "school": 186869194,
+              "total": 431261931
+            },
+            "0.01/0.04": {
+              "other": 63602167,
+              "personnel": 180790571,
+              "school": 209841358,
+              "total": 454234095
+            }
+          },
+          "high": {
+            "-0.01/0.02": {
+              "other": 71420895,
+              "personnel": 202790354,
+              "school": 130755187,
+              "total": 404966435
+            },
+            "-0.01/0.03": {
+              "other": 71420895,
+              "personnel": 202790354,
+              "school": 146995338,
+              "total": 421206586
+            },
+            "-0.01/0.04": {
+              "other": 71420895,
+              "personnel": 202790354,
+              "school": 165065738,
+              "total": 439276986
+            },
+            "0.00/0.02": {
+              "other": 71420895,
+              "personnel": 202790354,
+              "school": 147515138,
+              "total": 421726387
+            },
+            "0.00/0.03": {
+              "other": 71420895,
+              "personnel": 202790354,
+              "school": 165836921,
+              "total": 440048170
+            },
+            "0.00/0.04": {
+              "other": 71420895,
+              "personnel": 202790354,
+              "school": 186223550,
+              "total": 460434798
+            },
+            "0.01/0.02": {
+              "other": 71420895,
+              "personnel": 202790354,
+              "school": 166223750,
+              "total": 440434999
+            },
+            "0.01/0.03": {
+              "other": 71420895,
+              "personnel": 202790354,
+              "school": 186869194,
+              "total": 461080442
+            },
+            "0.01/0.04": {
+              "other": 71420895,
+              "personnel": 202790354,
+              "school": 209841358,
+              "total": 484052606
+            }
+          },
+          "low": {
+            "-0.01/0.02": {
+              "other": 56575353,
+              "personnel": 160998712,
+              "school": 130755187,
+              "total": 348329252
+            },
+            "-0.01/0.03": {
+              "other": 56575353,
+              "personnel": 160998712,
+              "school": 146995338,
+              "total": 364569403
+            },
+            "-0.01/0.04": {
+              "other": 56575353,
+              "personnel": 160998712,
+              "school": 165065738,
+              "total": 382639802
+            },
+            "0.00/0.02": {
+              "other": 56575353,
+              "personnel": 160998712,
+              "school": 147515138,
+              "total": 365089203
+            },
+            "0.00/0.03": {
+              "other": 56575353,
+              "personnel": 160998712,
+              "school": 165836921,
+              "total": 383410986
+            },
+            "0.00/0.04": {
+              "other": 56575353,
+              "personnel": 160998712,
+              "school": 186223550,
+              "total": 403797615
+            },
+            "0.01/0.02": {
+              "other": 56575353,
+              "personnel": 160998712,
+              "school": 166223750,
+              "total": 383797815
+            },
+            "0.01/0.03": {
+              "other": 56575353,
+              "personnel": 160998712,
+              "school": 186869194,
+              "total": 404443259
+            },
+            "0.01/0.04": {
+              "other": 56575353,
+              "personnel": 160998712,
+              "school": 209841358,
+              "total": 427415422
+            }
+          }
+        },
+        "status": "Town Ledger scenario",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2039
+      }
+    ],
+    "sources": [
+      {
+        "locator": "Adopted General Fund appropriation p. 2; separate current school allocation §V pp. 5–6.",
+        "url": "https://www.orangecountync.gov/DocumentCenter/View/39306/Budget-Ordinance-FY2026-27#page=2"
+      },
+      {
+        "locator": "Adopted General Fund department Personnel Services, PDF pp. 81–222.",
+        "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=81"
+      },
+      {
+        "locator": "Central recurring personnel budgets and hiring-delay attrition in Non-departmental Special Appropriations, PDF pp. 240–242; personnel definition p. 636.",
+        "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=240"
+      },
+      {
+        "locator": "Adopted outgoing General Fund transfers.",
+        "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=239"
+      },
+      {
+        "locator": "Adopted Education by purpose, including other education and Durham Tech recurring capital.",
+        "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=230"
+      },
+      {
+        "pdfPage": 228,
+        "title": "FY2026–27 Approved Budget, Debt Service Fund",
+        "url": "https://www.orangecountync.gov/DocumentCenter/View/39803#page=228"
+      },
+      {
+        "pdfPage": 240,
+        "printedPage": 226,
+        "title": "Approved FY2026–36 Capital Investment Plan, County Debt Service and Debt Capacity (General Fund Only) – Tax Adjustment",
+        "url": "https://www.orangecountync.gov/DocumentCenter/View/39804#page=240"
+      }
+    ]
+  },
+  "town": {
+    "assumptions": [
+      "FY18–FY25: audited General Fund budget comparison. FY20 uses the later comparative; the original FY20 report differs by $205,225.",
+      "FY26 and FY27: adopted budget after excluding outgoing transfers. FY28 and FY29: June 2026 Town staff spending projections, not adopted. Their source does not establish out-year property-tax rates.",
+      "FY30–FY39: existing Town Ledger illustration, not an official Town forecast; based on the older May FY29 plan and not rebased to the June update. It extrapolates historical growth for personnel (7.30%) and selected non-fire operations (8.92%), assumes 5% fire and 3% capital purchase growth, and uses its listed debt and reimbursement assumptions."
+    ],
+    "basis": "Town General Fund budget-comparison actuals, adopted and projected spending. The Town series includes capital purchases and debt service; transfer and reimbursement treatment varies by period.",
+    "rows": [
+      {
+        "note": "FY2019 audit comparative; standalone FY2018 original not independently checked in this pass.",
+        "source": [
+          {
+            "locator": "Schedule 1 printed p. 76",
+            "title": "Hillsborough FY2019 audit: FY2018 actual",
+            "url": "https://lgreports.nctreasurer.com/Reports/2019/Municipality/Hillsborough.pdf"
+          }
+        ],
+        "spending": 10176945,
+        "status": "Audited actual (budget comparison)",
+        "taxRate": 0.62,
+        "taxSource": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final#page=182",
+        "taxStatus": "Published rate",
+        "year": 2018
+      },
+      {
+        "note": "Same as FY2020 audit comparative.",
+        "source": [
+          {
+            "locator": "Schedule 1, printed pp. 73–76",
+            "title": "Hillsborough FY2019 audit: FY2019 actual",
+            "url": "https://lgreports.nctreasurer.com/Reports/2019/Municipality/Hillsborough.pdf"
+          }
+        ],
+        "spending": 9349876,
+        "status": "Audited actual (budget comparison)",
+        "taxRate": 0.62,
+        "taxSource": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final#page=182",
+        "taxStatus": "Published rate",
+        "year": 2019
+      },
+      {
+        "note": "FY2020 comparative in later report; original FY2020 also retained.",
+        "source": [
+          {
+            "locator": "Reissued FY2021 Schedule 1, PDF pp. 94–98",
+            "title": "Hillsborough FY2021 audit: FY2020 actual",
+            "url": "https://lgreports.nctreasurer.com/Reports/2021/Municipality/Hillsborough.pdf#page=94"
+          }
+        ],
+        "spending": 10090585,
+        "status": "Audited actual (budget comparison)",
+        "taxRate": 0.62,
+        "taxSource": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final#page=182",
+        "taxStatus": "Published rate",
+        "year": 2020
+      },
+      {
+        "note": "Budget comparison; governmental reporting presentation differs.",
+        "source": [
+          {
+            "locator": "Schedule 1 printed p. 67",
+            "title": "Hillsborough FY2021 audit: FY2021 actual",
+            "url": "https://lgreports.nctreasurer.com/Reports/2021/Municipality/Hillsborough.pdf#page=96"
+          }
+        ],
+        "spending": 9367325,
+        "status": "Audited actual (budget comparison)",
+        "taxRate": 0.62,
+        "taxSource": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final#page=182",
+        "taxStatus": "Published rate",
+        "year": 2021
+      },
+      {
+        "note": "Budget comparison; governmental reporting presentation differs.",
+        "source": [
+          {
+            "locator": "Schedule 1 printed p. 71",
+            "title": "Hillsborough FY2022 audit: FY2022 actual",
+            "url": "https://assets.hillsboroughnc.gov/media/documents/public/2021-22-annual-financial-report.pdf"
+          }
+        ],
+        "spending": 11080724,
+        "status": "Audited actual (budget comparison)",
+        "taxRate": 0.587,
+        "taxSource": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final#page=182",
+        "taxStatus": "Published rate",
+        "year": 2022
+      },
+      {
+        "note": "Budget comparison; governmental reporting presentation differs.",
+        "source": [
+          {
+            "locator": "Schedule 1 printed p. 73",
+            "title": "Hillsborough FY2023 audit: FY2023 actual",
+            "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/hillsbronc-meet-78069386705142eba21b223080e8fb9f/ITEM-Attachment-002-25e104ae73434e73a7335eaef5a633b1.pdf"
+          }
+        ],
+        "spending": 12138059,
+        "status": "Audited actual (budget comparison)",
+        "taxRate": 0.587,
+        "taxSource": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final#page=182",
+        "taxStatus": "Published rate",
+        "year": 2023
+      },
+      {
+        "note": "Matches governmental reporting presentation and later comparative.",
+        "source": [
+          {
+            "locator": "Budget comparison; compare FY2025 audit prior column p. 85",
+            "title": "Hillsborough FY2024 audit: FY2024 actual",
+            "url": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/hillsbronc-meet-c61b52b31cf54ceb9f9958588a69bc5d/ITEM-Attachment-001-108e5d92608844a59b815f69f6cc4ac7.pdf"
+          }
+        ],
+        "spending": 13754719,
+        "status": "Audited actual (budget comparison)",
+        "taxRate": 0.587,
+        "taxSource": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final#page=182",
+        "taxStatus": "Published rate",
+        "year": 2024
+      },
+      {
+        "note": "Does not include the $171,612 Restricted Revenues Fund expenditures included in Exhibit 4.",
+        "source": [
+          {
+            "locator": "Exhibit 5 printed p. 22 and Schedule 1 printed p. 77",
+            "title": "Hillsborough FY2025 audit: FY2025 actual",
+            "url": "https://www.hillsboroughnc.gov/home/showpublisheddocument/979/639013881326400000"
+          }
+        ],
+        "spending": 14109365,
+        "status": "Audited actual (budget comparison)",
+        "taxRate": 0.607,
+        "taxSource": "https://www.orangecountync.gov/DocumentCenter/View/36506/Orange-Co-ACFR-63025Final#page=182",
+        "taxStatus": "Published rate",
+        "year": 2025
+      },
+      {
+        "note": null,
+        "source": [
+          {
+            "support": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/hillsbronc-meet-4756f70e310d44c4b4d6158659d07a5c/ITEM-Attachment-001-c8d2be4c2f044b479af67a56d9289ce6.pdf",
+            "title": "Signed Hillsborough FY2026 budget ordinance",
+            "url": "https://www.hillsboroughnc.gov/home/showpublisheddocument/1143/638868775492170000"
+          }
+        ],
+        "spending": 16581193,
+        "status": "Adopted budget, after outgoing transfers",
+        "taxRate": 0.513,
+        "taxSource": "https://www.orangecountync.gov/DocumentCenter/View/24526/2025-Rate-Codes-PDF?bidId=",
+        "taxStatus": "Published rate",
+        "year": 2026
+      },
+      {
+        "note": null,
+        "source": [
+          {
+            "adoptionMinutes": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Minutes-3fc2f4c62919442ebb7a68036098e3f0.pdf#page=30",
+            "locator": "PDF p. 119, General Fund financial summary; projections apply to spending only",
+            "title": "Hillsborough June 8, 2026 budget packet: FY27 adoption bridge and FY28–29 staff spending projections",
+            "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-3fc2f4c62919442ebb7a68036098e3f0.pdf#page=119"
+          }
+        ],
+        "spending": 17940746,
+        "status": "Adopted budget, after outgoing transfers",
+        "taxRate": 0.513,
+        "taxSource": "https://www.orangecountync.gov/897/Tax-Rates-and-Fees-Information",
+        "taxStatus": "Published rate",
+        "year": 2027
+      },
+      {
+        "note": "June 8 Town staff spending projection, not adopted. The pre-vote staff revenue table is not a source for adopted or out-year property-tax rates.",
+        "source": [
+          {
+            "adoptionMinutes": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Minutes-3fc2f4c62919442ebb7a68036098e3f0.pdf#page=30",
+            "locator": "PDF p. 119, General Fund financial summary; projections apply to spending only",
+            "title": "Hillsborough June 8, 2026 budget packet: FY27 adoption bridge and FY28–29 staff spending projections",
+            "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-3fc2f4c62919442ebb7a68036098e3f0.pdf#page=119"
+          }
+        ],
+        "spending": 18138810,
+        "status": "Town staff spending projection",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2028
+      },
+      {
+        "note": "June 8 Town staff spending projection, not adopted. The pre-vote staff revenue table is not a source for adopted or out-year property-tax rates.",
+        "source": [
+          {
+            "adoptionMinutes": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Minutes-3fc2f4c62919442ebb7a68036098e3f0.pdf#page=30",
+            "locator": "PDF p. 119, General Fund financial summary; projections apply to spending only",
+            "title": "Hillsborough June 8, 2026 budget packet: FY27 adoption bridge and FY28–29 staff spending projections",
+            "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-3fc2f4c62919442ebb7a68036098e3f0.pdf#page=119"
+          }
+        ],
+        "spending": 20007222,
+        "status": "Town staff spending projection",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2029
+      },
+      {
+        "note": "Town Ledger conditional illustration",
+        "source": [
+          {
+            "locator": "Preview quick-data and longer-outlook-data; legacy FY30–39 conditional model still based on the older May FY29 value.",
+            "title": "Existing Town Ledger detailed outlook / preserved forecast snapshot",
+            "url": "https://townledger.org/evidence/#longer-outlook"
+          }
+        ],
+        "spending": 21917918.72,
+        "status": "Town Ledger scenario (existing model)",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2030
+      },
+      {
+        "note": "Town Ledger conditional illustration",
+        "source": [
+          {
+            "locator": "Preview quick-data and longer-outlook-data; legacy FY30–39 conditional model still based on the older May FY29 value.",
+            "title": "Existing Town Ledger detailed outlook / preserved forecast snapshot",
+            "url": "https://townledger.org/evidence/#longer-outlook"
+          }
+        ],
+        "spending": 23250235.1,
+        "status": "Town Ledger scenario (existing model)",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2031
+      },
+      {
+        "note": "Town Ledger conditional illustration",
+        "source": [
+          {
+            "locator": "Preview quick-data and longer-outlook-data; legacy FY30–39 conditional model still based on the older May FY29 value.",
+            "title": "Existing Town Ledger detailed outlook / preserved forecast snapshot",
+            "url": "https://townledger.org/evidence/#longer-outlook"
+          }
+        ],
+        "spending": 24706872.88,
+        "status": "Town Ledger scenario (existing model)",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2032
+      },
+      {
+        "note": "Town Ledger conditional illustration",
+        "source": [
+          {
+            "locator": "Preview quick-data and longer-outlook-data; legacy FY30–39 conditional model still based on the older May FY29 value.",
+            "title": "Existing Town Ledger detailed outlook / preserved forecast snapshot",
+            "url": "https://townledger.org/evidence/#longer-outlook"
+          }
+        ],
+        "spending": 27613388.31,
+        "status": "Town Ledger scenario (existing model)",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2033
+      },
+      {
+        "note": "Town Ledger conditional illustration",
+        "source": [
+          {
+            "locator": "Preview quick-data and longer-outlook-data; legacy FY30–39 conditional model still based on the older May FY29 value.",
+            "title": "Existing Town Ledger detailed outlook / preserved forecast snapshot",
+            "url": "https://townledger.org/evidence/#longer-outlook"
+          }
+        ],
+        "spending": 29179793.14,
+        "status": "Town Ledger scenario (existing model)",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2034
+      },
+      {
+        "note": "Town Ledger conditional illustration",
+        "source": [
+          {
+            "locator": "Preview quick-data and longer-outlook-data; legacy FY30–39 conditional model still based on the older May FY29 value.",
+            "title": "Existing Town Ledger detailed outlook / preserved forecast snapshot",
+            "url": "https://townledger.org/evidence/#longer-outlook"
+          }
+        ],
+        "spending": 30997998.1,
+        "status": "Town Ledger scenario (existing model)",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2035
+      },
+      {
+        "note": "Town Ledger conditional illustration",
+        "source": [
+          {
+            "locator": "Preview quick-data and longer-outlook-data; legacy FY30–39 conditional model still based on the older May FY29 value.",
+            "title": "Existing Town Ledger detailed outlook / preserved forecast snapshot",
+            "url": "https://townledger.org/evidence/#longer-outlook"
+          }
+        ],
+        "spending": 32956049.44,
+        "status": "Town Ledger scenario (existing model)",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2036
+      },
+      {
+        "note": "Town Ledger conditional illustration",
+        "source": [
+          {
+            "locator": "Preview quick-data and longer-outlook-data; legacy FY30–39 conditional model still based on the older May FY29 value.",
+            "title": "Existing Town Ledger detailed outlook / preserved forecast snapshot",
+            "url": "https://townledger.org/evidence/#longer-outlook"
+          }
+        ],
+        "spending": 35063929.27,
+        "status": "Town Ledger scenario (existing model)",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2037
+      },
+      {
+        "note": "Town Ledger conditional illustration",
+        "source": [
+          {
+            "locator": "Preview quick-data and longer-outlook-data; legacy FY30–39 conditional model still based on the older May FY29 value.",
+            "title": "Existing Town Ledger detailed outlook / preserved forecast snapshot",
+            "url": "https://townledger.org/evidence/#longer-outlook"
+          }
+        ],
+        "spending": 36774207.27,
+        "status": "Town Ledger scenario (existing model)",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2038
+      },
+      {
+        "note": "Town Ledger conditional illustration",
+        "source": [
+          {
+            "locator": "Preview quick-data and longer-outlook-data; legacy FY30–39 conditional model still based on the older May FY29 value.",
+            "title": "Existing Town Ledger detailed outlook / preserved forecast snapshot",
+            "url": "https://townledger.org/evidence/#longer-outlook"
+          }
+        ],
+        "spending": 39221184.67,
+        "status": "Town Ledger scenario (existing model)",
+        "taxRate": null,
+        "taxSource": null,
+        "taxStatus": null,
+        "year": 2039
+      }
+    ],
+    "sources": [
+      {
+        "locator": "Exhibit 5 printed p. 22 and Schedule 1 printed p. 77",
+        "title": "Hillsborough FY2025 audit: FY2025 actual",
+        "url": "https://www.hillsboroughnc.gov/home/showpublisheddocument/979/639013881326400000"
+      },
+      {
+        "support": "https://mccmeetingspublic.blob.core.usgovcloudapi.net/hillsbronc-meet-4756f70e310d44c4b4d6158659d07a5c/ITEM-Attachment-001-c8d2be4c2f044b479af67a56d9289ce6.pdf",
+        "title": "Signed Hillsborough FY2026 budget ordinance",
+        "url": "https://www.hillsboroughnc.gov/home/showpublisheddocument/1143/638868775492170000"
+      },
+      {
+        "adoptionMinutes": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Minutes-3fc2f4c62919442ebb7a68036098e3f0.pdf#page=30",
+        "locator": "PDF p. 119, General Fund financial summary; projections apply to spending only",
+        "title": "Hillsborough June 8, 2026 budget packet: FY27 adoption bridge and FY28–29 staff spending projections",
+        "url": "https://mccmeetings.blob.core.usgovcloudapi.net/hillsbronc-pubu/MEET-Packet-3fc2f4c62919442ebb7a68036098e3f0.pdf#page=119"
+      },
+      {
+        "locator": "Preview quick-data and longer-outlook-data; legacy FY30–39 conditional model still based on the older May FY29 value.",
+        "title": "Existing Town Ledger detailed outlook / preserved forecast snapshot",
+        "url": "https://townledger.org/evidence/#longer-outlook"
+      }
+    ]
+  }
+}

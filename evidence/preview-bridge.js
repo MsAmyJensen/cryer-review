@@ -12,7 +12,8 @@
  window.addEventListener('message',event=>{if(event.source!==parent||event.data?.channel!==channel||event.data.type!=='back-context'||event.data.view!==view())return;budgetBackLabel=event.data.label;updateBudgetBack();});
  updateBudgetBack();
  const participationRoutes={priorities:'engage','cryer-summary':'impact','what-changed':'impact'};
- function participationSection(){return location.pathname===new URL('index.html',root).pathname?participationRoutes[location.hash.slice(1)]:null;}
+ function canonicalPath(path){if(path===root.pathname)return path+'index.html';return /\.[^/]+$/.test(path)||path.endsWith('/')?path:path+'.html';}
+ function participationSection(){return canonicalPath(location.pathname)===new URL('index.html',root).pathname?participationRoutes[location.hash.slice(1)]:null;}
  function routeParticipation(){const section=participationSection();if(!section)return false;if(parent===window)location.replace(new URL('../index.html#'+section,root).href);else parent.postMessage({channel,type:'participation',section},'*');return true;}
  if(window.parent===window){if(routeParticipation())return;window.addEventListener('hashchange',routeParticipation);window.addEventListener('cryer:route',routeParticipation);const a=document.createElement('a');a.href=new URL('../index.html#brief',document.currentScript.src).href;a.textContent='← The Big Picture';a.style.cssText='display:inline-block;margin:16px 20px;font:600 14px system-ui;color:#19364b';document.body.prepend(a);return;}
  document.documentElement.classList.add('town-ledger-framed-preview');
@@ -35,7 +36,7 @@
  @media(max-width:650px){.town-ledger-framed-preview .wrap{padding-left:18px!important;padding-right:18px!important}}
  `;document.head.appendChild(style);
  function post(type,values={}){if(['ready','route'].includes(type)&&routeParticipation())return;parent.postMessage({channel,type,...values},'*');}
- function view(){const u=new URL(location.href);if(document.body.dataset.route==='source-record'&&window.cryerSources?.capture())u.searchParams.set('record',window.cryerSources.capture());else u.searchParams.delete('record');return decodeURIComponent(u.pathname.slice(root.pathname.length))+u.search+u.hash;}
+ function view(){const u=new URL(location.href);u.pathname=canonicalPath(u.pathname);if(document.body.dataset.route==='source-record'&&window.cryerSources?.capture())u.searchParams.set('record',window.cryerSources.capture());else u.searchParams.delete('record');return decodeURIComponent(u.pathname.slice(root.pathname.length))+u.search+u.hash;}
  let applyingHousehold=false;
  function household(){const home=document.getElementById('hh-home')||document.getElementById('review-household-home'),location=document.getElementById('hh-location')||document.getElementById('review-household-location');return home&&location?{home:home.value.replace(/,/g,''),location:location.value,example:false}:null;}
  document.addEventListener('click',event=>{
