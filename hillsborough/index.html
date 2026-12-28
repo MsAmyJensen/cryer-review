@@ -13,35 +13,16 @@ document.documentElement.classList.add('route-starting');
 window.addEventListener('load',function(){document.documentElement.classList.remove('route-starting');},{once:true});
 </script>
 <link rel="stylesheet" href="/assets/preview.css?v=20261107-calculator">
-<link rel="stylesheet" href="/assets/search.css">
+
 <link rel="stylesheet" href="/assets/analytics-consent.css?v=2">
 <script defer src="/assets/analytics-config.js?v=2"></script><script defer src="/assets/analytics-loader.js?v=2"></script>
-<script defer src="/assets/preview-data.js"></script><script defer src="/assets/current-bill.js"></script><script defer src="/assets/household-impact.js"></script><script defer src="/assets/preview.js?v=20261106-nav3"></script><script defer src="/assets/search-index.js?v=20261107-spending"></script><script defer src="/assets/search.js"></script>
+<script defer src="/assets/preview-data.js"></script><script defer src="/assets/current-bill.js"></script><script defer src="/assets/household-impact.js"></script><script defer src="/assets/preview.js?v=20261106-nav3"></script>
 <script defer src="/assets/analytics-consent.js?v=2"></script>
 <link rel="stylesheet" href="/assets/gap-detail.css?v=20261106">
 <link rel="stylesheet" href="/assets/scenario-assumptions.css?v=20261106">
 <link rel="stylesheet" href="/assets/reader-journey.css?v=20261107-spending">
 <link rel="stylesheet" href="/assets/review-period.css?v=20261106-compact1"><script src="/assets/review-period.js?v=20261106-compact1"></script><link rel="stylesheet" href="/assets/content-hierarchy.css?v=20261107">
-<link rel="stylesheet" href="/unified.css"><link rel="icon" href="/county/town-ledger-icon.svg"><style>
-@media(min-width:1021px) and (max-width:1440px){
-  #unav.masthead{padding-inline:16px;gap:14px}
-  #unav.masthead .ul-tabs{gap:12px}
-  #unav.masthead .ul-tabs a{font-size:14px}
-  #unav.masthead .ul-brand{font-size:21px}
-  #unav.masthead .mast-actions{gap:6px}
-}
-@media(max-width:1020px){
-  #unav .ul-tabs,#unav.masthead .ul-tabs{grid-template-columns:repeat(5,minmax(0,1fr))}
-  #unav .ul-tabs a{white-space:normal;line-height:1.18}
-}
-@media(max-width:600px){
-  html:root{--header:147px}
-  #unav,#unav.masthead{grid-template-rows:56px 88px}
-  #unav .ul-tabs,#unav.masthead .ul-tabs{grid-template-columns:repeat(6,1fr);grid-template-rows:repeat(2,1fr)}
-  #unav .ul-tabs a{grid-column:span 2}
-  #unav .ul-tabs a:nth-last-child(-n+2){grid-column:span 3}
-}
-</style></head>
+<link rel="stylesheet" href="/unified.css"><link rel="icon" href="/county/town-ledger-icon.svg"><link rel="stylesheet" href="/assets/search.css"><link rel="stylesheet" href="/assets/town-header.css"><script defer src="/assets/search-index.js?v=20261107-spending"></script><script defer src="/assets/town-search.js"></script></head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header id="unav" class="masthead"><a class="ul-brand" href="/" aria-label="Town Ledger home"><svg class="cryer-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 46 44" aria-hidden="true" focusable="false"><g fill="currentColor"><rect x="21" y="0" width="4" height="17" rx="1"></rect><rect x="13" y="5" width="4" height="16" rx="1" transform="rotate(-25 15 21)"></rect><rect x="29" y="5" width="4" height="16" rx="1" transform="rotate(25 31 21)"></rect><rect x="7" y="13" width="4" height="14" rx="1" transform="rotate(-50 9 27)"></rect><rect x="35" y="13" width="4" height="14" rx="1" transform="rotate(50 37 27)"></rect><rect x="2" y="25" width="21" height="3" rx="1" transform="rotate(20 12.5 26.5)"></rect><rect x="23" y="25" width="21" height="3" rx="1" transform="rotate(-20 33.5 26.5)"></rect><rect x="2" y="31" width="21" height="3" rx="1" transform="rotate(20 12.5 32.5)"></rect><rect x="23" y="31" width="21" height="3" rx="1" transform="rotate(-20 33.5 32.5)"></rect><rect x="2" y="37" width="21" height="3" rx="1" transform="rotate(20 12.5 38.5)"></rect><rect x="23" y="37" width="21" height="3" rx="1" transform="rotate(-20 33.5 38.5)"></rect></g></svg>TOWN LEDGER</a><nav class="ul-tabs" aria-label="Town Ledger"><a href="/hillsborough/#brief" aria-current="page">Hillsborough</a><a href="/county/ledger/">Orange County</a><a href="/combined/">Combined</a><a href="/refunds/">Revenue Watch</a><a href="/hillsborough-data-center.html">Data Center</a></nav><div class="mast-actions"><form id="site-search-form" class="site-search-form" role="search" hidden><label class="search-sr-only" for="site-search-input">Search Town Ledger topics</label><input id="site-search-input" data-clarity-mask="True" type="search" placeholder="Search" autocomplete="off" maxlength="120" aria-controls="site-search-dialog"><button type="submit" aria-label="Search Town Ledger"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m16 16 5 5"></path></svg></button></form><a class="subscribe-link" href="https://preview.mailerlite.io/forms/2744213/202416453552440508/share" target="_blank" rel="noopener noreferrer" aria-label="Subscribe to Town Ledger updates (opens in a new tab)">Subscribe <span aria-hidden="true">↗</span></a><button id="menu-toggle" type="button" aria-controls="chapter-nav" aria-expanded="false">Chapters <span aria-hidden="true">☰</span></button></div>
@@ -119,7 +100,7 @@ window.addEventListener('load',function(){document.documentElement.classList.rem
   <section id="detail-view" hidden aria-label="Town Ledger detail"><header class="detail-toolbar"><a href="#brief">← The Big Picture</a><span id="detail-label">Town Ledger detail</span><a id="open-detail" target="_blank" rel="noopener" href="/evidence/index.html">Open full page ↗</a></header><div id="detail-error" class="detail-error" role="alert" hidden><div><h2 id="detail-error-title">This page did not load.</h2><p id="detail-error-message">Please try opening it again.</p><button id="detail-retry" class="button" type="button">Try again</button><a href="#brief">Return to The Big Picture</a></div></div><iframe id="detail-frame" data-clarity-mask="True" title="Town Ledger evidence and detail" src="about:blank"></iframe></section>
  </main>
 </div>
-<dialog id="site-search-dialog" data-clarity-mask="True" class="site-search-dialog" aria-labelledby="site-search-title" aria-describedby="site-search-scope"><div class="search-heading"><h2 id="site-search-title">Search Town Ledger</h2><button id="site-search-close" type="button" aria-label="Close search">Close <span aria-hidden="true">×</span></button></div><p id="site-search-scope">Find website topics and explanations. Source PDFs and other files are not searched.</p><form id="search-dialog-form" class="search-dialog-form" role="search"><label class="search-sr-only" for="search-dialog-input">Search website topics</label><input id="search-dialog-input" type="search" placeholder="Try property tax, sidewalks or reserves" autocomplete="off" maxlength="120"><button id="site-search-clear" type="button">Clear</button></form><p id="site-search-status" class="search-status" role="status" aria-live="polite" aria-atomic="true">Type a topic to find its section.</p><ol id="site-search-results" class="search-results"></ol><p class="search-privacy">Search stays in your browser. Your query is not sent or saved.</p></dialog>
+
 <noscript><p class="noscript">The overview is readable without JavaScript. The editable bill and framed detail navigation need JavaScript. <a href="/evidence/index.html">Open Town Ledger’s detail pages.</a></p></noscript>
 
 <section id="analytics-banner" class="analytics-banner" aria-labelledby="analytics-banner-title" hidden>
