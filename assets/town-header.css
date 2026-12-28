@@ -4,9 +4,9 @@
 #unav .ul-brand{font-size:clamp(21px,1.7vw,28px);gap:9px}
 #unav .ul-tabs{gap:clamp(15px,1.65vw,30px);flex-wrap:nowrap}
 #unav .ul-tabs a{font-size:clamp(15px,1.08vw,18px);line-height:1.2}
-#unav .mast-actions{gap:10px;flex-shrink:0;justify-content:flex-end}
+#unav .mast-actions{padding:0;margin:0;gap:10px;flex-shrink:0;justify-content:flex-end}
 #unav .mast-actions .subscribe-link,#unav .mast-actions .tl-toggle,#unav .mast-actions #menu-toggle{align-items:center;justify-content:center;gap:5px;font:600 14px/1.2 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;min-height:40px;border:1px solid #a9bbc7;border-radius:4px;color:#fff;padding:8px 12px;background:transparent;cursor:pointer}
-#unav .mast-actions .subscribe-link{display:inline-flex}
+#unav .mast-actions .subscribe-link{display:inline-flex;width:110px;padding-inline:8px}
 #unav .mast-actions .site-search-form{width:clamp(134px,10vw,176px);height:40px;flex:none;border-radius:4px}
 #unav .mast-actions .site-search-form input{position:static;clip-path:none;display:block;width:100%;height:100%;padding:8px 0 8px 10px;color:white;font-size:14px}
 #unav .site-search-form button{width:38px;height:38px;padding:0;margin:0;background:transparent;color:white;border:none}
@@ -33,6 +33,7 @@
  #unav .mast-actions .site-search-form input{display:none}
  #unav .site-search-form button{width:36px}
  #unav .mast-actions .subscribe-link,#unav .mast-actions #menu-toggle,#unav .mast-actions .tl-toggle{padding:6px 8px;font-size:13px}
+ #unav .mast-actions .subscribe-link{width:auto}
  #unav .mast-actions .subscribe-link span{display:none}
 }
 @media(max-width:600px){
